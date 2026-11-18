@@ -8,10 +8,10 @@ export const packsPtBr: PacksCopy = {
     h1: "Aplicativos úteis, divertidos <span class='o'>e só seus.</span>",
     answer: "Um pack é um aplicativo completo: resolve algo difícil para você e acompanha você em algo de longo prazo. Cada um tem suas próprias capacidades, seu próprio temperamento, sua própria tela. Quanto mais você usa, melhor ele conhece você — e esse entendimento é só seu. Ninguém pode tirá-lo de você.",
     gridH2: "O que tem na loja",
-    gridIntro: "Nove packs, nove temperamentos. Comece com um; adicione os outros quando quiser.",
+    gridIntro: "Comece com um pack e adicione os outros quando quiser.",
     moatsH2: "Duas coisas que melhoram quanto mais tempo você fica",
     moats: [
-      "<b>Quanto mais você usa, melhor ele conhece você.</b> Tudo que você termina se consolida, e todos os packs compartilham isso — você não explica a mesma coisa para nove aplicativos diferentes. Dez minutos gastos hoje são dez minutos poupados para o seu eu do ano que vem.",
+      "<b>Quanto mais você usa, melhor ele conhece você.</b> Tudo que você termina se consolida, e todos os packs compartilham isso — você não explica a mesma coisa para cada aplicativo separadamente. Dez minutos gastos hoje são dez minutos poupados para o seu eu do ano que vem.",
       "<b>É seu, e ninguém pode desligá-lo.</b> Ele vive na sua própria máquina. Não haverá uma manhã em que um e-mail avise que o serviço está acabando e que seus dados podem ser exportados em trinta dias."
     ],
     familyH2: "Também na família",
@@ -295,6 +295,29 @@ export const packsPtBr: PacksCopy = {
       ] },
       proofNote: "Muita coisa que as pessoas queriam dizer nunca foi dita — não por falta de ideias, mas porque as seis etapas no meio bastavam para desanimar qualquer um. Ele leva essas seis. Você fica com a que era sua: dizer."
     },
+    "creative-writing": {
+      name: "Escrita criativa",
+      tagline: "Da ideia ao rascunho, do rascunho à revisão.",
+      metaTitle: "Escrita criativa | DeTars",
+      metaDescription: "Romances, roteiros, narração e vídeos curtos. Conte ao editor o que você quer que o público sinta. Ele escreve textos curtos ou ajuda a levar uma história longa adiante, capítulo por capítulo.",
+      h1: "Escreva uma cena e veja que efeito ela causa",
+      answer: "Romances, roteiros, narração e vídeos curtos. Conte ao editor o que você quer que o público sinta. Ele escreve textos curtos ou ajuda a levar uma história longa adiante, capítulo por capítulo.",
+      stats: [{ n: "Romances e contos", l: "Textos curtos e histórias longas" }, { n: "Narração e roteiros", l: "Escreva para a voz e a câmera" }, { n: "Revisão de trechos", l: "Envie vários trechos marcados juntos" }],
+      chips: ["Romances e contos", "Narração e roteiros", "Revisão de trechos"],
+      youSend: "Uma ideia, um rascunho ou um comentário: “esse trecho não funciona”.",
+      youGet: "Um texto que você pode continuar revisando, com comentários sobre a fala ou o momento exato.",
+      features: [
+        { title: "Comece com um rascunho curto", body: "Uma fala ou uma abertura já dá algo concreto para revisar." },
+        { title: "Continue uma história longa", body: "Guarde os personagens, o cenário e o rumo no projeto para retomar no capítulo seguinte." },
+        { title: "Guarde exemplos do seu gosto", body: "Anote o que funciona ou não para você, nas suas palavras, para a próxima versão." },
+        { title: "Comente no próprio texto", body: "Marque os trechos de que gostou, os que ficaram monótonos e os que deram ideias. Envie tudo junto." },
+        { title: "Escreva para a fala", body: "Ajuste o ritmo da narração para que dê para acompanhar na primeira escuta." },
+        { title: "Coloque no papel o que dá para filmar", body: "Descreva os movimentos, as falas, o som e o último momento da cena." }
+      ],
+      proof: { head: "Exemplo", lab: "Roteiro de vídeo curto", body: ["Escreva uma cena de humor seco de 30 segundos.", "A sala está reservada o dia inteiro em nome de “Perguntinha rápida”. Às cinco, o segurança vem pedir que ela vá embora."] },
+      proofNote: "Descreva os movimentos, as falas, o som e o último momento da cena."
+    },
+
     "pet-care": {
       name: "Cuidados com pets",
       tagline: "Eles não podem contar. Você só pode adivinhar — a menos que alguém acompanhe",

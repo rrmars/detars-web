@@ -23,10 +23,10 @@ export const packsEn: PacksCopy = {
     answer:
       "A pack is a whole app: it finishes one hard thing for you, and it stays with you through one long thing. Each has its own abilities, its own temperament, its own screen. The more you use it, the better it knows you — and that understanding is yours alone. Nobody can take it away.",
     gridH2: "What's in the store",
-    gridIntro: "Nine packs, nine temperaments. Start with one; add the rest whenever you like.",
+    gridIntro: "Start with one; add the rest whenever you like.",
     moatsH2: "Two things that get better the longer you stay",
     moats: [
-      "<b>The longer you use it, the better it knows you.</b> Everything you finish settles in, and every pack shares it — you don't explain the same thing to nine different apps. Ten minutes spent today is ten minutes saved for next year's you.",
+      "<b>The longer you use it, the better it knows you.</b> Everything you finish settles in, and every pack shares it — you don't explain the same thing to each app separately. Ten minutes spent today is ten minutes saved for next year's you.",
       "<b>It's yours, and nobody can switch it off.</b> It lives on your own machine. There will be no morning when an email tells you the service is ending and your data can be exported within thirty days."
     ],
     familyH2: "Also in the family",
@@ -546,6 +546,29 @@ export const packsEn: PacksCopy = {
       },
       proofNote:
         "A lot of things people meant to say never got said — not for want of ideas, but because the six steps in the middle were enough to put anyone off. It carries those six. You're left with the one that was yours: saying it."
+    },
+
+    "creative-writing": {
+      name: "Creative Writing",
+      tagline: "Draft, revise, and keep the lines that work.",
+      metaTitle: "Creative Writing | DeTars",
+      metaDescription: "Novels, scripts, voiceovers, and short videos. Tell the editor what you want the audience to feel. It can draft the short pieces itself or help you keep a longer story moving, chapter by chapter.",
+      h1: "Write a scene and see how it lands",
+      answer: "Novels, scripts, voiceovers, and short videos. Tell the editor what you want the audience to feel. It can draft the short pieces itself or help you keep a longer story moving, chapter by chapter.",
+      stats: [{ n: "Fiction", l: "Short drafts and long stories" }, { n: "Voiceovers and scripts", l: "Write for the ear and the camera" }, { n: "Passage review", l: "Mark passages and send them together" }],
+      chips: ["Fiction", "Voiceovers and scripts", "Passage review"],
+      youSend: "An idea, a draft, or a note like “this bit isn’t landing.”",
+      youGet: "A draft you can keep working on, with feedback that points to the line or beat in question.",
+      features: [
+        { title: "Start with a short draft", body: "A line, an opening, or a short sketch gives you something concrete to revise." },
+        { title: "Keep a long story going", body: "Keep characters, setting, and direction in the project so you can pick up at the next chapter." },
+        { title: "Keep examples of your taste", body: "Save what you like and what you don’t, in your own words, for the next draft." },
+        { title: "Give feedback in the text", body: "Mark several passages you liked, found boring, or have ideas about, and send them together." },
+        { title: "Make voiceover sound spoken", body: "Revise for the rhythm of speech so the listener can follow on the first pass." },
+        { title: "Write action you can film", body: "Put movement, dialogue, sound, and the last beat on the page." }
+      ],
+      proof: { head: "Example", lab: "Short video script", body: ["Write a 30-second deadpan comedy sketch.", "A meeting room is booked under the name “Quick Question.” At five, security comes to ask it to leave."] },
+      proofNote: "Put movement, dialogue, sound, and the last beat on the page."
     },
 
     "pet-care": {

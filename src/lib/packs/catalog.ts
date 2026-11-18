@@ -26,6 +26,7 @@ export type PackKey =
   | "programming"
   | "data-studio"
   | "talking-head"
+  | "creative-writing"
   | "pet-care";
 
 export type PackMeta = {
@@ -50,6 +51,7 @@ export const packs: PackMeta[] = [
   { key: "programming", slug: "coding", glyph: "⌘", hue: 22, status: "live" },
   { key: "data-studio", slug: "data-studio", glyph: "▦", hue: 190, status: "live" },
   { key: "talking-head", slug: "talking-head", glyph: "▤", hue: 340, status: "polishing" },
+  { key: "creative-writing", slug: "creative-writing", glyph: "✎", hue: 280, status: "coming" },
   { key: "pet-care", slug: "pet-care", glyph: "❥", hue: 95, status: "coming" }
 ];
 

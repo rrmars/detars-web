@@ -12,10 +12,10 @@ export const packsEs: PacksCopy = {
     answer:
       "Un pack es una app entera: te termina una cosa difícil y te acompaña a lo largo de una cosa larga. Cada uno tiene sus propias capacidades, su propio carácter, su propia pantalla. Cuanto más lo usas, mejor te conoce — y ese entendimiento es solo tuyo. Nadie puede quitártelo.",
     gridH2: "Qué hay en la tienda",
-    gridIntro: "Nueve packs, nueve caracteres. Empieza por uno; añade el resto cuando quieras.",
+    gridIntro: "Empieza por un pack y añade los demás cuando quieras.",
     moatsH2: "Dos cosas que mejoran cuanto más tiempo te quedas",
     moats: [
-      "<b>Cuanto más lo usas, mejor te conoce.</b> Todo lo que terminas se va posando, y todos los packs lo comparten — no le explicas lo mismo a nueve apps distintas. Los diez minutos de hoy son diez minutos que le ahorras al tú del año que viene.",
+      "<b>Cuanto más lo usas, mejor te conoce.</b> Todo lo que terminas se va posando, y todos los packs lo comparten — no le explicas lo mismo a cada app por separado. Los diez minutos de hoy son diez minutos que le ahorras al tú del año que viene.",
       "<b>Es tuya, y nadie puede apagarla.</b> Vive en tu propia máquina. No habrá una mañana en la que un correo te avise de que el servicio termina y de que tienes treinta días para exportar tus datos."
     ],
     familyH2: "También en la familia",
@@ -535,6 +535,29 @@ export const packsEs: PacksCopy = {
       },
       proofNote:
         "Muchas cosas que la gente quería decir no llegaron a decirse — no por falta de ideas, sino porque los seis pasos intermedios bastaban para desanimar a cualquiera. Él carga con esos seis. Te queda el que siempre fue tuyo: decirlo."
+    },
+
+    "creative-writing": {
+      name: "Escritura creativa",
+      tagline: "De la idea al borrador, y del borrador a la revisión.",
+      metaTitle: "Escritura creativa | DeTars",
+      metaDescription: "Novelas, guiones, locuciones y vídeos cortos. Cuéntale al editor qué quieres que sienta el público. Puede redactar piezas breves o ayudarte a continuar una historia larga, capítulo a capítulo.",
+      h1: "Escribe una escena y mira qué efecto produce",
+      answer: "Novelas, guiones, locuciones y vídeos cortos. Cuéntale al editor qué quieres que sienta el público. Puede redactar piezas breves o ayudarte a continuar una historia larga, capítulo a capítulo.",
+      stats: [{ n: "Novelas y relatos", l: "Piezas breves e historias largas" }, { n: "Locución y guiones", l: "Escribe para la voz y la cámara" }, { n: "Revisión por pasajes", l: "Envía varios pasajes anotados juntos" }],
+      chips: ["Novelas y relatos", "Locución y guiones", "Revisión por pasajes"],
+      youSend: "Una idea, un borrador o un «esta parte no funciona».",
+      youGet: "Un borrador que puedes seguir revisando y comentarios sobre la frase o el momento exacto.",
+      features: [
+        { title: "Empieza por un borrador breve", body: "Una frase o un comienzo concreto te da algo que revisar." },
+        { title: "Continúa una historia larga", body: "Guarda personajes, ambientación y rumbo en el proyecto para retomar el próximo capítulo." },
+        { title: "Guarda ejemplos de tus gustos", body: "Deja anotado qué te gusta y qué no, con tus palabras, para el próximo borrador." },
+        { title: "Comenta sobre el texto", body: "Marca los pasajes que te gustaron, te aburrieron o te dieron una idea y envíalos juntos." },
+        { title: "Escribe para hablar", body: "Ajusta el ritmo para que el público pueda seguir el texto a la primera." },
+        { title: "Describe acciones que se puedan rodar", body: "Deja escritos los gestos, los diálogos, los sonidos y el remate." }
+      ],
+      proof: { head: "Ejemplo", lab: "Guion para vídeo corto", body: ["Escribe una escena de humor seco de 30 segundos.", "La sala está reservada todo el día a nombre de «Una preguntita». A las cinco, seguridad viene a pedirle que se vaya."] },
+      proofNote: "Deja escritos los gestos, los diálogos, los sonidos y el remate."
     },
 
     "pet-care": {

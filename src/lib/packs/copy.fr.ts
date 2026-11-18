@@ -12,10 +12,10 @@ export const packsFr: PacksCopy = {
     answer:
       "Un pack, c’est une application entière : elle termine pour vous une chose difficile, et elle vous accompagne dans une chose longue. Chacune a ses propres talents, son propre tempérament, son propre écran. Plus vous vous en servez, mieux elle vous connaît — et cette compréhension n’appartient qu’à vous. Personne ne peut vous la prendre.",
     gridH2: "Ce qu’il y a en magasin",
-    gridIntro: "Neuf packs, neuf tempéraments. Commencez par un ; ajoutez les autres quand vous voulez.",
+    gridIntro: "Commencez par un pack, puis ajoutez les autres quand vous voulez.",
     moatsH2: "Deux choses qui s’améliorent à mesure que vous restez",
     moats: [
-      "<b>Plus vous vous en servez longtemps, mieux elle vous connaît.</b> Tout ce que vous terminez se dépose, et tous les packs le partagent — vous n’expliquez pas la même chose à neuf applications différentes. Dix minutes passées aujourd’hui, ce sont dix minutes gagnées pour le vous de l’an prochain.",
+      "<b>Plus vous vous en servez longtemps, mieux elle vous connaît.</b> Tout ce que vous terminez se dépose, et tous les packs le partagent — vous n’expliquez pas la même chose à chaque application séparément. Dix minutes passées aujourd’hui, ce sont dix minutes gagnées pour le vous de l’an prochain.",
       "<b>Elle est à vous, et personne ne peut l’éteindre.</b> Elle vit sur votre propre machine. Il n’y aura pas de matin où un e-mail vous annonce que le service prend fin et que vos données peuvent être exportées sous trente jours."
     ],
     familyH2: "Aussi dans la famille",
@@ -535,6 +535,29 @@ export const packsFr: PacksCopy = {
       },
       proofNote:
         "Beaucoup de choses que les gens voulaient dire n’ont jamais été dites — non par manque d’idées, mais parce que les six étapes du milieu suffisaient à décourager n’importe qui. Il porte ces six-là. Il vous reste celle qui était la vôtre : la dire."
+    },
+
+    "creative-writing": {
+      name: "Écriture créative",
+      tagline: "De l’idée au brouillon, puis d’une version à l’autre.",
+      metaTitle: "Écriture créative | DeTars",
+      metaDescription: "Romans, scénarios, voix off et vidéos courtes. Dites à l’éditeur ce que vous voulez faire ressentir au public. Il peut rédiger les formats courts ou vous aider à poursuivre une histoire chapitre après chapitre.",
+      h1: "Écrivez une scène et voyez l’effet qu’elle produit",
+      answer: "Romans, scénarios, voix off et vidéos courtes. Dites à l’éditeur ce que vous voulez faire ressentir au public. Il peut rédiger les formats courts ou vous aider à poursuivre une histoire chapitre après chapitre.",
+      stats: [{ n: "Romans et nouvelles", l: "Formats courts et récits longs" }, { n: "Voix off et scénarios", l: "Écrire pour la voix et l’image" }, { n: "Retours par passage", l: "Envoyer plusieurs passages annotés" }],
+      chips: ["Romans et nouvelles", "Voix off et scénarios", "Retours par passage"],
+      youSend: "Une idée, un brouillon ou un simple « ce passage ne fonctionne pas ».",
+      youGet: "Un texte à retravailler et des retours sur la réplique ou le moment précis qui fait la différence.",
+      features: [
+        { title: "Commencer par un brouillon court", body: "Une réplique ou une ouverture suffit pour avoir de quoi retravailler." },
+        { title: "Poursuivre un récit long", body: "Gardez les personnages, le décor et la direction dans le projet pour reprendre au chapitre suivant." },
+        { title: "Garder des exemples de vos goûts", body: "Notez ce que vous aimez ou non, avec vos mots, pour la prochaine version." },
+        { title: "Annoter le texte", body: "Regroupez les passages aimés, jugés ennuyeux ou auxquels vous voulez ajouter une idée." },
+        { title: "Écrire pour la voix", body: "Retravaillez le rythme pour que le texte se comprenne dès la première écoute." },
+        { title: "Décrire une action filmable", body: "Inscrivez les gestes, les dialogues, les sons et le dernier temps du gag." }
+      ],
+      proof: { head: "Exemple", lab: "Scénario de vidéo courte", body: ["Écrivez un sketch pince-sans-rire de 30 secondes.", "La salle est réservée toute la journée au nom de « Petite question ». À dix-sept heures, la sécurité vient lui demander de partir."] },
+      proofNote: "Inscrivez les gestes, les dialogues, les sons et le dernier temps du gag."
     },
 
     "pet-care": {

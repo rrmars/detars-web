@@ -8,10 +8,10 @@ export const packsDe: PacksCopy = {
     h1: "Apps, die nützlich sind, Spaß machen <span class='o'>und nur dir gehören.</span>",
     answer: "Ein Pack ist eine ganze App: Es erledigt etwas Schwieriges für dich und begleitet dich bei etwas Langfristigem. Jedes hat eigene Fähigkeiten, ein eigenes Temperament, eine eigene Oberfläche. Je mehr du es nutzt, desto besser kennt es dich — und dieses Verständnis gehört nur dir. Niemand kann es dir wegnehmen.",
     gridH2: "Was im Store ist",
-    gridIntro: "Neun Packs, neun Temperamente. Fang mit einem an; nimm die anderen dazu, wann du willst.",
+    gridIntro: "Fang mit einem Pack an; die anderen kannst du jederzeit dazunehmen.",
     moatsH2: "Zwei Dinge, die mit der Zeit immer besser werden",
     moats: [
-      "<b>Je länger du es nutzt, desto besser kennt es dich.</b> Alles Erledigte bleibt erhalten, und alle Packs teilen es — du erklärst nicht neun verschiedenen Apps dasselbe. Zehn Minuten heute sind zehn gesparte Minuten für dein Ich im nächsten Jahr.",
+      "<b>Je länger du es nutzt, desto besser kennt es dich.</b> Alles Erledigte bleibt erhalten, und alle Packs teilen es — du erklärst nicht jeder App einzeln dasselbe. Zehn Minuten heute sind zehn gesparte Minuten für dein Ich im nächsten Jahr.",
       "<b>Es gehört dir, und niemand kann es abschalten.</b> Es lebt auf deinem eigenen Rechner. Es wird keinen Morgen geben, an dem eine E-Mail das Ende des Dienstes ankündigt und dir dreißig Tage zum Datenexport gibt."
     ],
     familyH2: "Auch Teil der Familie",
@@ -319,6 +319,29 @@ export const packsDe: PacksCopy = {
       },
       proofNote: "Vieles, das Menschen sagen wollten, blieb ungesagt — nicht mangels Ideen, sondern weil die sechs Schritte dazwischen jeden abschrecken konnten. Diese sechs übernimmt es. Dir bleibt der eine, der deiner war: es zu sagen."
     },
+    "creative-writing": {
+      name: "Kreatives Schreiben",
+      tagline: "Von der Idee zum Entwurf, vom Entwurf zur Überarbeitung.",
+      metaTitle: "Kreatives Schreiben | DeTars",
+      metaDescription: "Romane, Drehbücher, Sprechertexte und Kurzvideos. Sag dem Editor, was dein Publikum fühlen soll. Er entwirft kurze Texte oder hilft dir, eine längere Geschichte Kapitel für Kapitel weiterzuschreiben.",
+      h1: "Schreib eine Szene und schau, wie sie wirkt",
+      answer: "Romane, Drehbücher, Sprechertexte und Kurzvideos. Sag dem Editor, was dein Publikum fühlen soll. Er entwirft kurze Texte oder hilft dir, eine längere Geschichte Kapitel für Kapitel weiterzuschreiben.",
+      stats: [{ n: "Romane und Erzählungen", l: "Kurze Entwürfe und lange Geschichten" }, { n: "Sprechertexte und Drehbücher", l: "Für Stimme und Kamera schreiben" }, { n: "Feedback zu Textstellen", l: "Markierte Stellen zusammen abschicken" }],
+      chips: ["Romane und Erzählungen", "Sprechertexte und Drehbücher", "Feedback zu Textstellen"],
+      youSend: "Eine Idee, ein Entwurf oder einfach: „Diese Stelle wirkt noch nicht.“",
+      youGet: "Einen Entwurf zum Weiterarbeiten und Rückmeldung zu der Zeile oder dem Moment, auf den es ankommt.",
+      features: [
+        { title: "Mit einem kurzen Entwurf anfangen", body: "Eine Zeile oder ein Einstieg gibt dir etwas Konkretes zum Überarbeiten." },
+        { title: "Eine lange Geschichte fortsetzen", body: "Halte Figuren, Schauplatz und Richtung im Projekt fest, um beim nächsten Kapitel weiterzumachen." },
+        { title: "Beispiele für deinen Geschmack sammeln", body: "Notiere in deinen eigenen Worten, was dir gefällt und was nicht." },
+        { title: "Direkt im Text Rückmeldung geben", body: "Markiere Stellen, die dir gefallen, die dich langweilen oder zu denen du eine Idee hast, und schick sie zusammen ab." },
+        { title: "Fürs Sprechen schreiben", body: "Passe den Rhythmus so an, dass man den Text beim ersten Hören versteht." },
+        { title: "Filmbares aufschreiben", body: "Schreib Bewegungen, Dialog, Geräusche und den letzten Moment der Szene auf." }
+      ],
+      proof: { head: "Beispiel", lab: "Kurzvideoskript", body: ["Schreib eine 30-Sekunden-Szene mit trockenem Humor.", "Der Besprechungsraum ist den ganzen Tag auf „Kurze Frage“ gebucht. Um fünf kommt der Sicherheitsdienst und bittet sie zu gehen."] },
+      proofNote: "Schreib Bewegungen, Dialog, Geräusche und den letzten Moment der Szene auf."
+    },
+
     "pet-care": {
       name: "Tierbetreuung",
       tagline: "Sie können es dir nicht sagen. Du kannst nur raten — außer jemand behält den Überblick",
