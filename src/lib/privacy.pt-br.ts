@@ -10,7 +10,7 @@ export function privacyPtBr(_href: Href): PageContent {
     kicker: "Informações legais",
     h1: "Política de Privacidade",
     doc: true,
-    updated: "Última atualização: 2 de outubro de 2026",
+    updated: "Última atualização: 30 de novembro de 2026",
     notice: `Esta é uma tradução da <a href="${withLocale("en", "/privacy")}" hreflang="en">Política de Privacidade em inglês</a>. Em caso de divergência, prevalece a versão em inglês.`,
     answer: "O aplicativo DeTars mantém suas conversas e sua memória no seu próprio dispositivo. Para operar contas, créditos e os modelos oficiais, tratamos dados pessoais limitados: dados da conta, chaves de dispositivos, registros de uso e registros de pedidos. Não armazenamos o conteúdo dos seus prompts ou das respostas em nossos bancos de dados e não vendemos dados pessoais.",
     sections: [
@@ -21,8 +21,8 @@ export function privacyPtBr(_href: Href): PageContent {
       {
         h2: "2. Dados que ficam no seu dispositivo", id: "local",
         blocks: [
-          { type: "p", html: "O aplicativo DeTars roda no seu computador. Suas conversas, a memória que o aplicativo constrói e os arquivos com que ele trabalha são armazenados no seu próprio disco, e novas memórias exigem sua confirmação antes de serem salvas. Você pode excluí-los do seu dispositivo a qualquer momento." },
-          { type: "p", html: "Dois tipos de dados saem do seu dispositivo. Quando o aplicativo envia uma solicitação a um modelo de IA, o conteúdo dessa solicitação é enviado ao provedor do modelo (veja a seção 4). Se você se comunica com o DeTars por um aplicativo de chat como Telegram, Slack, Feishu ou WeChat, essas mensagens passam pelo serviço desse aplicativo e estão sujeitas à política de privacidade dele." }
+          { type: "p", html: "O aplicativo DeTars roda no seu computador. Suas conversas, a memória que o aplicativo constrói e os arquivos com que ele trabalha são armazenados no seu próprio disco. Você pode visualizá-los e excluí-los no seu dispositivo a qualquer momento." },
+          { type: "p", html: "Para executar um recurso que você usa, o conteúdo de que ele precisa — como prompts, arquivos, áudio ou transcrições — é enviado, diretamente ou pelo nosso gateway, aos provedores de IA, de voz ou de outros serviços que o executam, de acordo com as políticas deles (veja a seção 4). Se você se comunica com o DeTars por um aplicativo de chat como Telegram, Slack, Feishu ou WeChat, essas mensagens passam pelo serviço desse aplicativo e estão sujeitas à política de privacidade dele." }
         ]
       },
       {
@@ -65,6 +65,7 @@ export function privacyPtBr(_href: Href): PageContent {
             "<b>Google:</b> login.",
             "<b>Paddle:</b> pagamentos, como Merchant of Record.",
             "<b>OpenRouter e os provedores de modelos para os quais ele encaminha as solicitações:</b> geração de respostas dos modelos oficiais.",
+            "<b>Outros provedores de IA, voz e serviços:</b> execução dos recursos que você escolhe usar.",
             "<b>GitHub Pages:</b> hospedagem deste site."
           ] },
           { type: "p", html: "Esses provedores podem tratar dados pessoais em outros países, incluindo os Estados Unidos. Também podemos divulgar dados pessoais quando exigido por lei ou para proteger o DeTars e seus usuários contra fraudes ou abusos." }

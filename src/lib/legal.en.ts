@@ -68,7 +68,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
                 "Each request to an official model uses credits according to its token usage: what you send, and what the model writes back. Different models use credits at different rates.",
                 "The app shows what each request cost, so you can see where your credits went.",
                 "The list of official models and their rates can change over time. A change never applies to requests that have already completed.",
-                "Credits work only inside the DeTars app, for DeTars’s official models. They are not money: they have no cash value and cannot be withdrawn, transferred or resold."
+                "Credits work only within DeTars, for official models and other features priced in credits. They are not money: they have no cash value and cannot be withdrawn, transferred or resold."
               ]
             }
           ]
@@ -88,7 +88,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
           blocks: [
             {
               type: "p",
-              html: `A pack whose credits are completely unused can be refunded in full within 14 days of purchase. The details are in our ${link("/refund", "Refund Policy")}, and credits are covered by our ${link("/terms", "Terms of Service")}.`
+              html: `Purchases are generally final and non-refundable. The details are in our ${link("/refund", "Refund Policy")}, and credits are covered by our ${link("/terms", "Terms of Service")}.`
             }
           ]
         }
@@ -105,7 +105,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
       doc: true,
       updated: LEGAL_TERMS_UPDATED.en,
       answer:
-        "These terms govern your use of DeTars. Credits are prepaid usage inside the app for DeTars’s official models and other features priced in credits: purchased credits do not expire, and they have no cash value. Payments are processed by Paddle as Merchant of Record. The Services and AI output are provided as is, and these terms are governed by the laws of Singapore, with disputes resolved by arbitration in Singapore.",
+        "These terms govern your use of DeTars. Credits are prepaid usage inside the app for DeTars’s official models and other features priced in credits: purchased credits do not expire, and they have no cash value. Purchases are generally final. Payments are processed by Paddle as Merchant of Record. The Services and AI output are provided as is, and these terms are governed by the laws of Singapore, with disputes resolved by arbitration in Singapore.",
       sections: [
         {
           h2: "1. Agreement",
@@ -127,12 +127,17 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
             {
               type: "p",
               html:
-                "DeTars is a desktop AI assistant app for macOS and Windows that runs on your own computer. You may use it with your own API keys from 20+ model providers, at no charge from us; your use of those providers is governed by your agreement with them. Optionally, you may buy DeTars credits to use DeTars’s official models inside the app without managing your own keys."
+                "DeTars is a desktop AI assistant app that runs on your own computer. You may use it with your own API keys from 20+ model providers, at no charge from us; your use of those providers is governed by your agreement with them. Optionally, you may buy DeTars credits to use DeTars’s official models inside the app without managing your own keys."
             },
             {
               type: "p",
               html:
-                "Use of the DeTars app by or on behalf of an organization that, together with its affiliates, has more than 88 employees or more than US$2.88 million in revenue in its most recent fiscal year requires a paid commercial license from DeTars. Until DeTars formally announces, on this website or in the app, that the commercial license is available for purchase, such organizations may use the app free of charge. After that announcement, they may continue to use it free of charge for a transition period of 188 days from the announcement date; continued use after that requires a commercial license. Use by an individual for non-work purposes is not affected. Free use in these Terms refers only to the license to use the DeTars app; DeTars credits, official model services, paid features and other paid services are charged separately under their own prices and terms."
+                "Use of the DeTars app by or on behalf of an organization that, together with its affiliates, has more than 28 employees or more than US$880,000 in revenue in its most recent fiscal year requires a paid commercial license from DeTars. DeTars reasonably determines whether an organization meets these thresholds, including what counts as revenue; if you are unsure, contact us. Until DeTars formally announces, on this website or in the app, that the commercial license is available for purchase, such organizations may use the app free of charge. After that announcement, they may continue to use it free of charge for a transition period of 188 days from the announcement date; continued use after that requires a commercial license. An organization that first exceeds these thresholds after the announcement, including through an acquisition, will be given a reasonable period to obtain a commercial license. Use by an individual for non-work purposes is not affected. Free use in these Terms refers only to the license to use the DeTars app; DeTars credits, official model services, paid Packs, paid features and other paid services are charged separately under their own prices and terms. The app is also subject to the license agreement included in the app."
+            },
+            {
+              type: "p",
+              html:
+                "Some Packs and features may be offered for a fee, as a subscription, a one-time purchase or for credits. What is included, the price and any renewal terms are shown before you buy. Subscriptions renew automatically until you cancel, and cancellation takes effect at the end of the current billing period. We may change or discontinue Packs and paid features at our discretion; a one-time purchase gives you the right to use the Pack while we continue to offer it."
             }
           ]
         },
@@ -161,12 +166,11 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
                 `Credits are sold in packs. 1 USD = ${CREDITS_PER_USD} credits. Current packs are listed on our ${link("/pricing", "pricing page")}.`,
                 "Credits are used in two ways: (a) for DeTars’s official models, consumed per request according to the model’s token usage, with the cost of each request shown in the app; and (b) for other paid features and services priced in credits, such as fixed-price tasks or deliverable packages, where we offer them.",
                 "Features priced in credits are charged according to the pricing shown in the app for that feature. The pricing may be a fixed price, or based on the actual work done, in which case the final amount may only be known after the task finishes.",
-                `Credits used for failed or interrupted tasks are handled under our ${link("/refund", "Refund Policy")}. Credits are not returned because a result delivered as described does not meet your expectations, or because you change the scope of the task.`,
+                "Credits are generally not returned once used, including when a result does not meet your expectations or you change the scope of a task. We may restore credits at our discretion, for example when a task fails because of a problem on our side.",
                 "We may change credit packs, prices, the official models and their rates, and the features priced in credits and their prices, at any time at our discretion. Changes never apply to requests or tasks that have already completed.",
-                "Credits may be used only inside the DeTars app.",
+                "Credits may be used only within the Services.",
                 "Credits are not money. They have no cash value and cannot be withdrawn, transferred, resold or exchanged. They are bound to your DeTars account.",
-                "<b>Purchased credits do not expire.</b>",
-                "If we discontinue the official-model service, we will notify you at least 30 days in advance, by email and in the app."
+                "<b>Purchased credits do not expire.</b>"
               ]
             }
           ]
@@ -179,11 +183,11 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
               type: "list",
               items: [
                 "Paddle.com is the Merchant of Record and reseller for all purchases. Paddle processes your payment and handles sales tax and VAT, invoices and refunds.",
-                `${buyerTerms} apply to every purchase of credits, in addition to these Terms.`,
+                `${buyerTerms} apply to every purchase, in addition to these Terms.`,
                 "Prices are in US dollars and include applicable sales tax or VAT, which Paddle calculates at checkout.",
                 "Purchases are initiated in the DeTars app, which opens a Paddle checkout. We never see or store your full card number.",
                 "We may limit purchases, for example on new accounts or to prevent fraud.",
-                "We may refuse or cancel any order at our discretion, for example where we suspect fraud. If we cancel an order before the credits are delivered, the payment will be refunded."
+                "We may refuse or cancel any order at our discretion, for example where we suspect fraud. If we cancel an order before what you bought is delivered, the payment will be refunded."
               ]
             }
           ]
@@ -194,7 +198,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
           blocks: [
             {
               type: "p",
-              html: `Except as set out in our ${link("/refund", "Refund Policy")} or where required by law, all payments are non-refundable.`
+              html: `All purchases are final and non-refundable, except where required by law or by ${buyerTerms}. We may grant refunds at our discretion; see our ${link("/refund", "Refund Policy")}.`
             },
             {
               type: "p",
@@ -212,7 +216,9 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
               type: "list",
               items: [
                 "use the Services to create, store or share unlawful content, or to engage in any unlawful activity;",
-                "extract, proxy or resell access to the official models or our API;",
+                "record, transcribe or analyze other people’s conversations without the notice or consent the law requires;",
+                "clone or imitate a person’s voice without their permission, or present synthetic speech as something they actually said;",
+                "resell or share access to the official models, our API or your account (using Outputs in your own work or for your clients is not reselling access);",
                 "circumvent rate limits, purchase limits or any other limits of the Services;",
                 "attack, probe, overload or disrupt the Services, or interfere with other users’ use of them;",
                 "reverse engineer the official-model service, or circumvent its security or authentication measures;",
@@ -263,12 +269,17 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
           ]
         },
         {
-          h2: "11. AI output",
+          h2: "11. AI output and agent actions",
           blocks: [
             {
               type: "p",
               html:
                 "AI models make mistakes. Outputs may be inaccurate, incomplete or out of date, and you are solely responsible for your use of them. You should independently verify any important information before relying on it."
+            },
+            {
+              type: "p",
+              html:
+                "DeTars can act on your computer. Depending on the permissions you give it, it may read, create, change or delete files, run commands, and send messages or data to other apps and services. You decide what it may access, and you are responsible for reviewing important actions and keeping backups of data that matters to you. To the extent permitted by law, DeTars is not responsible for loss or damage resulting from actions taken within the permissions you granted."
             },
             {
               type: "p",
@@ -292,7 +303,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
             {
               type: "p",
               html:
-                "We may modify, suspend or discontinue any part of the Services, including features, official models and their rates, at any time at our discretion. If we discontinue the official-model service, we will give you at least 30 days’ notice, by email and in the app."
+                "We may modify, suspend or discontinue any part of the Services, including features, Packs, official models and their rates, at any time at our discretion."
             }
           ]
         },
@@ -402,7 +413,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
             {
               type: "list",
               items: [
-                `<b>Entire agreement.</b> These Terms, together with our ${link("/privacy", "Privacy Policy")}, our ${link("/refund", "Refund Policy")} and, for purchases, ${buyerTerms}, are the entire agreement between you and DeTars regarding the Services.`,
+                `<b>Entire agreement.</b> These Terms, together with our ${link("/privacy", "Privacy Policy")}, our ${link("/refund", "Refund Policy")}, the license agreement included in the app and, for purchases, ${buyerTerms}, are the entire agreement between you and DeTars regarding the Services.`,
                 "<b>Severability.</b> If any provision of these Terms is held invalid or unenforceable, that provision will be enforced to the maximum extent permissible, and the remaining provisions will remain in full force and effect.",
                 "<b>No waiver.</b> Our failure to enforce any provision of these Terms is not a waiver of our right to enforce it later.",
                 "<b>Assignment.</b> We may assign or transfer these Terms, in whole or in part, without your consent. You may not assign or transfer these Terms without our prior written consent.",
@@ -455,12 +466,12 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
             {
               type: "p",
               html:
-                "The DeTars app runs on your computer. Your conversations, the memory the app builds and the files it works with are stored on your own disk, and new memories require your confirmation before they are saved. You may delete them from your device at any time."
+                "The DeTars app runs on your computer. Your conversations, the memory the app builds and the files it works with are stored on your own disk. You may view and delete them on your device at any time."
             },
             {
               type: "p",
               html:
-                "Two kinds of data leave your device. When the app sends a request to an AI model, the content of that request is sent to the model’s provider (see section 4). If you communicate with DeTars through a chat app such as Telegram, Slack, Feishu or WeChat, those messages pass through that app’s service and are subject to its own privacy policy."
+                "To perform a feature you use, the content it needs — such as prompts, files, audio or transcripts — is sent to the AI, speech or other service providers that carry it out, either directly or through our gateway, under their own policies (see section 4). If you communicate with DeTars through a chat app such as Telegram, Slack, Feishu or WeChat, those messages pass through that app’s service and are subject to its own privacy policy."
             }
           ]
         },
@@ -546,6 +557,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
                 "<b>Google:</b> sign-in.",
                 "<b>Paddle:</b> payments, as Merchant of Record.",
                 "<b>OpenRouter and the model providers it routes to:</b> generating responses from the official models.",
+                "<b>Other AI, speech and service providers:</b> carrying out features you choose to use.",
                 "<b>GitHub Pages:</b> hosting this website."
               ]
             },
@@ -644,52 +656,34 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
     refund: {
       title: "Refund Policy | DeTars",
       description:
-        "DeTars purchases are final, except that a credit pack whose credits are completely unused can be refunded in full within 14 days of purchase.",
+        "DeTars purchases are final and non-refundable, except where the law or Paddle’s Buyer Terms require otherwise. We may still grant refunds at our discretion.",
       kicker: "Legal",
       h1: "Refund Policy",
       doc: true,
       updated: LEGAL_UPDATED.en,
-      answer: `All purchases are final, except that a credit pack whose credits are completely unused can be refunded in full within 14 days of purchase. To request a refund, email ${mailto} with your account email address and order ID.`,
+      answer: `All purchases are final and non-refundable, except where the law or Paddle’s Buyer Terms require otherwise. If something went wrong, email ${mailto} with your account email address and order ID, and we may grant a refund at our discretion.`,
       sections: [
         {
           h2: "1. General",
           blocks: [
             {
               type: "p",
-              html: "Except as set out in this policy or where required by law, all purchases are final and non-refundable."
+              html: `All purchases, including credit packs, Pack subscriptions and one-time purchases, are final and non-refundable, except where required by law or by ${buyerTerms}. Cancelling a subscription stops future renewals; it does not refund the current billing period.`
             }
           ]
         },
         {
-          h2: "2. Unused credit packs",
+          h2: "2. Discretionary refunds",
           blocks: [
             {
               type: "p",
               html:
-                "A credit pack whose credits are <b>completely unused</b> is eligible for a full refund if you request it within <b>14 days</b> of purchase."
+                "We may, at our discretion, grant refunds or restore credits in other cases. Doing so does not oblige us to do the same in any other case."
             }
           ]
         },
         {
-          h2: "3. Used credit packs",
-          blocks: [
-            {
-              type: "p",
-              html: "Once any credits from a pack have been used, that pack is not refundable, except where required by law."
-            }
-          ]
-        },
-        {
-          h2: "4. Cancelled orders",
-          blocks: [
-            {
-              type: "p",
-              html: `If we cancel an order before the credits are delivered, as described in our ${link("/terms", "Terms of Service")}, the payment will be refunded.`
-            }
-          ]
-        },
-        {
-          h2: "5. How to request a refund",
+          h2: "3. How to request a refund",
           blocks: [
             {
               type: "p",
@@ -698,46 +692,36 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
           ]
         },
         {
-          h2: "6. Discretionary refunds",
+          h2: "4. How refunds are processed",
           blocks: [
             {
               type: "p",
               html:
-                "We may, at our discretion, grant refunds in other cases. Doing so does not oblige us to grant a refund in any other case."
+                "Approved refunds are issued through Paddle, our Merchant of Record, to your original payment method. The refunded credits or purchase are removed from your account. The time it takes for the funds to arrive depends on your bank or card issuer."
             }
           ]
         },
         {
-          h2: "7. How refunds are processed",
+          h2: "5. Chargebacks",
           blocks: [
             {
               type: "p",
               html:
-                "Approved refunds are issued through Paddle, our Merchant of Record, to your original payment method. The refunded credits are removed from your account. The time it takes for the funds to arrive depends on your bank or card issuer."
+                "If you have a problem with a purchase, please contact us before disputing the payment with your bank or card issuer. If a payment is charged back or otherwise reversed, we will remove the related credits or purchase from your account, and we may suspend your account and dispute the chargeback."
             }
           ]
         },
         {
-          h2: "8. Chargebacks",
+          h2: "6. Your statutory rights",
           blocks: [
             {
               type: "p",
-              html:
-                "If you have a problem with a purchase, please contact us before disputing the payment with your bank or card issuer. If a payment is charged back or otherwise reversed, we will remove the related credits from your account, and we may suspend your account and dispute the chargeback."
+              html: `Nothing in this policy affects your statutory rights as a consumer under the law of the country where you live. Our ${link("/terms", "Terms of Service")} govern your purchases generally.`
             }
           ]
         },
         {
-          h2: "9. Your statutory rights",
-          blocks: [
-            {
-              type: "p",
-              html: `Nothing in this policy affects your statutory rights as a consumer under the law of the country where you live. ${buyerTerms} also apply to your purchase, and our ${link("/terms", "Terms of Service")} govern credits generally.`
-            }
-          ]
-        },
-        {
-          h2: "10. Contact",
+          h2: "7. Contact",
           blocks: [
             {
               type: "p",

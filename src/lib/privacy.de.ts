@@ -12,7 +12,7 @@ export function privacyDe(_href: Href): PageContent {
     kicker: "Rechtliches",
     h1: "Datenschutzerklärung",
     doc: true,
-    updated: "Zuletzt aktualisiert: 2. Oktober 2026",
+    updated: "Zuletzt aktualisiert: 30. November 2026",
     notice: `Diese Seite ist eine deutsche Übersetzung der <a href="${withLocale("en", "/privacy")}" hreflang="en">englischen Fassung</a>. Bei Abweichungen ist die englische Fassung maßgeblich.`,
     answer: "Die DeTars-App speichert deine Gespräche und dein Gedächtnis auf deinem eigenen Gerät. Für den Betrieb von Konten, Credits und offiziellen Modellen verarbeiten wir begrenzte personenbezogene Daten: Kontodaten, Geräteschlüssel, Nutzungsaufzeichnungen und Bestelldaten. Wir speichern die Inhalte deiner Prompts oder Antworten nicht in unseren Datenbanken und verkaufen keine personenbezogenen Daten.",
     sections: [
@@ -24,8 +24,8 @@ export function privacyDe(_href: Href): PageContent {
         h2: "2. Daten, die auf deinem Gerät bleiben",
         id: "local",
         blocks: [
-          { type: "p", html: "Die DeTars-App läuft auf deinem Computer. Deine Gespräche, das von der App aufgebaute Gedächtnis und die Dateien, mit denen sie arbeitet, werden auf deiner eigenen Festplatte gespeichert. Neue Erinnerungen erfordern vor dem Speichern deine Bestätigung. Du kannst sie jederzeit von deinem Gerät löschen." },
-          { type: "p", html: "Zwei Arten von Daten verlassen dein Gerät. Wenn die App eine Anfrage an ein KI-Modell sendet, wird der Inhalt dieser Anfrage an den Modellanbieter gesendet (siehe Abschnitt 4). Wenn du über eine Chat-App wie Telegram, Slack, Feishu oder WeChat mit DeTars kommunizierst, durchlaufen diese Nachrichten den Dienst dieser App und unterliegen deren eigener Datenschutzerklärung." }
+          { type: "p", html: "Die DeTars-App läuft auf deinem Computer. Deine Gespräche, das von der App aufgebaute Gedächtnis und die Dateien, mit denen sie arbeitet, werden auf deiner eigenen Festplatte gespeichert. Du kannst sie jederzeit auf deinem Gerät ansehen und löschen." },
+          { type: "p", html: "Um eine Funktion auszuführen, die du nutzt, werden die dafür nötigen Inhalte – etwa Prompts, Dateien, Audio oder Transkripte – direkt oder über unser Gateway an die KI-, Sprach- oder sonstigen Dienstanbieter gesendet, die sie ausführen, gemäß deren eigenen Richtlinien (siehe Abschnitt 4). Wenn du über eine Chat-App wie Telegram, Slack, Feishu oder WeChat mit DeTars kommunizierst, durchlaufen diese Nachrichten den Dienst dieser App und unterliegen deren eigener Datenschutzerklärung." }
         ]
       },
       {
@@ -72,6 +72,7 @@ export function privacyDe(_href: Href): PageContent {
             "<b>Google:</b> Anmeldung.",
             "<b>Paddle:</b> Zahlungen als Merchant of Record.",
             "<b>OpenRouter und die Modellanbieter, an die es weiterleitet:</b> Erzeugung von Antworten der offiziellen Modelle.",
+            "<b>Weitere KI-, Sprach- und Dienstanbieter:</b> Ausführung der Funktionen, die du nutzt.",
             "<b>GitHub Pages:</b> Hosting dieser Website."
           ] },
           { type: "p", html: "Diese Anbieter können personenbezogene Daten in anderen Ländern als deinem eigenen verarbeiten, einschließlich der Vereinigten Staaten. Wir können personenbezogene Daten auch offenlegen, wenn dies gesetzlich vorgeschrieben ist oder um DeTars und seine Nutzer vor Betrug oder Missbrauch zu schützen." }
