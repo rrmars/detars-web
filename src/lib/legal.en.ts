@@ -21,12 +21,12 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
   return {
     pricing: {
       title: "DeTars pricing | Free with your own keys, credits if you want them",
-      description: `DeTars is free with your own API keys. Optional DeTars credits for official models: 1 USD = ${CREDITS_PER_USD} credits, tax included, and purchased credits never expire.`,
+      description: `DeTars is free with your own API keys. Optional DeTars credits for official models: 1 USD = ${CREDITS_PER_USD} credits, tax included.`,
       kicker: "Pricing",
       h1: "Free with your keys. <span class='o'>Credits if you want them.</span>",
       updated: LEGAL_UPDATED.en,
       answer:
-        "DeTars costs nothing to use with your own API keys from 20+ model providers. If you would rather not manage keys, you can buy DeTars credits and use DeTars’s official models inside the app. 1 USD = 100 credits, prices include tax, and purchased credits never expire.",
+        "DeTars costs nothing to use with your own API keys from 20+ model providers. If you would rather not manage keys, you can buy DeTars credits and use DeTars’s official models inside the app. 1 USD = 100 credits, and prices include tax.",
       sections: [
         {
           h2: "Credit packs",
@@ -43,7 +43,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
               items: [
                 `<b>1 USD = ${CREDITS_PER_USD} credits.</b> Every pack is priced at the same rate.`,
                 "<b>Tax included.</b> Prices are in US dollars and already include any sales tax or VAT, which Paddle works out at checkout.",
-                "<b>Credits never expire.</b> Credits you buy stay in your account until you use them.",
+                "<b>Credit validity.</b> Any validity period is shown when you buy. We may adjust the credit rules from time to time.",
                 "<b>Packs and prices may change.</b> The packs above are the ones currently on sale."
               ]
             }
@@ -105,7 +105,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
       doc: true,
       updated: LEGAL_TERMS_UPDATED.en,
       answer:
-        "These terms govern your use of DeTars. Credits are prepaid usage inside the app for DeTars’s official models and other features priced in credits: purchased credits do not expire, and they have no cash value. Purchases are generally final. Payments are processed by Paddle as Merchant of Record. The Services and AI output are provided as is, and these terms are governed by the laws of Singapore, with disputes resolved by arbitration in Singapore.",
+        "These terms govern your use of DeTars. Credits are prepaid usage inside the app for DeTars’s official models and other features priced in credits: they have no cash value, and any validity period is shown when you buy them. Purchases are generally final. Payments are processed by Paddle as Merchant of Record. The Services and AI output are provided as is, and these terms are governed by the laws of Singapore, with disputes resolved by arbitration in Singapore.",
       sections: [
         {
           h2: "1. Agreement",
@@ -170,7 +170,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
                 "We may change credit packs, prices, the official models and their rates, and the features priced in credits and their prices, at any time at our discretion. Changes never apply to requests or tasks that have already completed.",
                 "Credits may be used only within the Services.",
                 "Credits are not money. They have no cash value and cannot be withdrawn, transferred, resold or exchanged. They are bound to your DeTars account.",
-                "<b>Purchased credits do not expire.</b>"
+                "Any validity period for credits is shown when you buy them. We may change the credit rules at our discretion; a change does not shorten the validity of credits you have already bought."
               ]
             }
           ]

@@ -24,13 +24,13 @@ export function legalZh(href: Href): Record<LegalKey, PageContent> {
   return {
     pricing: {
       title: "DeTars 价格 | 用自己的 key 免费,想省事再买积分",
-      description: `DeTars 用你自己的 API key 完全免费。也可以购买 DeTars 积分使用官方模型:1 美元 = ${CREDITS_PER_USD} 积分,价格含税,购买的积分永不过期。`,
+      description: `DeTars 用你自己的 API key 完全免费。也可以购买 DeTars 积分使用官方模型:1 美元 = ${CREDITS_PER_USD} 积分,价格含税。`,
       kicker: "价格",
       h1: "用自己的 key,免费。<span class='o'>想省事,再买积分。</span>",
       updated: LEGAL_UPDATED.zh,
       notice: notice("/pricing"),
       answer:
-        "用你自己在 20 多家模型服务商的 API key,DeTars 不收任何费用。如果不想自己管理 key,可以购买 DeTars 积分,在 App 里直接使用 DeTars 官方模型。1 美元 = 100 积分,价格含税,购买的积分永不过期。",
+        "用你自己在 20 多家模型服务商的 API key,DeTars 不收任何费用。如果不想自己管理 key,可以购买 DeTars 积分,在 App 里直接使用 DeTars 官方模型。1 美元 = 100 积分,价格含税。",
       sections: [
         {
           h2: "积分包",
@@ -47,7 +47,7 @@ export function legalZh(href: Href): Record<LegalKey, PageContent> {
               items: [
                 `<b>1 美元 = ${CREDITS_PER_USD} 积分。</b>每个积分包都按同一比例定价。`,
                 "<b>价格含税。</b>价格以美元计,已包含适用的销售税或增值税,由 Paddle 在结账时计算。",
-                "<b>积分永不过期。</b>你购买的积分会一直留在账户里,直到用完。",
+                "<b>积分有效期。</b>如有有效期,会在购买时展示。积分规则可能不时调整。",
                 "<b>积分包和价格可能调整。</b>上表是目前在售的积分包。"
               ]
             }
@@ -109,7 +109,7 @@ export function legalZh(href: Href): Record<LegalKey, PageContent> {
       updated: LEGAL_TERMS_UPDATED.zh,
       notice: notice("/terms"),
       answer:
-        "本条款规范您对 DeTars 的使用。积分是在 App 内使用 DeTars 官方模型及其他以积分计价功能的预付用量:购买的积分不会过期,且不具有现金价值。购买原则上不予退款。付款由记录商户 Paddle 处理。本服务及 AI 输出均按“现状”提供,本条款受新加坡法律管辖,争议在新加坡通过仲裁解决。",
+        "本条款规范您对 DeTars 的使用。积分是在 App 内使用 DeTars 官方模型及其他以积分计价功能的预付用量:积分不具有现金价值,如有有效期,以购买时展示为准。购买原则上不予退款。付款由记录商户 Paddle 处理。本服务及 AI 输出均按“现状”提供,本条款受新加坡法律管辖,争议在新加坡通过仲裁解决。",
       sections: [
         {
           h2: "1. 协议",
@@ -174,7 +174,7 @@ export function legalZh(href: Href): Record<LegalKey, PageContent> {
                 "我们可随时自行决定调整积分包、价格、官方模型及其费率,以及以积分计价的功能及其价格。任何调整均不适用于已经完成的请求或任务。",
                 "积分仅可在本服务内使用。",
                 "积分不是货币,不具有现金价值,不得提现、转让、转售或兑换,并与您的 DeTars 账户绑定。",
-                "<b>购买的积分不会过期。</b>"
+                "积分如有有效期,以购买时展示为准。我们可自行决定调整积分规则;调整不会缩短您已购积分的有效期。"
               ]
             }
           ]
