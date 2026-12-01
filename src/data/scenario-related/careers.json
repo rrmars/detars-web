@@ -1,0 +1,154 @@
+{
+  "annecy-nurse-geneva-cross-border-commute-decision": {
+    "cluster": "Cross-border nursing offer and commute",
+    "links": [
+      ["vietnamese-nurse-germany-recognition-route", "Apply the Germany case's sequence of diploma recognition, language and authorized work to the Geneva offer; the German process does not answer Swiss recognition or permit questions.", "direct"],
+      ["thai-engineer-singapore-employment-pass-accept-in-principle-negotiate-before-signing", "Borrow the stay-versus-accept model and put assumptions that materially affect take-home or the start date to the employer in writing; Singapore's pass and deductions are local.", "direct"],
+      ["austin-vs-san-francisco-job-offer-budget", "Stress-test whether a higher salary still wins after transport, housing and benefits; substitute actual Annecy–Geneva commute and insurance costs for the US inputs.", "adjacent"]
+    ]
+  },
+  "austin-vs-san-francisco-job-offer-budget": {
+    "cluster": "Two-city job-offer take-home comparison",
+    "links": [
+      ["uk-job-offer-take-home-monthly-budget", "Use the London–Manchester worksheet as a second example of turning each gross offer into monthly money after deductions and rent; UK pension and loan deductions do not apply to the US offers.", "direct"],
+      ["thai-engineer-singapore-employment-pass-accept-in-principle-negotiate-before-signing", "Use a worked offer negotiation to turn a first-year savings gap into concrete questions about pay and move costs; the Singapore pass and payroll rules are not US inputs.", "direct"],
+      ["annecy-nurse-geneva-cross-border-commute-decision", "Use the stay-versus-commute stress test to see whether transport time and cost could reverse an offer ranking; Swiss permit and insurance rules are not part of the US calculation.", "adjacent"]
+    ]
+  },
+  "bengaluru-engineer-germany-vs-canada": {
+    "cluster": "Skilled migration route comparison for engineers",
+    "links": [
+      ["recife-developer-canada-express-entry-crs-french-and-budget", "Work through a developer's separate Canadian eligibility and ranking calculations, then replace the Brazilian couple's French scores, family assumptions and draw history with the Bengaluru applicant's own.", "direct"],
+      ["casablanca-engineer-lyon-talent-passport-blue-card-out-of-reach-and-ask-the-employer-first", "See how to test a software offer against the correct salary gate and ask the employer which route it will support; France's threshold and fallback categories do not apply in Germany.", "direct"],
+      ["tokyo-backend-job-search-filipino-engineer", "Turn the keep-earning recommendation into a weekly backend search that screens roles for fit, work status and moving cash; substitute German or Canadian hiring and authorization requirements.", "adjacent"],
+      ["berlin-blue-card-first-rental-budget", "Model the next decision if a German offer clears the route: schedule temporary housing, registration and move-in cash around the job start; replace the rents and applicant assumptions.", "adjacent"]
+    ]
+  },
+  "calgary-kenyan-nurse-family-settlement-budget": {
+    "cluster": "Nurse licensing delay and family landing cash",
+    "links": [
+      ["recife-developer-canada-express-entry-crs-french-and-budget", "Compare the Calgary three-month landing budget for another household with a nurse, then reprice housing and child costs; the Express Entry scoring is irrelevant to a family with PR.", "adjacent"],
+      ["filipino-nurse-uk-nhs-2027", "Compare a nurse's funded move and family-later scenario with settling together before RN pay; NHS registration, deployment and sponsorship are not Alberta licensing rules.", "direct"],
+      ["japanese-nurse-australia-ahpra-stream-b-nclex-osaka-english-scores-and-budget", "Use the Australian case's staged exam and registration budget to decide which costs need funding before the first clinical paycheck; do not assume Alberta requires the same tests or pathway.", "direct"]
+    ]
+  },
+  "filipino-nurse-uk-nhs-2027": {
+    "cluster": "Overseas nursing registration, recruitment and move funding",
+    "links": [
+      ["vietnamese-nurse-germany-recognition-route", "Compare how to sequence recognition, language, employment and migration and check agency fees before paying; German recognition and fee rules do not settle Philippine deployment or NHS sponsorship.", "direct"],
+      ["korean-nurse-us-nclex-eb3-new-york-route", "Use the self-managed credentialing versus agency comparison to scrutinize recruiter obligations, repayment clauses and savings exposure; New York licensure and EB-3 do not govern UK deployment.", "direct"],
+      ["calgary-kenyan-nurse-family-settlement-budget", "Stress-test the expense of bringing a family before nursing income starts, using the Calgary runway model rather than its prices or licensing assumptions.", "adjacent"],
+      ["uk-job-offer-take-home-monthly-budget", "Once an NHS pay band and location are known, rebuild the English net-pay-versus-rent comparison using actual pension and deductions rather than assuming the example's Plan 2 loan applies.", "adjacent"]
+    ]
+  },
+  "hanoi-couple-japan-student-vs-ssw-budgets-and-repayment": {
+    "cluster": "Japan language school versus skilled work and debt repayment",
+    "links": [
+      ["thai-caregiver-japan-ssw-kaigo-route", "Use the kaigo breakdown of tests, broker fees and net wages to build a per-person SSW budget; use the couple's own occupations, tests and Vietnamese placement rules.", "direct"],
+      ["indonesia-cook-japan-ssw-food-service-pause", "See how a sector-specific hiring pause changes when to release placement money and count a first payday; verify the Hanoi couple's separate sectors and applicant channels.", "direct"],
+      ["seoul-six-month-korean-course-indonesian-student", "Stress-test the language-school branch by separating proof of funds from actually spendable cash and excluding hoped-for part-time income; Korean permission and tuition rules are not Japanese ones.", "adjacent"],
+      ["brazilian-couple-portugal-cplp-vs-ireland", "Compare another couple's study-work versus residence decision using separate work rights and a six-month runway for each route; the Irish and Portuguese permissions are not Japanese status rules.", "direct"]
+    ]
+  },
+  "indonesia-cook-japan-ssw-food-service-pause": {
+    "cluster": "Japan SSW sector gates, test preparation and placement fees",
+    "links": [
+      ["thai-caregiver-japan-ssw-kaigo-route", "Compare fee checks, test preparation and job-ready cash across two SSW sectors; the Thai kaigo openings, exam schedule and fees do not establish access to Indonesian food-service hiring.", "direct"],
+      ["hanoi-couple-japan-student-vs-ssw-budgets-and-repayment", "Use the couple's SSW-versus-study and repayment budgets to test whether paying for any alternative while food-service hiring is paused makes financial sense; Vietnam's credentials and sectors must be checked independently.", "adjacent"],
+      ["vietnamese-nurse-germany-recognition-route", "Borrow the distinction between a named recruitment programme and an individually usable route to screen broker promises; the German programme and fee law do not apply to Indonesian placement.", "adjacent"]
+    ]
+  },
+  "japanese-nurse-australia-ahpra-stream-b-nclex-osaka-english-scores-and-budget": {
+    "cluster": "Australian RN exams, English scores and qualification budget",
+    "links": [
+      ["nepal-nurse-australia-english-test", "Use the same Australian RN destination's test comparison to pick an English route and reserve a retake budget; confirm targets, test availability and prices for the Osaka applicant separately.", "direct"],
+      ["korean-nurse-us-nclex-eb3-new-york-route", "Compare how internationally trained nurses sequence credentials and NCLEX spending, while keeping New York eligibility, English requirements and US immigration separate from Australian registration.", "direct"],
+      ["vietnamese-nurse-germany-recognition-route", "Compare a second funded RN transition in which language and recognition drive both timing and first-year cash; German recognition and recruiter rules do not govern Ahpra.", "direct"],
+      ["melbourne-cost-of-living-new-arrival", "After exam costs, extend the budget to rent, health cover and cash through the first payday; replace Melbourne prices with the actual Australian job location.", "adjacent"]
+    ]
+  },
+  "korean-nurse-us-nclex-eb3-new-york-route": {
+    "cluster": "NCLEX credentialing and nurse-agency contract checks",
+    "links": [
+      ["japanese-nurse-australia-ahpra-stream-b-nclex-osaka-english-scores-and-budget", "Compare exam-site choices, retake risk and when to spend on NCLEX; Australian Stream B, OSCE and English requirements do not establish New York licensure or EB-3 eligibility.", "direct"],
+      ["filipino-nurse-uk-nhs-2027", "Compare how to reserve cash and separate registration, a sponsored job and departure; NHS hiring and Philippine deployment rules cannot predict the US route or wait.", "direct"],
+      ["new-york-renting-move-in-cost-checklist", "Once there is a viable New York job and start date, estimate the first rent, deposit, fees and guarantor cost separately from credentialing; use the actual work location before choosing NYC examples.", "adjacent"]
+    ]
+  },
+  "mexico-remote-design-job-search-plan": {
+    "cluster": "Remote job eligibility, portfolio and pay comparison",
+    "links": [
+      ["nairobi-remote-bookkeeping-career-switch", "Compare how to screen cross-border remote leads for actual client fit, cost out payments and validate demand before giving up income; the Kenyan professional and tax rules are local.", "direct"],
+      ["florianopolis-freelancer-usd-invoicing-simples-nacional", "If a US design lead offers contracting rather than employment, compare the fee-to-bank calculation for the same discipline; recalculate payment costs and Mexican tax instead of copying Brazil's entity choice.", "adjacent"],
+      ["tokyo-backend-job-search-filipino-engineer", "Borrow the weekly search cadence and screen each posting for actual hiring eligibility before tailoring work samples; Tokyo sponsorship and Guadalajara remote hiring are different gates.", "adjacent"]
+    ]
+  },
+  "nairobi-remote-bookkeeping-career-switch": {
+    "cluster": "Build a remote client pipeline before leaving payroll",
+    "links": [
+      ["mexico-remote-design-job-search-plan", "Compare a 12-week remote search that filters who can actually hire you and distinguishes staff pay from contractor revenue; bring your own Kenyan practice and tax constraints.", "direct"],
+      ["toronto-retail-manager-data-analyst-switch", "Use a second keep-earning pivot to choose training from real ads, build work samples alongside a job and delay certificate spending until a skill gap is demonstrated.", "direct"],
+      ["florianopolis-freelancer-usd-invoicing-simples-nacional", "For a USD-paying client, borrow the comparison of what different collection methods actually deliver to the bank; substitute Kenyan tax, costs and payment eligibility for Brazilian assumptions.", "adjacent"],
+      ["manila-online-english-tutor-income-plan", "Compare platform versus direct-client acquisition, payment costs and a monthly cash ramp before reducing payroll hours; tutoring rates and Philippine tax do not transfer to bookkeeping.", "adjacent"]
+    ]
+  },
+  "taiwanese-engineer-tokyo-hsp-points-and-first-year-budget": {
+    "cluster": "Tokyo engineering offer, work-status choice and first-year cash",
+    "links": [
+      ["tokyo-backend-job-search-filipino-engineer", "Compare Tokyo backend role fit, market pay and qualification evidence as a fallback if the current offer or start date changes; the Filipino applicant's credentials do not establish this applicant's status.", "direct"],
+      ["tokyo-renting-foreign-professionals", "Turn the move-in budget into a Shibuya-area rental shortlist with actual upfront fees, guarantor and lease checks before sending money.", "adjacent"],
+      ["thai-engineer-singapore-employment-pass-accept-in-principle-negotiate-before-signing", "Compare a second engineering offer where a thin points margin and first-year net cash must be tested before signing; Singapore COMPASS and payroll rules do not carry over to Japan.", "direct"],
+      ["casablanca-engineer-lyon-talent-passport-blue-card-out-of-reach-and-ask-the-employer-first", "Use another engineer's example of getting employer support for a fallback permit in writing; the French salary test is not a substitute for Japan's HSP points evidence.", "adjacent"]
+    ]
+  },
+  "thai-caregiver-japan-ssw-kaigo-route": {
+    "cluster": "Japan SSW caregiving tests, recruiter checks and net pay",
+    "links": [
+      ["indonesia-cook-japan-ssw-food-service-pause", "Compare how to verify test and recruiting availability and refuse placement spending before a route is usable; Indonesia's food-service restrictions and fee schedule are not Thailand kaigo rules.", "direct"],
+      ["hanoi-couple-japan-student-vs-ssw-budgets-and-repayment", "Use the first-payday and loan-repayment comparison to decide whether a self-funded or borrowed kaigo move is viable; replace the Hanoi couple's work categories and costs.", "direct"],
+      ["vietnamese-nurse-germany-recognition-route", "Compare how a health-care worker distinguishes language and recognition gates from broker promises before paying; German RN recognition is not a Japanese caregiver pathway.", "adjacent"]
+    ]
+  },
+  "thai-engineer-singapore-employment-pass-accept-in-principle-negotiate-before-signing": {
+    "cluster": "Negotiate an engineering offer around work-pass and savings gates",
+    "links": [
+      ["singapore-first-30-days-manila-analyst", "If the offer goes ahead, schedule pass issuance, address, banking and cash through first salary; replace the analyst's arrival dates and employer arrangements with your own.", "adjacent"],
+      ["taiwanese-engineer-tokyo-hsp-points-and-first-year-budget", "Compare another engineer's offered-salary and points stress test before counting first-year savings; Japan's HSP criteria and payroll deductions are not COMPASS inputs.", "direct"],
+      ["casablanca-engineer-lyon-talent-passport-blue-card-out-of-reach-and-ask-the-employer-first", "Use the Lyon case to frame employer questions about which permit it will file, when and on what salary; the French salary thresholds and permits do not apply in Singapore.", "direct"],
+      ["austin-vs-san-francisco-job-offer-budget", "Test whether changes to rent, transport and benefits would erase the apparent raise, replacing US payroll rules and prices with the Singapore and Bangkok inputs.", "adjacent"]
+    ]
+  },
+  "tokyo-backend-job-search-filipino-engineer": {
+    "cluster": "Tokyo backend search before an international move",
+    "links": [
+      ["taiwanese-engineer-tokyo-hsp-points-and-first-year-budget", "When an offer arrives, use a worked Tokyo backend offer to check the standard-status fallback, net pay and a first-year buffer; recompute points from your own education, salary and evidence.", "adjacent"],
+      ["osaka-first-apartment-vietnamese-engineer", "Plan for guarantors, payment before a local bank account and cash before the first salary; carry over the Japan arrival sequence, not Osaka prices or landlord decisions.", "adjacent"],
+      ["bengaluru-engineer-germany-vs-canada", "Compare an offer-first backend move that keeps current income until the hiring and immigration gates clear; Germany and Canada are alternatives, not guides to Japanese work status.", "direct"],
+      ["mexico-remote-design-job-search-plan", "Borrow a weekly search that screens role eligibility before customizing applications, and keeps employment and contracting pay separate; the local hiring evidence is not for Tokyo backend roles.", "adjacent"]
+    ]
+  },
+  "toronto-retail-manager-data-analyst-switch": {
+    "cluster": "Career switch with job-ad evidence and a portfolio",
+    "links": [
+      ["nairobi-remote-bookkeeping-career-switch", "Compare a keep-earning transition that uses real ads to choose low-cost software training and insists on financial evidence before exiting payroll; Kenyan practice rules are not relevant to Ontario analytics roles.", "direct"],
+      ["mexico-remote-design-job-search-plan", "Add a parallel applications pipeline to the learning plan: screen actual job requirements, tailor evidence to roles and set a weekly cadence rather than waiting to finish a credential.", "adjacent"],
+      ["lagos-analyst-mba-abroad-vs-online", "If a costly postgrad credential looks tempting, reuse the test of whether it offers recruiting access or career returns worth losing salary and tying up an emergency reserve; do not use MBA fees as Toronto training prices.", "adjacent"]
+    ]
+  },
+  "uk-job-offer-take-home-monthly-budget": {
+    "cluster": "UK offer comparison after payroll deductions and rent",
+    "links": [
+      ["austin-vs-san-francisco-job-offer-budget", "Compare another two-city offer model in which rent, transportation and benefits can overturn a gross-pay ranking; retain UK tax, pension and student-loan inputs.", "direct"],
+      ["london-cost-of-living-graduate", "For the London offer, stress-test the rent and move-in cash using a working graduate's room-based budget; use the reader's own pay and dated rent quotes.", "adjacent"],
+      ["thai-engineer-singapore-employment-pass-accept-in-principle-negotiate-before-signing", "If the offers are close after deductions, use a first-year budget to identify which benefits or move costs are worth negotiating; the Singapore pass, CPF and tax treatment do not transfer.", "adjacent"]
+    ]
+  },
+  "vietnamese-nurse-germany-recognition-route": {
+    "cluster": "Nursing recognition, language and agency-route comparison",
+    "links": [
+      ["filipino-nurse-uk-nhs-2027", "Compare how to separate nursing registration, an employer's sponsored offer and departure cash before committing; NHS and Philippine deployment requirements do not replace German recognition.", "direct"],
+      ["korean-nurse-us-nclex-eb3-new-york-route", "Compare self-managed credentialing with a recruiter-assisted route and check contract fees and debt exposure; US board and agency rules do not determine lawful fees in Germany.", "direct"],
+      ["annecy-nurse-geneva-cross-border-commute-decision", "Use a second foreign-diploma nursing case to distinguish recognition from permission to take the job and stress-test real take-home; Swiss permits and salary scales are not German ones.", "direct"]
+    ]
+  }
+}

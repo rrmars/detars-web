@@ -1,0 +1,287 @@
+{
+  "abu-dhabi-weekend-with-kids": {
+    "cluster": "Family attraction and hotel bundles",
+    "links": [
+      ["singapore-3-days-with-kids-itinerary-budget", "Compare the true family ticket bill before selecting a flagship outing, using prices that apply to your party instead of the cheapest displayed rate.", "direct"],
+      ["bangkok-four-days-with-kids", "Replicate the room-first check for four and use its height-based ticket checks before choosing which attractions the children can actually use.", "direct"],
+      ["london-four-days-with-teens", "If the flagship park breaks the weekend cap, use London's paid-studio-versus-location-walk comparison to decide what to replace rather than stacking paid outings.", "adjacent"]
+    ]
+  },
+  "bali-7-day-first-time-itinerary-budget": {
+    "cluster": "First Bali trip around a shutdown day",
+    "links": [
+      ["da-nang-5-day-first-timer-itinerary-budget", "Compare another relaxed first trip for two where a beach base and one well-chosen day trip matter more than checking off every excursion.", "direct"],
+      ["bali-entry-visa-australian-travellers", "For an Australian-passport companion, work through the separate visa, declaration and levy in the correct order; do not reuse the Bali itinerary's Singapore-passport assumptions.", "adjacent"],
+      ["yucatan-five-day-road-trip", "Use the beach-versus-inland swap to keep optional coast days flexible once Nyepi's fixed restrictions have been planned for separately.", "adjacent"]
+    ]
+  },
+  "bangkok-four-days-with-kids": {
+    "cluster": "Heat-aware city break with children",
+    "links": [
+      ["singapore-3-days-with-kids-itinerary-budget", "Compare a short city break for school-age children that gives each day one paid anchor and a real break, with an explicit swap if that outing no longer fits.", "direct"],
+      ["okinawa-four-days-with-kids", "Compare the aquarium-then-rest pattern and ways to simplify a humid-weather family day when an outdoor plan is no longer viable.", "direct"],
+      ["japan-fourteen-days-vegetarian-family", "Use the stock-free meal checks to turn a vegetarian label into a question about broth and ingredients before relying on a restaurant for the children.", "direct"],
+      ["abu-dhabi-weekend-with-kids", "If the main outing comes as a hotel bundle, check whether it really sleeps four and includes tickets usable on the planned day before buying.", "adjacent"]
+    ]
+  },
+  "barcelona-four-days-for-two": {
+    "cluster": "Timed sights for a short couple's city trip",
+    "links": [
+      ["rome-florence-six-days-for-two", "Compare individual timed admissions against a premium bundle and carry tourist tax separately when costing another trip for two.", "direct"],
+      ["lisbon-3-day-first-time-itinerary-budget", "Compare a shorter city-and-coast break that prices airport legs and ordinary transit without locking every day into a pass.", "direct"],
+      ["istanbul-4-day-itinerary-budget", "If weighing another four-night trip for two, check how ordinary ferries and individually priced historic sites shift both the budget and the sightseeing windows.", "direct"]
+    ]
+  },
+  "cape-town-five-day-road-trip": {
+    "cluster": "Weather-sensitive outings without a rental car",
+    "links": [
+      ["iceland-february-without-driving", "Compare a car-free outdoor itinerary that protects retry days and separates published guided-trip prices from actually available seats.", "direct"],
+      ["da-nang-5-day-first-timer-itinerary-budget", "Use the one-base itinerary to compare private-car products for an exposed scenic outing and hold the choice of day until the weather is suitable.", "direct"],
+      ["new-zealand-south-island-seven-day-road-trip", "If only one tiring leg is driving the no-car decision, compare the mixed model of self-driving the easy legs and paying for a coach on the longest excursion.", "adjacent"]
+    ]
+  },
+  "cappadocia-three-nights-balloon-backups": {
+    "cluster": "Backup dates and terms for weather-led excursions",
+    "links": [
+      ["iceland-february-without-driving", "Compare another trip that needs retry capacity: an aurora retry is not a refund or a secured seat, a useful distinction when reading balloon terms.", "direct"],
+      ["istanbul-4-day-itinerary-budget", "If the Istanbul air connection becomes a city stop, plan the airport journey and ordinary ferry options before allocating scarce time to sightseeing.", "adjacent"],
+      ["cape-town-five-day-road-trip", "Borrow the Table Mountain approach of moving only the weather-dependent outing and keeping the rest of the trip intact.", "direct"]
+    ]
+  },
+  "da-nang-5-day-first-timer-itinerary-budget": {
+    "cluster": "Beach base with one flexible scenic day trip",
+    "links": [
+      ["hanoi-halong-five-day-budget", "Compare a different five-day Vietnam itinerary for two Sydney travellers, replacing the beach base and scenic pass with city nights and a bay overnight.", "direct"],
+      ["yucatan-five-day-road-trip", "Compare how a beach-base itinerary budgets one inland outing and swaps coast days when conditions make the shore less appealing.", "direct"],
+      ["cape-town-five-day-road-trip", "Use the coach-versus-admission breakdown to check whether a scenic transfer really includes the stops and tickets needed for the outing.", "direct"],
+      ["vietnam-two-weeks-gentle-route-retirees", "If expanding beyond central Vietnam, see where rest days and domestic flights belong before adding another region to the route.", "adjacent"]
+    ]
+  },
+  "hanoi-halong-five-day-budget": {
+    "cluster": "City stay plus a budgeted bay overnight",
+    "links": [
+      ["vietnam-two-weeks-gentle-route-retirees", "Compare another bay-overnight plan that chooses the bay and wake-up time before the cabin, then decide whether the cruise earns its place in a longer route.", "direct"],
+      ["da-nang-5-day-first-timer-itinerary-budget", "For another five-day trip from Sydney, compare the total for a single Da Nang base, ground transfers and a scenic outing against the Hanoi-plus-cruise plan.", "direct"],
+      ["iceland-february-without-driving", "Apply the car-free guided-overnight comparison to check that an advertised itinerary includes the transfer chain and is available for the actual dates.", "adjacent"]
+    ]
+  },
+  "iceland-february-without-driving": {
+    "cluster": "Car-free winter trip with weather and rebooking buffers",
+    "links": [
+      ["cappadocia-three-nights-balloon-backups", "Compare a trip built around multiple chances at a weather-dependent excursion, with operator terms that determine whether a lost slot can be moved or refunded.", "direct"],
+      ["cape-town-five-day-road-trip", "Compare a fixed-base, shared-tour itinerary that reserves one weather window and budgets the return journey instead of assuming the attraction ticket gets you home.", "direct"],
+      ["torres-del-paine-five-day-w-trek-refugios", "Use the park bus–boat–bed example to test whether a guided coast overnight and its onward reservations still work if a connection or outing moves.", "adjacent"]
+    ]
+  },
+  "istanbul-4-day-itinerary-budget": {
+    "cluster": "Historic city break with ordinary ferry transport",
+    "links": [
+      ["cappadocia-three-nights-balloon-backups", "If extending the trip beyond Istanbul, settle the correct airport and onward transfer before you pay for a short balloon stay.", "adjacent"],
+      ["barcelona-four-days-for-two", "Compare another four-night trip for two that prices individual landmark tickets, ordinary transit and downtime instead of buying an overloaded city pass.", "direct"],
+      ["lisbon-3-day-first-time-itinerary-budget", "Compare a short city trip that uses ordinary transport for a waterside outing and works back from the airport deadline before spending on extra sights.", "direct"]
+    ]
+  },
+  "japan-10-day-first-time-itinerary-october-2027": {
+    "cluster": "First multi-city Japan trip by rail",
+    "links": [
+      ["japan-fourteen-days-vegetarian-family", "Test the point-to-point rail decision against a longer Tokyo–Kansai route: extra days alone do not justify a pass, but particular Hakone or Hiroshima legs can change the comparison.", "direct"],
+      ["kansai-six-days-cherry-blossom-plan", "If splitting Kyoto and Osaka feels like too much luggage handling, compare the one-base Namba plan and its individual Kyoto, Nara and Uji fares.", "adjacent"],
+      ["kyoto-autumn-with-parents", "For companions who need an easier Kyoto segment, see how choosing the station exit, short taxi rides and seated breaks changes the route.", "adjacent"],
+      ["tokyo-five-day-cherry-blossom-itinerary", "If dates are still flexible, compare a Tokyo-first spring route and see what bloom uncertainty and closure checks change before booking timed sights.", "adjacent"]
+    ]
+  },
+  "japan-fourteen-days-vegetarian-family": {
+    "cluster": "Japan family rail route with vegetarian meals",
+    "links": [
+      ["japan-10-day-first-time-itinerary-october-2027", "Use the simpler Tokyo–Kyoto–Osaka route as a rail and luggage baseline before adding Hakone, family rooms or optional Hiroshima to the budget.", "direct"],
+      ["bangkok-four-days-with-kids", "Compare practical vegetarian fallbacks for a hungry child and put one reachable food option near each main outing rather than relying on the first menu you find.", "direct"],
+      ["kansai-six-days-cherry-blossom-plan", "If considering fewer hotel moves, compare Namba as a single Kansai base and the trade-off between longer day-trip transfers and separate Kyoto lodging.", "adjacent"]
+    ]
+  },
+  "jeju-three-days-east-coast": {
+    "cluster": "Coastal weekend with a car-or-bus decision",
+    "links": [
+      ["okinawa-four-days-with-kids", "Compare another one-base island plan that makes the rental conditional on the driver's documents and preserves an alternative for the anchor outing.", "direct"],
+      ["new-zealand-south-island-seven-day-road-trip", "If the driver is eligible, use the compact-car and excess checks to compare the actual rental contract instead of the headline rate alone.", "adjacent"],
+      ["yucatan-five-day-road-trip", "If you skip the rental, compare how the beach-base plan tests complete transfer legs and gives up a more distant outing rather than packing it into a short stay.", "adjacent"]
+    ]
+  },
+  "kansai-six-days-cherry-blossom-plan": {
+    "cluster": "Spring Kansai from one rail base",
+    "links": [
+      ["tokyo-five-day-cherry-blossom-itinerary", "Compare spring routes for two that keep flower walks movable while giving timed tickets and weekly closures fixed places in the schedule.", "direct"],
+      ["japan-10-day-first-time-itinerary-october-2027", "If adding Tokyo or moving bases, use the Tokyo–Kyoto–Osaka fare and luggage comparison before choosing a national pass or another hotel.", "adjacent"],
+      ["kyoto-autumn-with-parents", "If the planned Kyoto mornings are too demanding for a companion, use the lower-stair routes, seated breaks and taxi trade-offs without relying on its autumn timing.", "adjacent"]
+    ]
+  },
+  "kenya-first-family-safari-august": {
+    "cluster": "Family safari transport and camp affordability",
+    "links": [
+      ["manali-5-day-family-itinerary-from-delhi", "Compare how a family with similarly aged children measures the full road journey, gives transfers real time and keeps a low-effort day when conditions change.", "direct"],
+      ["niseko-hong-kong-family-ski-week", "Use another school-holiday trip to test whether the correct family room, incoming transport and age-eligible activities can all be secured within one budget.", "adjacent"],
+      ["abu-dhabi-weekend-with-kids", "Borrow the family-bundle test: verify that the occupancy-approved price actually includes admission for every guest on the required dates before comparing it with separate purchases.", "adjacent"]
+    ]
+  },
+  "kyoto-autumn-with-parents": {
+    "cluster": "Gentle Kyoto with stair and seating limits",
+    "links": [
+      ["kyoto-osaka-wheelchair-autumn-five-nights", "If a companion needs more than fewer stairs, use the exact room, lift route and occupied-chair taxi checks rather than assuming the gentler itinerary is wheelchair-accessible.", "adjacent"],
+      ["vietnam-two-weeks-gentle-route-retirees", "Compare another older-traveller route that measures transfers by usable time rather than fares alone and protects slow mornings from optional excursions.", "direct"],
+      ["kansai-six-days-cherry-blossom-plan", "If extending the stay to Osaka, compare commuting from one Namba base with keeping Kyoto mornings close to the hotel; count the added transfers for your parents.", "adjacent"]
+    ]
+  },
+  "kyoto-osaka-wheelchair-autumn-five-nights": {
+    "cluster": "Wheelchair room and rail checks in Kansai",
+    "links": [
+      ["kyoto-autumn-with-parents", "Compare short Kyoto outing patterns with seated meals and easy retreats; separately verify wheelchair access because fewer stairs does not establish a usable route.", "adjacent"],
+      ["vietnam-two-weeks-gentle-route-retirees", "Compare the way this itinerary checks stairs, boarding and operator assistance before committing to a leg; it is not a verified wheelchair route.", "adjacent"],
+      ["japan-10-day-first-time-itinerary-october-2027", "If adding Tokyo, use the point-to-point route and luggage plan as a baseline, then verify wheelchair space and staff assistance independently for each new leg.", "adjacent"]
+    ]
+  },
+  "lisbon-3-day-first-time-itinerary-budget": {
+    "cluster": "Budget city break with public transport and a coast outing",
+    "links": [
+      ["barcelona-four-days-for-two", "Compare another city-and-beach plan that works out airport transport and ordinary fares separately before buying sightseeing tickets.", "direct"],
+      ["miami-3-days-without-car", "Use a three-day beach-and-city example to decide which day trips still work on transit after adding transfer legs and waiting, rather than judging by ride time alone.", "direct"],
+      ["istanbul-4-day-itinerary-budget", "Compare a short itinerary where an ordinary ferry can replace a costlier waterfront outing if its timetable leaves enough room to get back.", "direct"]
+    ]
+  },
+  "london-four-days-with-teens": {
+    "cluster": "Teen attractions and age-specific city costs",
+    "links": [
+      ["abu-dhabi-weekend-with-kids", "Check the same budget dependency in another family trip: actual child ages, room permission for everyone and admission entitlement matter more than a low bundle headline.", "direct"],
+      ["singapore-3-days-with-kids-itinerary-budget", "Use the price-and-swap method for a must-do attraction when a premium tour or show would consume money and time already assigned elsewhere.", "direct"],
+      ["paris-5-day-family-itinerary-budget", "If the party includes a younger sibling, compare a rest-friendly room and a children's outing plan that deliberately avoids extra queues rather than reusing the teen schedule.", "adjacent"]
+    ]
+  },
+  "manali-5-day-family-itinerary-from-delhi": {
+    "cluster": "Family mountain transfers and snow fallbacks",
+    "links": [
+      ["kenya-first-family-safari-august", "Compare road versus an alternate transfer for four and protect a full rest day when the remote attraction already requires substantial travel.", "direct"],
+      ["niseko-hong-kong-family-ski-week", "If the children's real priority is a first organised snow experience, compare a base with instruction, equipment and a no-ski day rather than assuming a mountain road will deliver snow.", "adjacent"],
+      ["new-zealand-south-island-seven-day-road-trip", "Compare how a shorter-drive route outsources its toughest excursion to a coach and skips extra viewpoints instead of banking on optimistic road hours.", "direct"]
+    ]
+  },
+  "miami-3-days-without-car": {
+    "cluster": "Beach-base city break without renting a car",
+    "links": [
+      ["yucatan-five-day-road-trip", "Compare another beach-base plan that tests airport-to-lodging time across all legs and limits the itinerary to one sizeable inland excursion without a rental car.", "direct"],
+      ["lisbon-3-day-first-time-itinerary-budget", "Compare a three-day city-and-coast plan that matches fares to real journeys and keeps transfer buffers instead of treating a pass as automatically good value.", "direct"],
+      ["cape-town-five-day-road-trip", "If public transit is too awkward for the optional nature day, compare buying one complete shared-tour return journey while keeping the rest of the trip car-free.", "adjacent"]
+    ]
+  },
+  "new-zealand-south-island-seven-day-road-trip": {
+    "cluster": "One-way road trip with shorter driving days",
+    "links": [
+      ["tasmania-five-day-gentle-road-trip", "Compare another one-way road trip for two that prices the real car-hire period and drops a famous detour to keep driving and walking manageable.", "direct"],
+      ["cape-town-five-day-road-trip", "If no one wants to drive, compare how one base and prepaid return transport replace separate rental days for outdoor excursions.", "adjacent"],
+      ["torres-del-paine-five-day-w-trek-refugios", "If the short South Island walks are only a warm-up for a first multiday trek, see what changes when consecutive trail days need lodging, training and activity-specific cover.", "adjacent"]
+    ]
+  },
+  "niseko-hong-kong-family-ski-week": {
+    "cluster": "First family ski week: lessons, passes and transfers",
+    "links": [
+      ["torres-del-paine-five-day-w-trek-refugios", "Use the outdoor-activity insurance comparison to ask for written acceptance of the exact skiing and rescue needs before risking deposits, not to reuse trekking policy terms.", "adjacent"],
+      ["manali-5-day-family-itinerary-from-delhi", "If the family mainly wants snow time rather than instruction, compare a snow-view trip that keeps a local fallback when mountain-road access cannot be confirmed.", "adjacent"],
+      ["abu-dhabi-weekend-with-kids", "Use the four-person occupancy and ticket-entitlement check before trusting a combined lodging/activity offer; it complements Niseko's need to match the lesson base to the pass.", "adjacent"]
+    ]
+  },
+  "okinawa-four-days-with-kids": {
+    "cluster": "Family beach base with storm and car alternatives",
+    "links": [
+      ["bangkok-four-days-with-kids", "Compare another short family itinerary that anchors the day with an aquarium and leaves room for recovery instead of forcing outdoor plans in heat or rain.", "direct"],
+      ["jeju-three-days-east-coast", "Compare driver eligibility and the practical non-car option for an island's key sight before locking in the hotel, without transferring licence rules between islands.", "direct"],
+      ["seoul-april-toddler-trip-hong-kong-family", "If considering a city break instead, compare the room cap and door-to-door airport options for a Hong Kong family prioritising a short aquarium visit and a proper pause.", "adjacent"],
+      ["yucatan-five-day-road-trip", "Use the inland-for-beach swap to identify one useful fallback when swimming is off; keep Okinawa's typhoon safety decision separate from routine beach conditions.", "adjacent"]
+    ]
+  },
+  "paris-5-day-family-itinerary-budget": {
+    "cluster": "Young-child city sightseeing with stroller and rest breaks",
+    "links": [
+      ["seoul-april-toddler-trip-hong-kong-family", "Compare a short city trip that tests stroller transfers against the chosen hotel and keeps a dependable rest anchor instead of stretching arrival or departure day.", "direct"],
+      ["singapore-3-days-with-kids-itinerary-budget", "Compare how a family city trip limits each day to one paid anchor, then swaps attractions with prices rather than paying for two outings.", "direct"],
+      ["london-four-days-with-teens", "For a future trip with older children, see what changes in allowable room occupancy, age-based transport fares and which themed outing is worth paying for.", "adjacent"]
+    ]
+  },
+  "rome-florence-six-days-for-two": {
+    "cluster": "Timed city sights with a rail transfer and honest ground budget",
+    "links": [
+      ["barcelona-four-days-for-two", "Compare individual timed tickets with a city bundle and put accommodation tax beside the room total before claiming the couple's budget works.", "direct"],
+      ["japan-10-day-first-time-itinerary-october-2027", "Use another multi-city trip's point-to-point fare and luggage comparison to test the cost and effort of changing bases rather than choosing rail by operator name.", "direct"],
+      ["schengen-visa-india-application-timeline", "If redesigning the holiday for Indian applicants, resolve the filing country and separate application clocks before committing to timed entries; the Sydney example is not visa guidance for them.", "adjacent"]
+    ]
+  },
+  "seoul-4-day-first-time-itinerary-budget": {
+    "cluster": "First Seoul break: base, airport train and optional blossoms",
+    "links": [
+      ["seoul-april-toddler-trip-hong-kong-family", "If a young child joins, compare Jamsil with Hongdae for room fit, airport transfers and midday rest instead of transplanting the adult itinerary.", "adjacent"],
+      ["taipei-three-days-with-rain-plan", "Compare another single-base, food-led weekend that uses transit for markets and makes the outdoor outing easy to swap when weather changes.", "direct"],
+      ["tokyo-five-day-cherry-blossom-itinerary", "Compare a spring city trip that schedules attractions independently of the bloom forecast before setting dates or buying fixed tickets.", "direct"]
+    ]
+  },
+  "seoul-april-toddler-trip-hong-kong-family": {
+    "cluster": "Toddler city break with a nap anchor and stroller transfers",
+    "links": [
+      ["paris-5-day-family-itinerary-budget", "Compare bus and folding-stroller choices with room location so a young child's afternoon break remains feasible after the main outing.", "direct"],
+      ["seoul-4-day-first-time-itinerary-budget", "Use the Hongdae airport-train and neighbourhood comparison when testing whether Jamsil is still worth it if the planned lake or aquarium day changes.", "adjacent"],
+      ["okinawa-four-days-with-kids", "Compare a Hong Kong family alternative that similarly budgets an aquarium and an empty afternoon, but substitutes a beach-base car-or-transfer decision for city stroller legs.", "direct"]
+    ]
+  },
+  "singapore-3-days-with-kids-itinerary-budget": {
+    "cluster": "Family city outings with ticket swaps and rest breaks",
+    "links": [
+      ["bangkok-four-days-with-kids", "Compare another city plan for school-age children that reserves a cool-down after the main outing and checks eligibility by height before buying.", "direct"],
+      ["abu-dhabi-weekend-with-kids", "If pricing a hotel plus attraction package, calculate the all-in price and usable tickets for all four before treating it as a saving on stand-alone admission.", "direct"],
+      ["paris-5-day-family-itinerary-budget", "If adapting the plan for a younger child, use the room-and-stroller choices to keep a real afternoon break possible instead of only reducing the number of tickets.", "adjacent"]
+    ]
+  },
+  "taipei-three-days-with-rain-plan": {
+    "cluster": "Food-first city weekend with a rain swap",
+    "links": [
+      ["seoul-4-day-first-time-itinerary-budget", "Compare a compact market-led city stay that chooses an airport train for the actual hotel and keeps seasonal outdoor sightseeing optional.", "direct"],
+      ["da-nang-5-day-first-timer-itinerary-budget", "Keep a weather-dependent outing movable using the Da Nang example: reschedule Hai Van Pass if conditions improve, or choose a shorter substitute rather than stacking excursions.", "direct"],
+      ["lisbon-3-day-first-time-itinerary-budget", "Compare how a three-day break keeps a single base and handles a transit outing and airport margin without paying for journeys twice.", "direct"]
+    ]
+  },
+  "tasmania-five-day-gentle-road-trip": {
+    "cluster": "Short coastal drives with flexible walks",
+    "links": [
+      ["new-zealand-south-island-seven-day-road-trip", "Compare another one-way route that shortens driving days, uses weather windows for walks and prices rental terms for the actual trip.", "direct"],
+      ["yucatan-five-day-road-trip", "Compare a coast trip that chooses one inland anchor by total travel time and swaps which day goes outdoors instead of assuming the beach or viewpoint will cooperate.", "direct"],
+      ["cape-town-five-day-road-trip", "If a tiring road leg is the obstacle, use the shared-tour comparison to price the full return journey, including any entry fees missing from the transport quote.", "adjacent"]
+    ]
+  },
+  "tokyo-five-day-cherry-blossom-itinerary": {
+    "cluster": "Spring bloom windows and movable city days",
+    "links": [
+      ["kansai-six-days-cherry-blossom-plan", "Compare another two-person Japan blossom trip that keeps flower stops movable and uses one rail base without requiring the peak to coincide with booked dates.", "direct"],
+      ["seoul-4-day-first-time-itinerary-budget", "Compare an April itinerary with a low-regret fallback if bloom ends before arrival, keeping markets and indoor options independent of peak timing.", "direct"],
+      ["japan-10-day-first-time-itinerary-october-2027", "If expanding beyond Tokyo, see what adding Kyoto and Osaka does to fares, luggage and timed bookings; do not use the October itinerary as a spring forecast.", "adjacent"]
+    ]
+  },
+  "torres-del-paine-five-day-w-trek-refugios": {
+    "cluster": "Multiday trek reservations, transport and activity cover",
+    "links": [
+      ["niseko-hong-kong-family-ski-week", "Compare how another outdoor trip matches equipment and reservations to actual activity days and leaves rescue cover unresolved until the policy accepts the activity.", "adjacent"],
+      ["iceland-february-without-driving", "Compare the guided-overnight approach to matching transport and lodging before committing, with a separate check on what happens if weather makes a leg unusable.", "adjacent"],
+      ["new-zealand-south-island-seven-day-road-trip", "If training or consecutive refuge bookings fall through, compare a lower-commitment trip built around short weather-dependent walks and one supported excursion.", "adjacent"]
+    ]
+  },
+  "vietnam-two-weeks-gentle-route-retirees": {
+    "cluster": "Slow multi-region travel with a bay overnight",
+    "links": [
+      ["hanoi-halong-five-day-budget", "Compare route, transfer and all-in boat costs for the bay overnight on a shorter trip before deciding which cruise stop earns time in the longer itinerary.", "direct"],
+      ["korean-retirees-winter-chiang-mai-vs-da-nang-visa-weather-and-budgets", "If the short trip is scouting a winter base, compare Da Nang with Chiang Mai on four-month costs, weather and separately checked entry and cover for Korean retirees.", "adjacent"],
+      ["kyoto-autumn-with-parents", "Compare a low-exertion itinerary that puts the hotel exit, seating and taxi time ahead of famous stops; these checks help when the Vietnam transfers look tiring.", "direct"],
+      ["da-nang-5-day-first-timer-itinerary-budget", "If the central Vietnam leg needs trimming, compare a single beach base, one Hoi An outing and weather-swappable day trips instead of adding further hotel moves.", "adjacent"]
+    ]
+  },
+  "yucatan-five-day-road-trip": {
+    "cluster": "Beach break with one inland outing and door-to-door transfers",
+    "links": [
+      ["da-nang-5-day-first-timer-itinerary-budget", "Compare a coastal base that keeps one scenic outing movable and checks exactly what a hired transfer or ticket includes before paying.", "direct"],
+      ["miami-3-days-without-car", "Compare a beach-base trip that measures complete transit legs and deliberately limits optional nature outings instead of assuming a rental car is required.", "direct"],
+      ["okinawa-four-days-with-kids", "Compare how another beach itinerary checks lifeguard hours and designates a pool or room break when swimming is unsuitable; verify local conditions and rules separately.", "adjacent"]
+    ]
+  }
+}

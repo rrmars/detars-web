@@ -1,32 +1,21 @@
 ---
-import { scenarioDownloadLabel, scenarioCopy } from "@/lib/scenario-i18n";
-import { scenarioUrl, type Scenario } from "@/lib/scenarios";
+import { scenarioDownloadLabel } from "@/lib/scenario-i18n";
+import { type Scenario } from "@/lib/scenarios";
 import { isScenarioOnly, localeHtmlLang, localeLabels, withLocale } from "@/lib/site";
 
-type Props = { entry: Scenario; related: Scenario[] };
-const { entry, related } = Astro.props;
+type Props = { entry: Scenario };
+const { entry } = Astro.props;
 const { locale } = entry.data;
 const downloadLocale = isScenarioOnly(locale) ? "en" : locale;
-const copy = scenarioCopy(locale);
 ---
 
 <aside class="scenario-next">
-  {related.length > 0 && <nav aria-label={copy.related}>
-    <h2>{copy.related}</h2>
-    <ul>{related.map((other) => (
-      <li><a data-related-scenario href={scenarioUrl(other)} hreflang={localeHtmlLang[other.data.locale]} lang={localeHtmlLang[other.data.locale]}>{other.data.title}{other.data.locale !== locale && ` (${localeLabels[other.data.locale]})`}</a></li>
-    ))}</ul>
-  </nav>}
   <a class="btn-ghost" data-scenario-install href={withLocale(downloadLocale, "/download/")} hreflang={localeHtmlLang[downloadLocale]}>
     {scenarioDownloadLabel[locale]}{downloadLocale !== locale && ` (${localeLabels[downloadLocale]})`}
   </a>
 </aside>
 
 <style>
-  .scenario-next { margin-top: 32px; display: grid; gap: 24px; justify-items: start; }
-  .scenario-next h2 { font-size: 19px; }
-  .scenario-next ul { margin-top: 10px; padding-left: 24px; }
-  .scenario-next li + li { margin-top: 8px; }
-  .scenario-next li a { color: var(--accent2); text-decoration: underline; text-underline-offset: 3px; }
+  .scenario-next { margin-top: 32px; display: grid; justify-items: start; }
   .scenario-next > a { padding: 10px 14px; }
 </style>

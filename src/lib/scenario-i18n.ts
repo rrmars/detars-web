@@ -4,6 +4,12 @@
 import { scenarioDe } from "@/lib/scenario.de";
 import type { AnyLocale, ScenarioOnlyLocale } from "@/lib/site";
 
+export const scenarioRelatedLabel: Record<AnyLocale, string> = {
+  en: "Related scenarios", zh: "相关案例", "zh-Hant": "相關案例", ja: "関連する事例",
+  fr: "Cas similaires", es: "Casos relacionados", ko: "관련 사례", "pt-BR": "Casos relacionados",
+  de: "Ähnliche Fälle", id: "Skenario terkait", vi: "Tình huống liên quan", th: "กรณีที่เกี่ยวข้อง"
+};
+
 export const scenarioDownloadLabel: Record<AnyLocale, string> = {
   en: "Download DeTars", zh: "下载 DeTars", "zh-Hant": "下載 DeTars", ja: "DeTars をダウンロード",
   fr: "Télécharger DeTars", es: "Descargar DeTars", ko: "DeTars 다운로드", "pt-BR": "Baixar DeTars",

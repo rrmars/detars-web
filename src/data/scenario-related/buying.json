@@ -1,0 +1,155 @@
+{
+  "bangkok-family-car-ev-hybrid-petrol": {
+    "cluster": "Family car ownership costs and home charging",
+    "links": [
+      ["brisbane-solar-battery-payback", "If the household can install charging, use its solar-only and EV-load scenarios to see how charging time changes the bill; replace Brisbane tariffs with actual local rates.", "adjacent"],
+      ["columbus-nurse-first-used-car-under-15000", "If charging fails and a used petrol car enters the shortlist, borrow the inspection and first-year reserve checklist, not the Ohio prices or fees.", "adjacent"],
+      ["singapore-delivery-pab-ebike-buying-checklist", "Compare how another electric-vehicle buyer treats approved home charging as a pre-purchase gate rather than trusting the advertised range; the device rules differ.", "adjacent"]
+    ]
+  },
+  "berlin-first-year-home-internet-mobile": {
+    "cluster": "New-arrival mobile and home-internet setup",
+    "links": [
+      ["berlin-blue-card-first-rental-budget", "Coordinate an address-specific installation and any minimum term with the furnished landing stay, registration and longer-term lease.", "adjacent"],
+      ["hanoi-three-month-remote-work-budget", "Compare another hotspot-bridge and fixed-line plan, including how to test a real work upload and video call before relying on a rental connection.", "direct"],
+      ["best-phone-under-500-us", "If the existing handset cannot tether or activate the SIM, use its exact-model, unlock and eSIM checks before buying locally; ignore the US carrier results.", "adjacent"]
+    ]
+  },
+  "best-laptop-under-70000-indian-students": {
+    "cluster": "Course-compatible student laptops and total cost",
+    "links": [
+      ["india-engineering-laptop-buying-window-2027", "Compare an India-specific mechanical-engineering basket with Windows, protection and a repricing date if CAD or a later start changes the budget.", "direct"],
+      ["best-laptop-us-college-student-under-1300", "Use its Mac-versus-Windows checks for required CS coursework and compare student-discount eligibility without transferring US prices.", "direct"],
+      ["best-laptop-work-study-under-1000-uk", "Borrow its commute-first checks for weight, adapters and matching battery evidence when deciding what to carry daily.", "direct"]
+    ]
+  },
+  "best-laptop-us-college-student-under-1300": {
+    "cluster": "Course-compatible student laptops and total cost",
+    "links": [
+      ["best-laptop-under-70000-indian-students", "Compare another CS student shortlist that checks required apps, discount eligibility, checkout cost and repair access before selecting a configuration.", "direct"],
+      ["best-laptop-work-study-under-1000-uk", "Apply its commute-first comparison of adapters, ports and workload-relevant battery tests before committing to a daily carry laptop.", "direct"],
+      ["india-engineering-laptop-buying-window-2027", "If the course might involve CAD, use its engineering example to identify Windows compatibility and protection costs to verify with your own department.", "direct"],
+      ["free-ai-tools-student-research-hands-on-review", "Once course hardware is settled, try guest research tools and citation checks before paying separately for assignment software.", "adjacent"]
+    ]
+  },
+  "best-laptop-work-study-under-1000-uk": {
+    "cluster": "Course-compatible student laptops and total cost",
+    "links": [
+      ["uk-laptop-repair-or-replace", "If a current laptop is failing rather than merely heavy, diagnose it and price backup or migration before spending on one of the shortlisted new models.", "adjacent"],
+      ["best-laptop-us-college-student-under-1300", "Use a second course-first Mac-versus-Windows shortlist to make sure the degree's required apps are a gate rather than a scoring bonus.", "direct"],
+      ["uk-video-editing-laptop-under-1500", "If marketing work includes regular editing, plan a test with your own footage and codec plus an external SSD cost check before assuming the general shortlist will cope.", "direct"],
+      ["best-laptop-under-70000-indian-students", "Compare how a commuter shortlist handles repair access and missing exact-configuration battery tests when portability matters.", "direct"]
+    ]
+  },
+  "best-noise-cancelling-headphones-under-350-us": {
+    "cluster": "Headphone fit for calls, commutes and device switching",
+    "links": [
+      ["berlin-first-year-home-internet-mobile", "For unreliable work calls, test the same call on a known-good connection and a hotspot before blaming the headset microphone or Bluetooth mode.", "adjacent"],
+      ["best-phone-under-500-us", "If the phone is also being replaced, its acceptance checklist gives a way to verify actual calls and microphones on the exact handset before judging the pair.", "adjacent"],
+      ["best-laptop-work-study-under-1000-uk", "If the headset must work across a commute-ready laptop and phone, check the laptop's exact ports and the cost of any adapter needed for wired fallback.", "adjacent"]
+    ]
+  },
+  "best-phone-under-500-us": {
+    "cluster": "Budget smartphone selection and setup",
+    "links": [
+      ["india-senior-smartphone-under-15000", "Compare another budget smartphone purchase where support, repair access and a realistic family-use trial can matter more than headline specifications.", "direct"],
+      ["berlin-first-year-home-internet-mobile", "If the same phone will travel or serve as a hotspot, verify exact regional variant, unlocking, tethering and eSIM before paying.", "adjacent"],
+      ["best-noise-cancelling-headphones-under-350-us", "If the phone will share a headset with a laptop, test outgoing call quality and multipoint handoff before committing to either device pairing.", "adjacent"]
+    ]
+  },
+  "best-robot-vacuum-pet-household-us": {
+    "cluster": "Pet-hair robot vacuum performance and running costs",
+    "links": [
+      ["chicago-allergy-air-purifier-under-300", "Use a second home-appliance example to price genuine consumables and compare performance in the room and operating mode you will actually use.", "adjacent"]
+    ],
+    "gap": "No other case compares robot vacuums, pet-hair pickup or cable avoidance; the retained case supports only consumable and room-fit checks."
+  },
+  "brisbane-solar-battery-payback": {
+    "cluster": "Household solar, storage and incremental payback",
+    "links": [
+      ["bangkok-family-car-ev-hybrid-petrol", "Before counting future EV charging in solar savings, use its comparison of actual charging access and ownership scenarios to test whether and where the car would charge.", "adjacent"],
+      ["singapore-delivery-pab-ebike-buying-checklist", "Compare a conservative battery-powered upgrade payback that counts only the incremental benefit against the keep-what-you-have baseline.", "adjacent"],
+      ["taipei-couple-first-home-dont-buy-at-ntd-18-22m-in-2027-keep-renting-youth-mortgage-cash-gap-and-break-even", "Borrow the multi-year comparison of a large upfront spend with waiting; keep the cash gap and ongoing costs visible rather than letting a subsidy decide.", "adjacent"]
+    ]
+  },
+  "chicago-allergy-air-purifier-under-300": {
+    "cluster": "Room-sized air filtration and genuine filter costs",
+    "links": [
+      ["hanoi-three-month-remote-work-budget", "If buying for a rental, use its indoor-air checklist to check room size, window closure and who pays for filters before buying or assuming an existing purifier is adequate.", "adjacent"],
+      ["best-robot-vacuum-pet-household-us", "Compare the three-year consumables calculation for another room appliance to avoid treating the purchase price as the full cost.", "adjacent"],
+      ["best-noise-cancelling-headphones-under-350-us", "Borrow its measurement approach: compare noise and useful performance in the actual mode of use instead of combining unrelated maximum and quiet-mode figures.", "adjacent"]
+    ]
+  },
+  "columbus-nurse-first-used-car-under-15000": {
+    "cluster": "First used-car inspection and commute budget",
+    "links": [
+      ["used-car-shortlist-under-15000-us", "Compare another all-in US $15,000 used-car budget with independent inspection, taxes and repairs; replace Phoenix climate and price inputs with Ohio ones.", "direct"],
+      ["austin-vs-san-francisco-job-offer-budget", "Use the itemised car-versus-transit monthly budget to test how much a long work commute will cost after the initial purchase.", "adjacent"],
+      ["bangkok-family-car-ev-hybrid-petrol", "If considering a hybrid or EV instead, compare the full energy and ownership calculation and verify actual charging access before stretching the budget.", "adjacent"]
+    ]
+  },
+  "commuter-ebike-public-spec-shortlist": {
+    "cluster": "E-bike ownership for a real route and charging setup",
+    "links": [
+      ["singapore-delivery-pab-ebike-buying-checklist", "Use another e-bike shortlist to check the exact bike, realistic loaded range, charging permission and the full basket; Singapore requirements are not Portland rules.", "direct"],
+      ["columbus-nurse-first-used-car-under-15000", "If stairs or winter routes rule out the bike, use this car case to price the acquisition and recurring cost of a longer work commute.", "adjacent"],
+      ["bangkok-family-car-ev-hybrid-petrol", "Reuse its pre-deposit charging check if the building controls where the bike can be stored and plugged in; it does not provide bike-specific rules.", "adjacent"]
+    ]
+  },
+  "india-engineering-laptop-buying-window-2027": {
+    "cluster": "Course-compatible student laptops and total cost",
+    "links": [
+      ["best-laptop-under-70000-indian-students", "Compare a lower-cap Indian student basket and its repair and discount checks before the engineering models are repriced.", "direct"],
+      ["best-laptop-us-college-student-under-1300", "Use its course-compatibility checks to ask which programming, virtualisation or Windows-only work must actually run on the laptop.", "direct"],
+      ["uk-video-editing-laptop-under-1500", "If the course adds demanding media work, borrow the actual project-file test rather than using generic CPU or GPU rankings as proof of compatibility.", "adjacent"]
+    ]
+  },
+  "india-senior-smartphone-under-15000": {
+    "cluster": "Budget smartphone selection and accessible setup",
+    "links": [
+      ["best-phone-under-500-us", "Use its exact-model battery, support and return-period checks when choosing a handset to keep for years; the US offers do not transfer.", "direct"],
+      ["berlin-first-year-home-internet-mobile", "If relatives support Appa from abroad, use its distinction between app calls over data and carrier international calls to plan and test an affordable connection.", "adjacent"],
+      ["leeds-mum-care-options-budget", "If the phone's SOS is meant to help when someone lives alone, agree a local responder and missed-call escalation plan rather than assuming a shortcut provides coverage.", "adjacent"]
+    ]
+  },
+  "running-watch-first-half-marathon": {
+    "cluster": "First half-marathon watch and beginner training budget",
+    "links": [
+      ["home-gym-vs-membership-denver-budget", "If adding strength sessions to race preparation, compare a starter home kit with membership costs before spending the rest of the training budget.", "adjacent"],
+      ["best-phone-under-500-us", "If watch syncing, safety features or carried-phone audio require a handset upgrade, check a budget Android's remaining support and battery before paying for watch extras.", "adjacent"]
+    ],
+    "gap": "No other case compares running watches or race-specific kit; the retained cases address strength training and phone compatibility only."
+  },
+  "singapore-delivery-pab-ebike-buying-checklist": {
+    "cluster": "E-bike ownership for a real route and charging setup",
+    "links": [
+      ["commuter-ebike-public-spec-shortlist", "Compare a second e-bike buy list for stair access, real route range, wet-weather gear and a full checkout basket; do not import Portland rules.", "direct"],
+      ["bangkok-family-car-ev-hybrid-petrol", "Treat home charging availability as a reason to defer the electric upgrade, as this car comparison does; use the Singapore case for actual PAB rules.", "adjacent"],
+      ["coffee-shop-13-week-cash-flow-forecast-template", "If repayments will depend on delivery takings, adapt the weekly cash sheet to a slow shift schedule and put payments and repair reserves on their due dates.", "adjacent"]
+    ]
+  },
+  "uk-laptop-repair-or-replace": {
+    "cluster": "Work laptop repair, replacement and migration costs",
+    "links": [
+      ["best-laptop-work-study-under-1000-uk", "If repair fails, compare an adjacent UK replacement basket with exact ports, charger, warranty and accessory costs before choosing a model.", "direct"],
+      ["uk-video-editing-laptop-under-1500", "If video editing is the reason the current laptop no longer works, test an actual project and external drive before paying for a more expensive replacement.", "direct"],
+      ["best-laptop-under-70000-indian-students", "Use its repair-access, exact-configuration and payable-cost checks when selecting a replacement that can be maintained locally; the local offers differ.", "direct"]
+    ]
+  },
+  "uk-video-editing-laptop-under-1500": {
+    "cluster": "Portable video-editing laptops and full production kit",
+    "links": [
+      ["best-laptop-work-study-under-1000-uk", "If testing shows the editing workload is lighter than expected, compare cheaper UK carry options after checking ports, charger and compatible software.", "direct"],
+      ["uk-laptop-repair-or-replace", "If the old editing machine can still handle the footage, compare diagnosis, backup and downtime costs with the new laptop and SSD basket.", "adjacent"],
+      ["local-text-to-speech-five-tool-test", "If local narration is part of the production kit, test its measured Mac workflow and rights constraints separately from Resolve performance.", "adjacent"]
+    ]
+  },
+  "used-car-shortlist-under-15000-us": {
+    "cluster": "First used-car inspection and commute budget",
+    "links": [
+      ["columbus-nurse-first-used-car-under-15000", "Compare another US $15,000 acquisition shortlist with condition, fees and first-year reserves, and see how a regular commute changes the checks.", "direct"],
+      ["austin-vs-san-francisco-job-offer-budget", "Compare the cost of car ownership against transit and rideshare before locking in the assumed annual mileage and recurring budget.", "adjacent"],
+      ["bangkok-family-car-ev-hybrid-petrol", "If a household is also considering a newer hybrid or EV, stress-test full ownership costs and verify real charging before comparing it with a cash used car.", "adjacent"]
+    ]
+  }
+}

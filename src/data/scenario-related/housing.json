@@ -1,0 +1,189 @@
+{
+  "amsterdam-first-rent-budget": {
+    "cluster": "First rental after an international job move",
+    "links": [
+      ["berlin-rent-new-arrival-budget", "Compare another newcomer rental search where registration, a temporary base and the cash spent before a permanent lease affect the real budget.", "direct"],
+      ["berlin-blue-card-first-rental-budget", "Use a job-start scenario to compare how a furnished landing rental can buy search time without disguising the second move-in bill.", "direct"],
+      ["new-york-renting-move-in-cost-checklist", "Cross-check your lease-signing checklist against another high-cost market that itemizes rent, deposits, fees and income or guarantor screening.", "direct"]
+    ]
+  },
+  "bali-canggu-monthly-rental": {
+    "cluster": "Furnished rentals for a remote-work stay",
+    "links": [
+      ["ubud-one-month-shanghai-couple", "Compare an inland Bali base against Canggu using desk and internet backups, transport without a scooter and a full working-month budget.", "direct"],
+      ["bangkok-rent-remote-worker-march-budget", "Compare another Southeast Asian work base where asking rent alone misses lease flexibility and whether the apartment supports remote work.", "direct"],
+      ["hanoi-three-month-remote-work-budget", "Reuse the early-shift noise and backup-internet checks when evaluating Canggu monthly listings before paying.", "direct"],
+      ["digital-nomad-visas-portugal-spain-thailand-bali-mexico", "Check the Bali work-permission decision against the length and nature of the planned stay before making the lease non-refundable.", "adjacent"]
+    ]
+  },
+  "bangkok-couple-first-condo-resale-ltv-budget": {
+    "cluster": "First condo: mortgage stress versus keeping the lease",
+    "links": [
+      ["taipei-couple-first-home-dont-buy-at-ntd-18-22m-in-2027-keep-renting-youth-mortgage-cash-gap-and-break-even", "Compare another couple's resale buy-versus-rent model with holding costs, a cash gap and a break-even horizon under a different mortgage scheme.", "direct"],
+      ["melbourne-first-home-five-percent-deposit", "Compare how a low-upfront financing option changes settlement cash, repayments and the buffer left for strata-style costs.", "direct"],
+      ["lisbon-first-apartment-brazilian-couple", "Compare a first-apartment ceiling based on recognized income and stressed repayments rather than the largest loan a bank might approve.", "direct"],
+      ["manchester-first-home-buying-budget", "Cross-check which one-time acquisition expenses must be paid separately from the deposit before keeping a post-purchase buffer.", "direct"]
+    ]
+  },
+  "bangkok-rent-remote-worker-march-budget": {
+    "cluster": "Furnished rentals for a remote-work stay",
+    "links": [
+      ["hanoi-three-month-remote-work-budget", "Compare dated rental leads and all-in remote-work costs in another city, then reuse its noise and internet backup checks.", "direct"],
+      ["bali-canggu-monthly-rental", "Use the desk, noise, Wi-Fi and lease checks from a comparable furnished-rental search before committing to a Bangkok unit.", "direct"],
+      ["mexico-city-month-canadian-remote-worker", "Compare how another working-month budget handles early-call workspace, transport and cash tied up at move-in.", "direct"],
+      ["thailand-dtv-vs-ltr-german-freelancer", "If the Bangkok lease is part of a longer stint, check which lawful work-stay and health-cover questions must be settled before committing.", "adjacent"]
+    ]
+  },
+  "berlin-blue-card-first-rental-budget": {
+    "cluster": "First rental before the job start",
+    "links": [
+      ["berlin-rent-new-arrival-budget", "Compare a second Berlin Blue Card arrival with a different salary, dated rental examples and its fallback if the permanent search runs long.", "direct"],
+      ["amsterdam-first-rent-budget", "Compare a registration-sensitive new-hire rental budget that counts monthly bills, signing cash and income filters separately.", "direct"],
+      ["osaka-first-apartment-vietnamese-engineer", "Cross-check another job-start rental plan for payments before first salary and alternatives when the local banking setup is not ready.", "direct"],
+      ["berlin-first-year-home-internet-mobile", "Prepare a prepaid or hotspot bridge for viewings, arrival admin and work while waiting for internet at a permanent address.", "adjacent"]
+    ]
+  },
+  "berlin-rent-new-arrival-budget": {
+    "cluster": "First rental after an international job move",
+    "links": [
+      ["berlin-blue-card-first-rental-budget", "Stress-test the Berlin search against a second Blue Card example that explicitly protects the job start using a furnished landing base.", "direct"],
+      ["amsterdam-first-rent-budget", "Compare another registration-sensitive rental market's income filters and full cash-before-move calculation.", "direct"],
+      ["new-york-renting-move-in-cost-checklist", "Compare screening and move-in checks for a solo newcomer renting near work; keep each city's fee rules separate.", "direct"],
+      ["berlin-first-year-home-internet-mobile", "Price the hotspot and first permanent connection separately so a temporary flat does not lead to an unnecessary home-internet contract.", "adjacent"]
+    ]
+  },
+  "buying-apartment-dubai-foreigner-costs-risks": {
+    "cluster": "Foreign-buyer property entry cost and rental cash flow",
+    "links": [
+      ["buying-property-bali-foreigner-costs-risks", "Compare a foreign-buyer case that also separates acquisition costs, owner use and conditional rental proceeds, under a different ownership structure.", "direct"],
+      ["cebu-home-dubai-ofw-couple-cash-purchase", "Cross-check payment and due-diligence planning for buying a home from abroad, including a cash-versus-mortgage comparison and remote checks.", "adjacent"],
+      ["dubai-monthly-budget-new-arrival", "If future personal use becomes a near-term move, compare against renting first using signing cash and living costs, rather than an investment yield alone.", "adjacent"]
+    ]
+  },
+  "buying-property-bali-foreigner-costs-risks": {
+    "cluster": "Foreign-buyer property entry cost and rental cash flow",
+    "links": [
+      ["buying-apartment-dubai-foreigner-costs-risks", "Compare a second foreign-buyer investment model that separates recurring service costs, net yield, financing and the owner's actual cash flow.", "direct"],
+      ["bali-canggu-monthly-rental", "Price and inspect a trial rental before tying up capital in a Bali leasehold; the Wi-Fi, noise and lease checks help test actual personal use.", "adjacent"],
+      ["penang-retirement-british-couple-rent-first", "Compare a rent-first decision framework for testing a destination before an ownership commitment; do not transfer the Penang residence or title rules.", "adjacent"]
+    ]
+  },
+  "cebu-home-dubai-ofw-couple-cash-purchase": {
+    "cluster": "Buying a home from abroad without draining savings",
+    "links": [
+      ["taipei-couple-first-home-dont-buy-at-ntd-18-22m-in-2027-keep-renting-youth-mortgage-cash-gap-and-break-even", "Compare how waiting and saving changes the first-home cash gap versus borrowing now, using a separate rent baseline and holding costs.", "direct"],
+      ["buying-apartment-dubai-foreigner-costs-risks", "Compare an overseas buyer's itemized entry fees, lender constraints and ownership cash to check for omissions in the cash-versus-mortgage model.", "adjacent"],
+      ["melbourne-first-home-five-percent-deposit", "Stress-test the financed Cebu alternative by comparing upfront cash, ongoing repayments and the emergency buffer as separate decision gates.", "direct"]
+    ]
+  },
+  "dubai-family-rental-al-barsha-discovery-gardens": {
+    "cluster": "School-first family rental and commute budget",
+    "links": [
+      ["kuala-lumpur-family-living-budget", "Compare another school-first condo decision that stress-tests the family budget as school fees progress.", "direct"],
+      ["korean-family-hcmc-posting-school-and-housing-choice", "Compare an expat posting where employer housing and school support, school choice and the work commute reshape the neighbourhood shortlist.", "direct"],
+      ["dubai-first-rent-indian-new-hire", "Use a separate Dubai renter case to audit cheque timing, ID dependencies and the cash due at signing before negotiating a family lease.", "direct"],
+      ["vancouver-newcomer-family-rent-budget", "See how a family rental ceiling changes when paid care must fit after housing, rather than being treated as an optional leftover.", "adjacent"]
+    ]
+  },
+  "dubai-first-rent-indian-new-hire": {
+    "cluster": "Dubai lease signing and pre-payday cash",
+    "links": [
+      ["dubai-monthly-budget-new-arrival", "Extend the Business Bay lease choice into a full monthly cash plan with alternative housing costs, cheque timing and utility assumptions.", "direct"],
+      ["dubai-family-rental-al-barsha-discovery-gardens", "Cross-check another Dubai signing-cash model and compare how the rent budget changes when work location and a housing allowance differ.", "direct"],
+      ["singapore-first-30-days-manila-analyst", "Compare another solo hire's sequence for employment documents, banking, housing payments and bridge cash before first salary.", "adjacent"],
+      ["new-york-renting-move-in-cost-checklist", "Compare a second job-linked high-cost move for an independent check on upfront fees and proof-of-income screening, not a substitute for Dubai terms.", "direct"]
+    ]
+  },
+  "lisbon-first-apartment-brazilian-couple": {
+    "cluster": "First apartment: borrowing ceiling and cash buffer",
+    "links": [
+      ["bangkok-couple-first-condo-resale-ltv-budget", "Compare another first-apartment decision that models multiple down payments, rates, purchase fees and rent as a fallback.", "direct"],
+      ["taipei-couple-first-home-dont-buy-at-ntd-18-22m-in-2027-keep-renting-youth-mortgage-cash-gap-and-break-even", "Compare the decision to wait when a youth mortgage improves financing but does not eliminate the closing-cash gap or ongoing costs.", "direct"],
+      ["melbourne-first-home-five-percent-deposit", "Use the three-way test of settlement cash, monthly debt service and building fees before treating a low-deposit purchase as affordable.", "direct"],
+      ["manchester-first-home-buying-budget", "Compare how a first-time-buyer couple sets a search ceiling below the most it could finance and reserves cash for the move.", "direct"]
+    ]
+  },
+  "manchester-first-home-buying-budget": {
+    "cluster": "First-home search price and settlement buffer",
+    "links": [
+      ["melbourne-first-home-five-percent-deposit", "Compare another first-home couple's deposit, closing cash and reserve, including ongoing building charges that can change the result.", "direct"],
+      ["lisbon-first-apartment-brazilian-couple", "Cross-check the purchase ceiling against a model that stresses repayments and distinguishes spendable cash from headline eligibility for buyer relief.", "direct"],
+      ["taipei-couple-first-home-dont-buy-at-ntd-18-22m-in-2027-keep-renting-youth-mortgage-cash-gap-and-break-even", "If quotes overshoot the Manchester search band, use this alternate buy-versus-rent test to compare waiting, closing costs and savings growth.", "adjacent"]
+    ]
+  },
+  "melbourne-first-home-five-percent-deposit": {
+    "cluster": "Low-deposit first home with settlement cash protected",
+    "links": [
+      ["perth-first-home-491-visa-or-pr", "Compare a second Australian first-home settlement model where buyer eligibility changes the available route and cash needed; the Melbourne couple has a different status.", "direct"],
+      ["manchester-first-home-buying-budget", "Compare another first-buyer couple's price ceiling and acquisition cash without treating the deposit as the only upfront bill.", "direct"],
+      ["bangkok-couple-first-condo-resale-ltv-budget", "Compare the cash saved at signing under different lending ratios with the payment, ownership charges and reserve left afterward.", "direct"],
+      ["taipei-couple-first-home-dont-buy-at-ntd-18-22m-in-2027-keep-renting-youth-mortgage-cash-gap-and-break-even", "Stress-test whether delaying is preferable if the low-deposit route eases settlement but leaves little headroom for holding costs.", "adjacent"]
+    ]
+  },
+  "new-york-renting-move-in-cost-checklist": {
+    "cluster": "First rental: upfront fees and lease-screening checks",
+    "links": [
+      ["amsterdam-first-rent-budget", "Compare how another expensive job-linked rental market tracks income screens, deposits, moving cash and full monthly rent costs.", "direct"],
+      ["tokyo-renting-foreign-professionals", "Use another professional newcomer's detailed move-in bill and guarantor comparison to audit your checklist; local fees differ.", "direct"],
+      ["toronto-student-rent-deposit-safety", "Borrow the separate lease-and-payee verification checks to run before sending a deposit, without importing Ontario deposit rules.", "adjacent"]
+    ]
+  },
+  "osaka-first-apartment-vietnamese-engineer": {
+    "cluster": "Japanese first apartment: guarantor, commute and signing cash",
+    "links": [
+      ["tokyo-renting-foreign-professionals", "Compare a second Japanese work-visa rental search for guarantor options and the full cash due before keys.", "direct"],
+      ["taiwanese-engineer-tokyo-hsp-points-and-first-year-budget", "Extend the rental calculation into a Japanese first-year employment budget with take-home, insurance and move-in costs modeled together.", "adjacent"],
+      ["singapore-first-rent-budget", "Compare how a newly arrived professional can trade a simpler first rental against desired privacy and commute before wiring a deposit.", "direct"]
+    ]
+  },
+  "seoul-student-rent-deposit-safety": {
+    "cluster": "International student room with deposit exposure controlled",
+    "links": [
+      ["seoul-six-month-korean-course-indonesian-student", "Put the Yonsei-area housing bill into a same-campus tuition, insurance and funding test before committing to the room.", "adjacent"],
+      ["toronto-student-rent-deposit-safety", "Compare another international student room search that separately verifies the lease and the payee and models move-in plus recurring costs.", "direct"],
+      ["singapore-first-rent-budget", "If choosing between a lower-commitment room and more private space, reuse this case's house-rule, room-eligibility and deposit checklist.", "adjacent"]
+    ]
+  },
+  "singapore-first-rent-budget": {
+    "cluster": "Singapore newcomer room and deposit decision",
+    "links": [
+      ["singapore-first-30-days-manila-analyst", "Place the room deposit and rent alongside EP issuance, banking and first-payday timing before deciding when to sign.", "direct"],
+      ["thai-engineer-singapore-employment-pass-accept-in-principle-negotiate-before-signing", "Compare the rental ceiling with another EP hire's first-year take-home and actual room costs when deciding which offers fit.", "adjacent"],
+      ["toronto-student-rent-deposit-safety", "Compare payee verification and the cost of a room versus its advertised rent in another first-time newcomer rental search.", "direct"]
+    ]
+  },
+  "taipei-couple-first-home-dont-buy-at-ntd-18-22m-in-2027-keep-renting-youth-mortgage-cash-gap-and-break-even": {
+    "cluster": "First home: wait, rent or finance a resale purchase",
+    "links": [
+      ["bangkok-couple-first-condo-resale-ltv-budget", "Compare another resale decision that tests lower and higher financing ratios against closing cash, rent and an emergency buffer.", "direct"],
+      ["lisbon-first-apartment-brazilian-couple", "Check how a first-home purchase cap responds to stressed payments, accepted income and conditional youth relief.", "direct"],
+      ["melbourne-first-home-five-percent-deposit", "Compare a low-deposit route where settlement cash, repayments and condo-style building costs are separate decision gates.", "direct"],
+      ["cebu-home-dubai-ofw-couple-cash-purchase", "Compare how a delayed cash purchase is benchmarked against borrowing now and retaining a savings reserve.", "direct"]
+    ]
+  },
+  "tokyo-renting-foreign-professionals": {
+    "cluster": "Japanese first apartment: guarantor, commute and signing cash",
+    "links": [
+      ["osaka-first-apartment-vietnamese-engineer", "Compare a foreign hire's Japanese guarantor, move-in costs and payment routes when they do not yet have a local bank account.", "direct"],
+      ["taiwanese-engineer-tokyo-hsp-points-and-first-year-budget", "Plug the Tokyo signing bill into a worked first-year budget with employment status, take-home and social insurance accounted for.", "adjacent"],
+      ["new-york-renting-move-in-cost-checklist", "Compare another professional's first lease near work for explicit fee and guarantor checks; keep the local rules separate.", "direct"]
+    ]
+  },
+  "toronto-student-rent-deposit-safety": {
+    "cluster": "International student room with deposit exposure controlled",
+    "links": [
+      ["seoul-student-rent-deposit-safety", "Compare a student housing search that explicitly prices moving cash and limits deposit exposure by keeping dorm and low-deposit options open.", "direct"],
+      ["toronto-cost-of-living-newcomer-couple", "Cross-check Toronto transit, household-cost assumptions and pre-arrival cash once a room is shortlisted; use student-specific rent and coverage instead of the couple's figures.", "adjacent"],
+      ["new-york-renting-move-in-cost-checklist", "Cross-check which upfront charge belongs in which budget line and how screening or guarantors can affect the first lease; do not import NYC rules.", "adjacent"]
+    ]
+  },
+  "vancouver-newcomer-family-rent-budget": {
+    "cluster": "Family rent ceiling under one income and paid care",
+    "links": [
+      ["calgary-kenyan-nurse-family-settlement-budget", "Compare another Canadian newcomer family's housing and cash runway without relying on the second adult's professional income arriving immediately.", "direct"],
+      ["kuala-lumpur-family-living-budget", "Compare a family rent choice constrained by children's recurring costs and a budget that flips once a realistic second scenario is included.", "direct"],
+      ["lyon-family-move-to-montreal-lmia-caq-route", "Stress-test another one-income Canadian family arrival where rent, schooling and health coverage can leave first-year cash short.", "direct"],
+      ["toronto-cost-of-living-newcomer-couple", "Use the three-scenario Canadian settlement budget to test alternate rents and landing cash, then add the Vancouver family's actual child care.", "adjacent"]
+    ]
+  }
+}

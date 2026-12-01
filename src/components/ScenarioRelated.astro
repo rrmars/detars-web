@@ -1,0 +1,26 @@
+---
+import { scenarioRelatedLabel } from "@/lib/scenario-i18n";
+import { scenarioUrl, type Scenario } from "@/lib/scenarios";
+import { localeHtmlLang, localeLabels, type AnyLocale } from "@/lib/site";
+
+type Props = { locale: AnyLocale; related: Scenario[] };
+const { locale, related } = Astro.props;
+---
+
+{related.length > 0 && <nav class="scenario-related" data-scenario-related aria-label={scenarioRelatedLabel[locale]}>
+  <h2>{scenarioRelatedLabel[locale]}</h2>
+  <ul>{related.map((other) => {
+    const targetLocale = other.data.locale;
+    return <li>
+      <a data-related-scenario href={scenarioUrl(other)} hreflang={localeHtmlLang[targetLocale]} lang={localeHtmlLang[targetLocale]}>{other.data.title}</a>
+      {targetLocale !== locale && <small data-related-fallback lang={localeHtmlLang[targetLocale]}> ({localeLabels[targetLocale]})</small>}
+    </li>;
+  })}</ul>
+</nav>}
+
+<style>
+  .scenario-related { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .scenario-related h2 { margin-top: 0; font-size: 19px; }
+  .scenario-related ul { margin-top: 10px; }
+  .scenario-related small { color: var(--muted); }
+</style>

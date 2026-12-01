@@ -46,18 +46,6 @@ export function scenarioProof(entry: Scenario): string | undefined {
   return locale === "en" || locale === "zh" ? scenarioGeoPilot[translationKey]?.[locale] : undefined;
 }
 
-export async function getRelatedScenarios(entry: Scenario): Promise<Scenario[]> {
-  const { translationKey, locale } = entry.data;
-  if (!Object.hasOwn(scenarioGeoPilot, translationKey)) return [];
-  const keys = Object.keys(scenarioGeoPilot).filter((key) => key !== translationKey);
-  const all = await getScenarios();
-  return keys.flatMap((key) => {
-    const other = all.find(({ data }) => data.translationKey === key && data.locale === locale)
-      ?? all.find(({ data }) => data.translationKey === key && data.locale === "en");
-    return other ? [other] : [];
-  });
-}
-
 /** Locales whose scenario index is a real, indexable page: English, Chinese (the original pair) and any locale with a translated guide. */
 export async function getIndexableScenarioLocales(): Promise<ScenarioLocale[]> {
   const all = await getScenarios();
