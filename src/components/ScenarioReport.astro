@@ -1,23 +1,27 @@
 ---
 import { render } from "astro:content";
-import { scenarioDate, scenarioDomain, type Scenario } from "@/lib/scenarios";
+import { getRelatedScenarios, scenarioDate, scenarioDomain, scenarioProof, type Scenario } from "@/lib/scenarios";
 import { scenarioCopy } from "@/lib/scenario-i18n";
 import { withLocale } from "@/lib/site";
+import ScenarioNext from "@/components/ScenarioNext.astro";
 import ScenarioReplay from "@/components/ScenarioReplay.astro";
 
 type Props = { entry: Scenario };
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
+const proof = scenarioProof(entry);
+const related = await getRelatedScenarios(entry);
 const copy = scenarioCopy(d.locale);
 const audience = typeof d.audience === "string" ? d.audience : d.audience[d.locale] ?? d.audience.en;
 ---
 
 <article class="scenario-report shell" lang={d.locale} data-copied={copy.copied} data-copy-fail={copy.copyFail} data-table-label={copy.tableLabel}>
   <header class="report-head">
-    <a class="back" href={withLocale(d.locale, "/scenarios")}>← {copy.back}</a>
+    <a class="back" href={withLocale(d.locale, "/scenarios/")}>← {copy.back}</a>
     <span class="kicker">{scenarioDomain(entry, d.locale)}</span>
     <h1>{d.title}</h1>
+    {proof && <p class="proof-summary" data-proof-summary>{proof}</p>}
     <p class="meta"><span>{copy.producer}</span><span>·</span><span>{copy.originalResearch} · <time datetime={d.publishedAt?.toISOString()}>{scenarioDate(d.publishedAt, d.locale)}</time></span></p>
     {audience && <p class="audience">{audience}</p>}
   </header>
@@ -28,6 +32,7 @@ const audience = typeof d.audience === "string" ? d.audience : d.audience[d.loca
     <button type="button" class="btn-ghost" data-copy-request>{copy.copyRequest}</button>
     <span role="status" data-copy-status></span>
   </div>
+  <ScenarioNext entry={entry} related={related} />
   <!-- The importer appends one fully expanded, dated source list to Content.
        Keep a single source-list owner so long guides do not repeat every citation. -->
   <footer class="report-foot">
@@ -76,6 +81,7 @@ const audience = typeof d.audience === "string" ? d.audience : d.audience[d.loca
   .report-head { padding: 64px 0 10px; }
   .back { display: inline-block; color: var(--muted); font-size: 13px; margin-bottom: 30px; }
   h1 { font-weight: 900; font-size: clamp(32px,4.4vw,56px); line-height: 1.12; letter-spacing: -.03em; margin-top: 20px; overflow-wrap: anywhere; }
+  .proof-summary { margin-top: 16px; font-size: 17px; line-height: 1.55; color: var(--text); }
   .meta { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px; color: var(--faint); font-family: var(--sg); }
   .audience { margin-top: 16px; font-size: 13px; color: var(--muted); line-height: 1.7; }
   .report-body { margin-top: 28px; max-width: none; min-width: 0; overflow-wrap: anywhere; }

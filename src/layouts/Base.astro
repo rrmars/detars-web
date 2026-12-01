@@ -50,10 +50,12 @@ const {
   noindex = false
 } = Astro.props;
 
-const canonicalUrl = toAbsoluteUrl(withLocale(canonicalLocale, route));
+// GitHub Pages serves scenario directories at the trailing-slash URL; align head and sitemap.
+const headRoute = /^\/scenarios(?:\/|$)/.test(route) && !route.endsWith("/") ? `${route}/` : route;
+const canonicalUrl = toAbsoluteUrl(withLocale(canonicalLocale, headRoute));
 const alternates = alternateLocales.map((entry) => ({
   hrefLang: hreflangMap[entry],
-  href: toAbsoluteUrl(withLocale(entry, route))
+  href: toAbsoluteUrl(withLocale(entry, headRoute))
 }));
 
 // Locales without a localized social image share the English image.
@@ -98,7 +100,7 @@ const baseLd = [
       <>
         <link rel="canonical" href={canonicalUrl} />
         {alternates.map((a) => <link rel="alternate" hreflang={a.hrefLang} href={a.href} />)}
-        <link rel="alternate" hreflang="x-default" href={toAbsoluteUrl(withLocale("en", route))} />
+        <link rel="alternate" hreflang="x-default" href={toAbsoluteUrl(withLocale("en", headRoute))} />
       </>
     )}
 
@@ -138,7 +140,7 @@ const baseLd = [
     <div class="progress" id="scroll-progress"></div>
     <div class="glow" id="ambient-glow"></div>
     <div class="gridbg"></div>
-    <SiteHeader locale={locale} route={route} languageLocales={languageLocales} />
+    <SiteHeader locale={locale} route={headRoute} languageLocales={languageLocales} />
     <main>
       <slot />
     </main>

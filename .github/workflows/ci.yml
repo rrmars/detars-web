@@ -26,3 +26,5 @@ jobs:
         run: npm run check
       - name: Build (validates research frontmatter schema)
         run: npm run build
+      - name: Verify generated Scenarios and sitemap
+        run: node scripts/verify-scenarios-build.mjs
