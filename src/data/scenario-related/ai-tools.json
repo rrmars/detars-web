@@ -1,0 +1,92 @@
+{
+  "ai-slide-tools-sign-in-gates-anonymous-export": {
+    "cluster": "Account-free AI slide creation and fact-checking",
+    "links": [
+      ["free-ai-tools-student-research-hands-on-review", "Use its guest-access and citation checks to verify draft claims before moving them onto slides.", "adjacent"],
+      ["background-removers-six-image-test-findings", "For deck visuals, test which guest or local workflows deliver a usable cutout rather than merely showing a preview.", "adjacent"],
+      ["coffee-shop-13-week-cash-flow-forecast-template", "Build a cash forecast with real receipts and bills before putting financial figures into the coffee pitch; the template is a model, not evidence about the pitch business.", "adjacent"]
+    ]
+  },
+  "background-removers-six-image-test-findings": {
+    "cluster": "Product-photo cutouts and export quality",
+    "links": [
+      ["local-upscalers-six-image-test", "If a retained product photo is too small after cropping, compare local enlargement against its original before trusting the new texture.", "adjacent"],
+      ["yogyakarta-batik-international-sales-etsy-first", "Apply its listing-shot checklist before choosing which product images need cutouts; keep colour, weave and scale visible.", "adjacent"],
+      ["ai-slide-tools-sign-in-gates-anonymous-export", "Reuse its logged-out, end-to-end export check to distinguish a downloadable cutout from a demo or blocked preview.", "adjacent"]
+    ]
+  },
+  "free-ai-tools-student-research-hands-on-review": {
+    "cluster": "Guest-access research tools and source checking",
+    "links": [
+      ["offline-ocr-six-document-test", "Make scanned readings or archival handouts searchable locally, then verify the quoted passage against the page before citing it.", "adjacent"],
+      ["ai-slide-tools-sign-in-gates-anonymous-export", "If the assignment also needs a presentation, test the actual guest PPTX export and check that the deck has not invented claims.", "adjacent"],
+      ["local-speech-to-text-five-clip-test", "If the research uses recorded interviews, compare accuracy and timing on representative audio before citing a transcript.", "adjacent"]
+    ]
+  },
+  "kuala-lumpur-accounting-firm-ai-transcription": {
+    "cluster": "Confidential meeting transcription and note review",
+    "links": [
+      ["local-meeting-notes-mac-hands-on-test", "Compare a tested local transcription-to-summary pipeline and its human-review step before approving a meeting-notes rollout.", "direct"],
+      ["local-speech-to-text-five-clip-test", "Use its timed and scored local tests to structure a separate evaluation on authorised English, Malay and Mandarin samples; the tested clips do not validate Malay or Mandarin.", "direct"],
+      ["offline-ocr-six-document-test", "If the privacy review also covers client paperwork, compare which OCR stages run locally and how well invoice text can be extracted.", "adjacent"]
+    ]
+  },
+  "local-meeting-notes-mac-hands-on-test": {
+    "cluster": "Confidential meeting transcription and note review",
+    "links": [
+      ["local-speech-to-text-five-clip-test", "Choose the transcription stage using five measured local configurations before evaluating summary quality separately.", "direct"],
+      ["kuala-lumpur-accounting-firm-ai-transcription", "For a firm rather than a solo test, turn client confidentiality and the actual meeting languages into pilot approval criteria.", "direct"],
+      ["local-offline-translation-four-engine-test", "If staff need translated notes, try a separate local translation stage on verified sentences and do not assume results on short shop messages transfer to meetings.", "adjacent"]
+    ]
+  },
+  "local-music-generation-commercial-use-test": {
+    "cluster": "Local audio for publishable videos",
+    "links": [
+      ["local-text-to-speech-five-tool-test", "Evaluate a local narration track for the same explainer and verify its voice and publishing permissions separately from the music model.", "adjacent"],
+      ["uk-video-editing-laptop-under-1500", "Before buying a Mac for the whole production workflow, compare the requirements of editing real Resolve footage separately from the music model's memory guard.", "adjacent"],
+      ["local-upscalers-six-image-test", "For visual assets in the same local workflow, compare processed copies with originals and check model-weight terms separately from wrapper terms.", "adjacent"]
+    ]
+  },
+  "local-offline-translation-four-engine-test": {
+    "cluster": "Local translation for short multilingual shop messages",
+    "links": [
+      ["yogyakarta-batik-international-sales-etsy-first", "Use its concrete product specifications, care instructions and tracking terms as a checklist for the shop copy that needs translation and human verification.", "adjacent"],
+      ["offline-ocr-six-document-test", "If supplier text arrives in scans, compare a local extraction stage so OCR errors are not mistaken for translation errors.", "adjacent"],
+      ["local-speech-to-text-five-clip-test", "For spoken customer messages, compare local transcription first so recognition errors can be checked before translation.", "adjacent"]
+    ]
+  },
+  "local-speech-to-text-five-clip-test": {
+    "cluster": "Local speech recognition and transcript quality",
+    "links": [
+      ["local-meeting-notes-mac-hands-on-test", "Extend a local Whisper configuration to meeting notes and check which summary claims still need a human reviewer.", "direct"],
+      ["kuala-lumpur-accounting-firm-ai-transcription", "If this is a team rollout, use the firm's mixed-language pilot and confidentiality checklist rather than treating five English and Spanish clips as coverage.", "direct"],
+      ["local-offline-translation-four-engine-test", "Once a transcript is checked, compare local translation separately for short multilingual messages and keep both stages' errors visible.", "adjacent"],
+      ["offline-ocr-six-document-test", "If the project also ingests scanned documents, compare local extraction quality and processing boundaries for those inputs rather than reusing speech scores.", "adjacent"]
+    ]
+  },
+  "local-text-to-speech-five-tool-test": {
+    "cluster": "Local narration and publishing checks",
+    "links": [
+      ["local-speech-to-text-five-clip-test", "Use the separate Whisper test to see how recognition errors can affect a transcript-based narration score; verify apparent mispronunciations by listening.", "adjacent"],
+      ["local-music-generation-commercial-use-test", "When adding a music bed, evaluate the mix with narration and verify separate commercial-use and memory constraints.", "adjacent"],
+      ["uk-video-editing-laptop-under-1500", "Once a narration workflow passes, budget the editor and storage separately for assembling the finished video in Resolve.", "adjacent"]
+    ]
+  },
+  "local-upscalers-six-image-test": {
+    "cluster": "Local photo enlargement and visual fidelity",
+    "links": [
+      ["background-removers-six-image-test-findings", "If product photos also need isolated subjects, compare cutout edges and actual export before combining cutouts with enlarged copies.", "adjacent"],
+      ["offline-ocr-six-document-test", "If the real goal is searchable small text rather than a bigger image, score OCR on the original and enlarged copy instead of trusting apparent sharpness.", "adjacent"],
+      ["yogyakarta-batik-international-sales-etsy-first", "Use its texture, colour and scale shot list to decide what to reshoot rather than trying to synthesize missing product detail.", "adjacent"]
+    ]
+  },
+  "offline-ocr-six-document-test": {
+    "cluster": "Local OCR for searchable documents and invoices",
+    "links": [
+      ["local-offline-translation-four-engine-test", "For bilingual intake, compare local translation only after verifying the words OCR extracted from the scan.", "adjacent"],
+      ["freelancer-income-expense-tax-tracker-us", "For bookkeeping, the income-and-expense tracker gives invoice extraction a destination; reconcile figures against the originals before relying on the sheet.", "adjacent"],
+      ["local-upscalers-six-image-test", "For low-resolution scans, use its small-text fidelity comparison to decide whether enlargement is worth trying before OCR.", "adjacent"],
+      ["local-speech-to-text-five-clip-test", "If evidence also arrives as audio, use the separate local benchmark for converting recordings into searchable transcripts.", "adjacent"]
+    ]
+  }
+}

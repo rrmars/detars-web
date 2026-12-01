@@ -1,0 +1,129 @@
+{
+  "chiang-mai-us-retiree-social-security-budget": {
+    "cluster": "Retiring abroad on fixed pension income",
+    "links": [
+      ["portugal-d7-retirement-budget", "Compare another retirement move where recurring rent and exchange-rate sensitivity matter after the visa income floor is met.", "direct"],
+      ["korean-retirees-winter-chiang-mai-vs-da-nang-visa-weather-and-budgets", "Compare a shorter Chiang Mai trial against Da Nang, including smoke season, temporary rent and insurance assumptions distinct from permanent retirement.", "direct"],
+      ["penang-retirement-british-couple-rent-first", "Use another retiree's rent-first trial to test neighbourhoods, healthcare access and budget before making a longer commitment.", "direct"],
+      ["uk-nomad-health-insurance-asthma", "Use this insurance comparison's underwriting and exclusions checklist before counting a quoted premium as usable cover; age and health assumptions differ.", "adjacent"]
+    ]
+  },
+  "dubai-monthly-budget-new-arrival": {
+    "cluster": "New-hire take-home, rent cheques and arrival cash",
+    "links": [
+      ["dubai-first-rent-indian-new-hire", "Inspect a second Business Bay rental case for cheque timing, ID and opening cash under a different offer salary.", "direct"],
+      ["singapore-first-30-days-manila-analyst", "Compare another solo new hire's runway before first pay, keeping temporary accommodation and move-in obligations distinct from monthly spend.", "direct"],
+      ["austin-vs-san-francisco-job-offer-budget", "If the Dubai salary is competing with another offer, reuse the after-tax, after-rent and after-transport comparison rather than comparing gross pay.", "adjacent"]
+    ]
+  },
+  "hanoi-three-month-remote-work-budget": {
+    "cluster": "Quiet remote-work base abroad with internet backup",
+    "links": [
+      ["mexico-city-month-canadian-remote-worker", "Compare another early-shift workspace abroad, including in-unit calls, internet fallback and expenses outside the rent figure.", "direct"],
+      ["bangkok-rent-remote-worker-march-budget", "Compare dated leads, lease terms and monthly spend for a nearby alternative remote-work base rather than extrapolating from Hanoi rents.", "direct"],
+      ["ubud-one-month-shanghai-couple", "Check how another remote stay sequences work permission, home internet and transport before paying for accommodation.", "direct"],
+      ["bali-canggu-monthly-rental", "Cross-check the specific desk, noise and Wi-Fi questions to ask a host before paying for multiple months.", "direct"]
+    ]
+  },
+  "kuala-lumpur-family-living-budget": {
+    "cluster": "Relocation budget driven by school and housing",
+    "links": [
+      ["kuala-lumpur-international-school-two-kids", "Deepen the school shortlist for two children by comparing fees, language support and school-run requirements before selecting a condo.", "adjacent"],
+      ["korean-family-hcmc-posting-school-and-housing-choice", "Compare a family budget where the chosen school fixes the housing area and changes savings after accounting for employer support.", "direct"],
+      ["dubai-family-rental-al-barsha-discovery-gardens", "Compare school corridors and work commutes before signing, using another family's split between rent ceiling and upfront housing cash.", "direct"],
+      ["lisbon-family-move-toronto-d8-budget", "Stress-test the first year using separate school scenarios instead of carrying a single tuition estimate across the family's entire move.", "direct"]
+    ]
+  },
+  "lisbon-cost-of-living-remote-worker-d8": {
+    "cluster": "Remote-work year: lawful stay, rent and first-year cash",
+    "links": [
+      ["lisbon-family-move-toronto-d8-budget", "Compare how a move with dependants changes the D8 paperwork and the first-year housing, schooling and health-cover budget.", "direct"],
+      ["medellin-developer-spain-teleworker-visa-bogota-consulate", "Compare a competing long-stay European remote-work route with an explicit eligibility gate and dated housing-cost scenarios.", "direct"],
+      ["tbilisi-one-year-ukrainian-remote-developer", "Compare a second year abroad that tests tax assumptions against actual expenses and keeps legal eligibility separate from advertised rent.", "direct"],
+      ["uk-nomad-health-insurance-asthma", "If health underwriting is material, use this Lisbon-inclusive case to check pre-existing-condition terms before accepting the insurance budget.", "adjacent"]
+    ]
+  },
+  "london-cost-of-living-graduate": {
+    "cluster": "New-job take-home and a first room near work",
+    "links": [
+      ["uk-job-offer-take-home-monthly-budget", "Compare UK net-pay and monthly-budget scenarios with pension and student-loan deductions explicitly included rather than scaling from gross salary.", "direct"],
+      ["singapore-first-rent-budget", "Compare a first-room decision near work that screens house rules and signing cash before stepping up to a studio.", "direct"],
+      ["singapore-first-30-days-manila-analyst", "Use a job-start cash calendar to separate payments due before payday from the recurring budget; local administrative steps differ.", "adjacent"]
+    ]
+  },
+  "london-toronto-two-bedroom-move-with-cat": {
+    "cluster": "Moving countries with a pet and a limited shipping budget",
+    "links": [
+      ["tbilisi-one-year-ukrainian-remote-developer", "Compare another international cat move that treats flights, animal paperwork and re-entry as independent gates rather than part of the furniture shipment.", "direct"],
+      ["dog-shanghai-to-singapore-2027", "Compare a pet-relocation schedule that works backwards from veterinary and carrier requirements before booking; cat and Canada rules are different.", "direct"],
+      ["singapore-to-sydney-family-move-plan", "Compare another overseas household move that puts shipping, origin-side costs and arrival liquidity on the same cash timeline.", "direct"],
+      ["toronto-cost-of-living-newcomer-couple", "Budget beyond the shipping allowance by pricing ongoing Toronto rent and bills and checking the household's landing cash separately.", "adjacent"]
+    ]
+  },
+  "melbourne-cost-of-living-new-arrival": {
+    "cluster": "Two-adult settlement budget on one salary",
+    "links": [
+      ["toronto-cost-of-living-newcomer-couple", "Compare another one-salary couple's rent options, health-coverage uncertainty and pre-payday buffer without assuming the second adult finds work quickly.", "direct"],
+      ["dubai-monthly-budget-new-arrival", "Cross-check a newcomer budget that separates opening housing and utilities cash from a sustainable monthly salary-to-savings estimate.", "direct"],
+      ["austin-vs-san-francisco-job-offer-budget", "If comparing the Melbourne offer with another job, use after-tax pay, transport, benefits and housing rather than the gross number.", "adjacent"]
+    ]
+  },
+  "mexico-city-month-brazilian-remote-couple": {
+    "cluster": "A Mexico City working month with reversible bookings",
+    "links": [
+      ["mexico-city-month-canadian-remote-worker", "Compare the same-month Mexico City rental leads, call setup and local transport using a separate solo budget; passport permissions differ.", "direct"],
+      ["ubud-one-month-shanghai-couple", "Compare another two-person working month with lodging, an internet fallback and transport in the budget, and permission checked before paying.", "direct"],
+      ["digital-nomad-visas-portugal-spain-thailand-bali-mexico", "Use the Mexico entry-versus-work distinction to frame the questions to confirm for Brazilian passports and Brazilian employers before a non-refundable booking.", "adjacent"]
+    ]
+  },
+  "mexico-city-month-canadian-remote-worker": {
+    "cluster": "Mexico City working month on Toronto hours",
+    "links": [
+      ["mexico-city-month-brazilian-remote-couple", "Compare a separate search for the same month with different apartment trade-offs and a two-person budget; do not reuse the entry assumptions.", "direct"],
+      ["hanoi-three-month-remote-work-budget", "Reuse another early-workday case's home-call checks for noise, primary internet and a backup independent of the host's claim.", "direct"],
+      ["bangkok-rent-remote-worker-march-budget", "Compare a same-season furnished stay abroad for lease conditions, work-from-home suitability and all-in monthly cost.", "direct"]
+    ]
+  },
+  "singapore-first-30-days-manila-analyst": {
+    "cluster": "Singapore hired arrival, EP issuance and first-payday cash",
+    "links": [
+      ["singapore-first-rent-budget", "Turn the first-month housing allowance into a room shortlist with deposit, occupancy and house-rule checks before sending money.", "direct"],
+      ["thai-engineer-singapore-employment-pass-accept-in-principle-negotiate-before-signing", "See how another EP hire models first-year tax, rent and negotiated pay when deciding whether the package can support the landing plan.", "adjacent"],
+      ["dubai-first-rent-indian-new-hire", "Compare a solo new hire's ID, lease and opening-cash sequence to expose payments that may fall due before the first salary.", "direct"]
+    ]
+  },
+  "taipei-move-hong-kong-family-residence-budget": {
+    "cluster": "Family move on one income with care and eligibility gates",
+    "links": [
+      ["lisbon-family-move-toronto-d8-budget", "Compare another remote-income family move where residence paperwork, healthcare and children’s costs are tested against the first-year budget.", "direct"],
+      ["calgary-kenyan-nurse-family-settlement-budget", "Compare how a nurse's recognition timeline changes family cash runway before a second salary can safely be counted.", "direct"],
+      ["vancouver-newcomer-family-rent-budget", "Stress-test the declared one-income margin by pricing paid childcare and rent together, rather than treating the childcare decision as optional.", "direct"],
+      ["lyon-family-move-to-montreal-lmia-caq-route", "Compare a separate one-income family move that keeps professional re-entry, school, health cover and a first-year shortfall distinct.", "direct"]
+    ]
+  },
+  "tbilisi-one-year-ukrainian-remote-developer": {
+    "cluster": "A remote-work relocation year with tax and animal travel gates",
+    "links": [
+      ["lisbon-cost-of-living-remote-worker-d8", "Compare another year-long remote-work move that gates a lease on residence, tax and a realistic furnished-rent budget.", "direct"],
+      ["thailand-dtv-vs-ltr-german-freelancer", "Compare a freelancer's alternate one-year work base where local permissions, home-country tax residence and health cover need separate confirmation.", "direct"],
+      ["london-toronto-two-bedroom-move-with-cat", "Cross-check animal paperwork, carrier acceptance and owner-versus-animal schedules through another international cat relocation; use Georgia and Poland rules for this move.", "adjacent"]
+    ]
+  },
+  "toronto-cost-of-living-newcomer-couple": {
+    "cluster": "Two-adult settlement budget on one salary",
+    "links": [
+      ["melbourne-cost-of-living-new-arrival", "Compare the same one-salary-for-two test with arrival cash, health costs and a second adult initially outside the labour market.", "direct"],
+      ["vancouver-newcomer-family-rent-budget", "If paid care will enter the budget, compare a Canadian newcomer case where rent and childcare together can flip the monthly result.", "adjacent"],
+      ["london-toronto-two-bedroom-move-with-cat", "If bringing a household from overseas, budget written shipping scopes and a rebuy alternative separately from normal Toronto living costs.", "adjacent"]
+    ]
+  },
+  "ubud-one-month-shanghai-couple": {
+    "cluster": "A Bali working month without fragile transport or Wi-Fi",
+    "links": [
+      ["bali-canggu-monthly-rental", "Compare a coastal Bali alternative using dated monthly rentals, desk and noise checks and full living costs; confirm current transport independently.", "direct"],
+      ["mexico-city-month-brazilian-remote-couple", "Compare another couple's working month with apartment trade-offs, an internet fallback and refundable bookings while entry questions stay open.", "direct"],
+      ["hanoi-three-month-remote-work-budget", "Use a second overseas remote-work case to verify workspace noise and local internet redundancy before making a booking.", "direct"],
+      ["digital-nomad-visas-portugal-spain-thailand-bali-mexico", "Use the Bali section to formulate work-permission questions before booking; a US freelancer's route is not evidence of eligibility for this couple.", "adjacent"]
+    ]
+  }
+}

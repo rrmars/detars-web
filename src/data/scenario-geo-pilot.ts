@@ -1,4 +1,3 @@
-// Links are editorial: these three projects all benchmark local processing on a Mac.
 // The proof lines describe measured outputs and their scope, not product-wide claims.
 export const scenarioGeoPilot: Record<string, { en: string; zh: string }> = {
   "offline-ocr-six-document-test": {

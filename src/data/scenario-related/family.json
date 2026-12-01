@@ -1,0 +1,172 @@
+{
+  "affordable-7-day-meal-plan-grocery-budget-chicago": {
+    "cluster": "Weekly grocery basket and batch cooking",
+    "links": [
+      ["manchester-vegetarian-protein-45-week", "Compare another seven-day shopping and batch-prep plan with full pack prices and measured portions, especially if you want more meatless meals.", "direct"],
+      ["irregular-income-household-budget-template-us", "Carry the locally repriced grocery basket into the workbook's monthly spending line and test whether it still works in a weak-income month.", "adjacent"]
+    ],
+    "gap": "Only one other grocery meal-prep plan; no further case helps price or batch-cook a weekly basket."
+  },
+  "bali-wedding-60-guests-perth-couple": {
+    "cluster": "Destination wedding: symbolic ceremony and contract before deposit",
+    "links": [
+      ["lake-como-wedding-singapore-legal-symbolic-celebration", "Compare another legal-at-home, symbolic-abroad wedding with written checks for venue access, guest hospitality and the reserve before payment.", "direct"],
+      ["wedding-budget-100-guests-austin", "Reuse the wedding worksheet's treatment of installments, final balances and contingency to compare the resort and villa cash schedules.", "direct"],
+      ["bali-entry-visa-australian-travellers", "Turn the Australian guest assumption into a pre-booking checklist for passports, visa, arrival declaration and levy; do not assume the wedding dates match the example.", "adjacent"]
+    ]
+  },
+  "bangkok-vs-sydney-dental-implant": {
+    "cluster": "Compare the full patient cost of local versus overseas care",
+    "links": [
+      ["uk-nomad-health-insurance-asthma", "Use the travel-versus-health-cover and exclusions checklist to prepare questions about planned treatment and complications; none of the tested policies establishes dental cover.", "adjacent"]
+    ],
+    "gap": "No other dental tourism, implant quote or medical-trip follow-up example. The remaining case helps only with written health-cover exclusions."
+  },
+  "dog-shanghai-to-singapore-2027": {
+    "cluster": "International dog move with clearance, flights and pet-friendly housing",
+    "links": [
+      ["london-toronto-two-bedroom-move-with-cat", "Compare how another overseas pet move separates border clearance, carrier acceptance and arrival logistics; do not transfer Canadian cat rules to Singapore.", "direct"],
+      ["tbilisi-one-year-ukrainian-remote-developer", "Stress-test the vet and carrier timeline against a second pet relocation that also plans for a possible return journey and checks it separately.", "direct"],
+      ["sydney-rescue-dog-first-year-budget", "After clearing the travel gates, price the ongoing dog-care schedule and separate emergency cash so relocation costs are not mistaken for first-year ownership costs.", "adjacent"]
+    ]
+  },
+  "dubai-expat-family-health-insurance": {
+    "cluster": "Expat dependent health cover beyond basic compliance",
+    "links": [
+      ["hcmc-family-health-insurance-newborn", "Compare another dependent-cover review that separates public or basic cover, private inpatient protection and uncovered household costs.", "direct"],
+      ["lisbon-family-move-toronto-d8-budget", "Cross-check access to local care versus cover needed on arrival through another family move with two children and a first-year healthcare budget.", "adjacent"],
+      ["uk-nomad-health-insurance-asthma", "Use the underwriting checklist to distinguish exclusions, caps and confirmed benefits before comparing enhanced quotes; the asthma case is not a family plan recommendation.", "adjacent"]
+    ]
+  },
+  "hcmc-family-health-insurance-newborn": {
+    "cluster": "Family inpatient cover and an independently funded birth",
+    "links": [
+      ["dubai-expat-family-health-insurance", "Compare another expat-family policy review that verifies each dependent's coverage and distinguishes basic compliance from a priced enhanced option.", "direct"],
+      ["ohio-first-baby-budget", "Use a first-baby cash plan to keep parental leave, childcare and medical outlays outside the quoted premiums; benefits are jurisdiction-specific.", "adjacent"],
+      ["uk-nomad-health-insurance-asthma", "Borrow the written-acceptance and waiting-period checks before counting any conditional insurance benefit for this pregnancy or newborn.", "adjacent"]
+    ]
+  },
+  "home-gym-vs-membership-denver-budget": {
+    "cluster": "Beginner workout spending and routine fit",
+    "links": [
+      ["running-watch-first-half-marathon", "Compare how another beginner-training equipment decision keeps nonessential features out of the initial spend and ties each purchase to how it will be used.", "adjacent"],
+      ["manchester-vegetarian-protein-45-week", "If food prep is the next practical obstacle to the training routine, compare a lifter's weekly shopping and prep plan without copying their protein target.", "adjacent"]
+    ],
+    "gap": "No other home-strength equipment or gym membership comparison; the corpus only supports adjacent gear and meal-prep decisions."
+  },
+  "irregular-income-household-budget-template-us": {
+    "cluster": "Excel cash-flow plan for uneven household income",
+    "links": [
+      ["freelancer-income-expense-tax-tracker-us", "Calculate the business-side reserve separately from the household draw so receipts and tax money are not counted as spendable income.", "adjacent"],
+      ["coffee-shop-13-week-cash-flow-forecast-template", "Borrow the shorter cash-forecast view if whole-month balances obscure the date of a shortfall; the household does not need the shop's revenue assumptions.", "adjacent"],
+      ["ohio-first-baby-budget", "Use the example of unpaid leave and new recurring care costs as a concrete stress test for the household draw and sinking-fund balances.", "adjacent"]
+    ]
+  },
+  "korean-family-hcmc-posting-school-and-housing-choice": {
+    "cluster": "Expat-posting school, neighbourhood and employer allowance",
+    "links": [
+      ["kuala-lumpur-family-living-budget", "Compare a school-first housing budget where tuition changes across grades can overturn apparently affordable monthly spending.", "direct"],
+      ["dubai-family-rental-al-barsha-discovery-gardens", "Compare how a different posting balances school corridors, the work commute, employer housing support and cash due at signing.", "direct"],
+      ["kuala-lumpur-international-school-two-kids", "Reuse the two-child test for fee schedules, available places and language support before budgeting either HCMC school as confirmed.", "adjacent"],
+      ["hcmc-family-health-insurance-newborn", "Use the local public-versus-private inpatient coverage comparison to frame questions for HR about dependent healthcare; the birth-specific figures do not apply.", "adjacent"]
+    ]
+  },
+  "lake-como-wedding-singapore-legal-symbolic-celebration": {
+    "cluster": "Destination wedding with separate legal marriage and guest logistics",
+    "links": [
+      ["bali-wedding-60-guests-perth-couple", "Compare another legal-at-home destination wedding that checks resort versus villa costs and requires written inclusions before deposits.", "direct"],
+      ["wedding-budget-100-guests-austin", "Use the vendor payment timetable and contingency structure to check that the destination venue's deposits do not outrun available cash.", "direct"],
+      ["schengen-visa-india-application-timeline", "Give guests travelling on Indian passports a separate Italy visa filing and timing checklist before they buy non-refundable travel.", "adjacent"]
+    ]
+  },
+  "leeds-mum-care-options-budget": {
+    "cluster": "Elder care: safe interim support and a sustainable fee plan",
+    "links": [
+      ["melbourne-aged-care-mandarin-speaking-mother", "Compare another family working on immediate safety, care assessment, written provider costs and a housing decision in parallel; England's funding rules remain separate.", "direct"],
+      ["irregular-income-household-budget-template-us", "If relatives need to share a cash schedule, adapt the recurring-bills and reserve layout for pension income, care invoices and home costs, without using its US tax assumptions.", "adjacent"]
+    ],
+    "gap": "Only one other older-adult care cost case; no additional case compares care assessments, providers or funding."
+  },
+  "lisbon-family-move-toronto-d8-budget": {
+    "cluster": "Remote-income family relocation with schooling and healthcare",
+    "links": [
+      ["lisbon-cost-of-living-remote-worker-d8", "Compare the Lisbon D8 baseline without children using dated furnished rentals, desk needs and arrival cash before adding family costs.", "direct"],
+      ["taipei-move-hong-kong-family-residence-budget", "Compare a family move on remote income where residence, dependent healthcare and children's care must fit without relying on a second salary.", "direct"],
+      ["lyon-family-move-to-montreal-lmia-caq-route", "Compare another family's first-year calculation that keeps work status, school, health coverage and a one-income shortfall separate.", "direct"],
+      ["kuala-lumpur-family-living-budget", "Use a school-first family budget to stress-test the cost of progression or a higher-fee alternative before committing to an address.", "adjacent"]
+    ]
+  },
+  "lyon-family-move-to-montreal-lmia-caq-route": {
+    "cluster": "One-offer family move to Canada: permits, second income and runway",
+    "links": [
+      ["calgary-kenyan-nurse-family-settlement-budget", "Compare another Canadian family settlement that models living costs and a professional recognition delay without assuming the regulated income starts on arrival.", "direct"],
+      ["vancouver-newcomer-family-rent-budget", "Compare a one-income newcomer family's rent and children's costs to check how much margin remains if the first Canadian housing quote rises.", "direct"],
+      ["lisbon-family-move-toronto-d8-budget", "Cross-check a separate family's first-year residence, school and health cost scenarios before relying on one salary or unverified additional income.", "direct"],
+      ["casablanca-engineer-lyon-talent-passport-blue-card-out-of-reach-and-ask-the-employer-first", "Compare how a software offer and a pharmacist partner's independent work path can be verified separately; do not reuse French rules for Quebec.", "adjacent"]
+    ]
+  },
+  "manchester-vegetarian-protein-45-week": {
+    "cluster": "High-protein weekly meal prep and grocery costs",
+    "links": [
+      ["affordable-7-day-meal-plan-grocery-budget-chicago", "Compare another full-week grocery and leftover model with weights, complete packages and editable local prices; select only meals that fit your diet.", "direct"],
+      ["irregular-income-household-budget-template-us", "Use the spending worksheet to convert the repriced weekly basket into a monthly line if food spending needs a firm cap across uneven pay months.", "adjacent"]
+    ],
+    "gap": "Only one other weekly grocery meal-prep case; travel dining and training-gear cases do not help build this basket."
+  },
+  "melbourne-aged-care-mandarin-speaking-mother": {
+    "cluster": "Residential aged care: interim safety, written fees and keeping the home",
+    "links": [
+      ["leeds-mum-care-options-budget", "Compare how another adult child separates immediate care and backup arrangements from later residential fees and the decision about an empty home.", "direct"],
+      ["irregular-income-household-budget-template-us", "Adapt the monthly bills and reserve worksheet to track pension inflows, recurring care invoices and home carrying costs while the family evaluates whether to sell.", "adjacent"]
+    ],
+    "gap": "Only one other older-adult care case; no additional match covers language-appropriate placement or residential accommodation costs."
+  },
+  "ohio-first-baby-budget": {
+    "cluster": "First-baby leave, hospital costs and childcare runway",
+    "links": [
+      ["singapore-infant-care-dual-income", "Compare a return-to-work budget that treats an actual infant-care slot and a priced backup as separate from optimistic subsidy assumptions.", "direct"],
+      ["hcmc-family-health-insurance-newborn", "Use a second birth-budget case to check which delivery and newborn expenses need separate cash rather than assuming premiums cover them.", "adjacent"],
+      ["irregular-income-household-budget-template-us", "Use the monthly Excel cash flow and distinct reserves to see when unpaid leave, childcare fees and irregular bills hit the same balance.", "adjacent"]
+    ]
+  },
+  "singapore-infant-care-dual-income": {
+    "cluster": "Infant care and backup before the return to work",
+    "links": [
+      ["ohio-first-baby-budget", "Compare another return-to-work plan that funds leave and childcare in the months they actually occur rather than prioritizing baby gear.", "direct"],
+      ["vancouver-newcomer-family-rent-budget", "Stress-test how the budget changes when paid care is needed rather than household care; the Canadian fees and the child's age differ.", "direct"],
+      ["irregular-income-household-budget-template-us", "Model the gap between the first childcare payment and benefits arriving using separate monthly spending and reserve lines.", "adjacent"]
+    ]
+  },
+  "singapore-to-sydney-family-move-plan": {
+    "cluster": "Family relocation cash calendar for school, housing and shipment",
+    "links": [
+      ["london-toronto-two-bedroom-move-with-cat", "Compare household shipping and rebuy scenarios, written quote scope and the effects of people arriving before household goods.", "direct"],
+      ["lyon-family-move-to-montreal-lmia-caq-route", "Compare another family arrival where school, health cover and rental costs have to be ready on a firm timetable and fit the first-year cash plan.", "direct"],
+      ["melbourne-cost-of-living-new-arrival", "Cross-check Australian newcomer bills and first-payday cash once the Sydney school and shipping decisions are priced; use Sydney rent and actual family coverage.", "adjacent"]
+    ]
+  },
+  "sydney-rescue-dog-first-year-budget": {
+    "cluster": "Dog adoption in a rental: permission, care schedule and emergency cash",
+    "links": [
+      ["dog-shanghai-to-singapore-2027", "Compare how another dog-owning household treats permission for its actual accommodation and a separate care budget as gates rather than assuming a dog will fit.", "adjacent"],
+      ["irregular-income-household-budget-template-us", "Use the sinking-fund layout to trial a monthly dog fund without confusing routine care allocations with emergency cash or changing currencies blindly.", "adjacent"]
+    ],
+    "gap": "No second adoption, dog-daycare or ownership-cost case; overseas transport does not estimate the first year of Sydney care."
+  },
+  "uk-nomad-health-insurance-asthma": {
+    "cluster": "Long-stay health insurance: underwriting and actual usable cover",
+    "links": [
+      ["chiang-mai-us-retiree-social-security-budget", "Compare another Chiang Mai long-stay plan where local private cover and healthcare costs must be confirmed separately; the retiree's options differ.", "direct"],
+      ["dubai-expat-family-health-insurance", "Cross-check how another buyer validates covered services and real premiums before treating a compliant-looking policy as sufficient.", "direct"],
+      ["lisbon-cost-of-living-remote-worker-d8", "Once cover is actually quotable, put it into a Lisbon remote-work budget alongside rent and move-in cash before judging whether the year is affordable.", "adjacent"]
+    ]
+  },
+  "wedding-budget-100-guests-austin": {
+    "cluster": "Wedding cap, venue contract and installments",
+    "links": [
+      ["bali-wedding-60-guests-perth-couple", "Compare another wedding's resort-versus-villa quote and written-inclusions checks before deciding what the Austin venue package really costs.", "direct"],
+      ["lake-como-wedding-singapore-legal-symbolic-celebration", "Cross-check guest hospitality, venue access and protected contingency against another capped wedding plan; destination marriage rules aren't relevant to Austin.", "direct"]
+    ],
+    "gap": "Both other wedding cases are linked; unrelated cash forecasts would duplicate the source's own vendor calendar."
+  }
+}

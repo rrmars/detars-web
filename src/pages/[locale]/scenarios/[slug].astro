@@ -1,15 +1,18 @@
 ---
 import ScenarioPage from "@/layouts/ScenarioPage.astro";
+import { scenarioRecommendations } from "@/lib/scenario-related";
 import { getScenarios, scenarioSlug } from "@/lib/scenarios";
 import { localeSegment } from "@/lib/site";
 
 // One page per real translation (every locale except English, which lives at the site root).
 export async function getStaticPaths() {
-  return (await getScenarios()).filter((entry) => entry.data.locale !== "en").map((entry) => ({
-    params: { locale: localeSegment[entry.data.locale], slug: scenarioSlug(entry) }, props: { entry }
+  const entries = await getScenarios();
+  const resolveRelated = scenarioRecommendations(entries);
+  return entries.filter((entry) => entry.data.locale !== "en").map((entry) => ({
+    params: { locale: localeSegment[entry.data.locale], slug: scenarioSlug(entry) }, props: { entry, related: resolveRelated(entry) }
   }));
 }
-const { entry } = Astro.props;
+const { entry, related } = Astro.props;
 ---
 
-<ScenarioPage entry={entry} />
+<ScenarioPage entry={entry} related={related} />

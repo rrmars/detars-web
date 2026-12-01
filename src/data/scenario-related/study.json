@@ -1,0 +1,134 @@
+{
+  "australia-masters-vietnamese-student-budget": {
+    "cluster": "Australian master's tuition, duration and funding ceiling",
+    "links": [
+      ["thai-engineer-masters-australia-vs-new-zealand", "Compare a second Australian master's shortlist by programme duration, total cash and graduate payback before paying a deposit; engineering fees, eligibility and salaries do not answer a finance applicant's case.", "direct"],
+      ["canada-masters-philippines-70000-budget", "Use the comparison of unfunded two-year study and a conditional fellowship to test whether the Australian plan works without an award; Canadian fees and graduate permissions do not transfer.", "direct"],
+      ["jakarta-couple-australia-vs-new-zealand-study-spouse-funds-test", "Run the visa funds test separately from a real study budget, using the solo applicant's costs and rules instead of a couple's funding and spouse assumptions.", "adjacent"],
+      ["melbourne-cost-of-living-new-arrival", "Check whether the Melbourne rent, everyday bills and arrival cash assumptions are plausible against a worked household example, repricing for a single student rather than relying on a working couple's income.", "adjacent"]
+    ]
+  },
+  "canada-masters-philippines-70000-budget": {
+    "cluster": "Canadian master's funding and postgraduate work checks",
+    "links": [
+      ["lagos-analyst-mba-abroad-vs-online", "Compare another Canadian graduate-course funding decision that tests full cost, conditional aid and the graduate work-permit assumptions before counting an employment payoff; confirm each programme's own rules.", "direct"],
+      ["australia-masters-vietnamese-student-budget", "Compare how a shorter course and only verified scholarship support can change an all-in funding gap; Australian programme prices and visa rules are not Canadian equivalents.", "direct"],
+      ["vietnamese-student-new-zealand-post-study-work-visa-route", "Apply the qualification-by-qualification work-permission check before choosing a cheaper diploma; New Zealand's eligible list and visas do not decide whether a Canadian programme qualifies.", "adjacent"]
+    ]
+  },
+  "french-graduate-uk-masters-manchester-budget-shortfall": {
+    "cluster": "UK one-year master's fee ceiling, living costs and visa funds",
+    "links": [
+      ["uk-masters-nigeria-cost-application-plan", "Compare a second September 2027 UK MSc budget with verified versus old fees, scholarship timing and a separate funds test; replace the Nigerian applicant's documents and costs with your own.", "direct"],
+      ["lagos-analyst-mba-abroad-vs-online", "If the Manchester tuition ceiling still rules out a move, compare a worked study-from-home option that preserves salary and separately tests recruiting benefits; do not assume MBA outcomes apply to this degree.", "adjacent"],
+      ["london-cost-of-living-graduate", "Before rejecting London solely on the rent allowance, use a working graduate's room and arrival-cost breakdown as a downside check, not as student income, rent availability or visa evidence.", "adjacent"]
+    ]
+  },
+  "germany-masters-budget-indian-student": {
+    "cluster": "German master's admission gates and funding gap",
+    "links": [
+      ["germany-masters-pakistani-cs-graduate-budget", "Compare conditional admissions and the gap under a weaker exchange rate in a second German public-university shortlist; do not swap in Pakistan's credential, embassy or programme gates for India and mechanical engineering.", "direct"],
+      ["study-abroad-from-india-total-cost-application-plan", "Use the India-based ten-programme budget and loan model to build a fallback application calendar if dMAT or APS cuts the shortlist; screen CS programme prerequisites separately from mechanical engineering.", "direct"],
+      ["thai-engineer-masters-australia-vs-new-zealand", "If Germany cannot clear the funding gate, compare engineering programmes elsewhere by length, required cash and salary payback; German admissions, funding proof and work rights need their own check.", "adjacent"]
+    ]
+  },
+  "germany-masters-pakistani-cs-graduate-budget": {
+    "cluster": "German CS master's eligibility and currency-sensitive funding",
+    "links": [
+      ["germany-masters-budget-indian-student", "Compare another German MSc shortlist that treats admission and documentation as critical paths before funding; Indian APS, mechanical-engineering tests and INR budgets are not Lahore application requirements.", "direct"],
+      ["study-abroad-from-india-total-cost-application-plan", "Borrow the CS and data-science comparison grid for fees, loans and application dates; change the country-specific documentation, exchange rates and loan terms for a Pakistani applicant.", "direct"],
+      ["uk-masters-nigeria-cost-application-plan", "If the public-Germany shortlist fails the eligibility screen, test a UK data-science fallback using current fee evidence and a scholarship deadline tree; UK funds and Nigerian residence documentation are not German requirements.", "adjacent"]
+    ]
+  },
+  "jakarta-couple-australia-vs-new-zealand-study-spouse-funds-test": {
+    "cluster": "Master's couple visa funds and dependent work rights",
+    "links": [
+      ["thai-engineer-masters-australia-vs-new-zealand", "Use the same two-country master's comparison to test tuition, city and payback assumptions; the Thai case is for one engineer, not evidence that a spouse can work or satisfy family funds rules.", "direct"],
+      ["brazilian-couple-portugal-cplp-vs-ireland", "Compare a second couple's per-person work permissions and six-month cash under competing routes; the CPLP and Irish stamp rules cannot answer Australian or New Zealand dependent rights.", "direct"],
+      ["vietnamese-student-new-zealand-post-study-work-visa-route", "Before relying on work after graduation to recover the shortfall, check the exact New Zealand qualification separately from spouse permission; the diploma and bachelor conclusions do not establish master's eligibility.", "adjacent"],
+      ["australia-masters-vietnamese-student-budget", "If both moving cannot clear the funds test, use the solo Australian master's comparison to test a shorter course or one-person move with confirmed aid; its budget does not prove dependent eligibility.", "adjacent"]
+    ]
+  },
+  "kuala-lumpur-international-school-two-kids": {
+    "cluster": "International school fit and two-child fee budgets",
+    "links": [
+      ["kuala-lumpur-family-living-budget", "Take the school shortlist into a household cash model that accounts for rent, school progression and a tighter monthly ceiling; reprice for both actual year groups.", "adjacent"],
+      ["korean-family-hcmc-posting-school-and-housing-choice", "Compare a two-child international school and housing shortlist where language, employer commute and both offers can change the result; Vietnamese school fees and rules do not apply to KL.", "direct"],
+      ["surabaya-teen-singapore-secondary-aeis-plan-a-local-sponsor-and-budgets", "Use the public/private/stay-put comparison to keep an affordable fallback until both children have usable offers; Singapore's AEIS and sponsor requirements do not apply to KL international schools.", "adjacent"]
+    ]
+  },
+  "lagos-analyst-mba-abroad-vs-online": {
+    "cluster": "MBA funding and career return with or without relocation",
+    "links": [
+      ["canada-masters-philippines-70000-budget", "Compare a Canadian master's case that distinguishes a conditional fellowship from an unaffordable unfunded course; check the chosen MBA's funding and post-study eligibility independently.", "direct"],
+      ["uk-masters-nigeria-cost-application-plan", "For the UK branch, borrow the Nigeria-based calendar for confirmed fees, funding rounds and visa cash; data-science tuition and programme eligibility do not replace MBA figures.", "adjacent"],
+      ["thai-engineer-masters-australia-vs-new-zealand", "Compare a second degree-payback test that puts confirmed funds before commitment and does not treat higher foreign earnings as a guaranteed repayment plan; use lending and salaries specific to the MBA.", "direct"]
+    ]
+  },
+  "manchester-secondary-school-hong-kong-family": {
+    "cluster": "Secondary transfer, English support and school fallbacks",
+    "links": [
+      ["hong-kong-family-bno-uk-ilr-window-fees-and-earned-settlement", "After choosing a secondary route, add the later settlement and university fee-status milestones to the family's timeline; the example's dates do not establish another family's ILR eligibility or fee status.", "adjacent"],
+      ["surabaya-teen-singapore-secondary-aeis-plan-a-local-sponsor-and-budgets", "Compare another early-teen transfer that puts an exam route beside a private fallback and dates each commitment; AEIS and sponsorship are not Manchester in-year or grammar admissions rules.", "direct"],
+      ["kuala-lumpur-international-school-two-kids", "Use its school comparison to score English support, preservation of the home language, commute and complete independent-school fees separately; the Malaysian shortlist is not a UK admissions or fees source.", "adjacent"]
+    ]
+  },
+  "nepal-nurse-australia-english-test": {
+    "cluster": "Australian nursing English test choice and retake planning",
+    "links": [
+      ["japanese-nurse-australia-ahpra-stream-b-nclex-osaka-english-scores-and-budget", "See where scores fit into a full Australian RN registration sequence with exam and arrival cash; the Osaka applicant's Ahpra stream, test locations and prices do not determine the Nepal applicant's route.", "direct"],
+      ["korean-nurse-us-nclex-eb3-new-york-route", "Compare how an English result is tested against credentialing and migration gates in a second overseas nursing plan; do not use US board, immigration or English thresholds to choose an Australian exam score.", "adjacent"],
+      ["vietnamese-nurse-germany-recognition-route", "Borrow a language-to-recognition schedule that protects income while closing a skills gap; German levels and agency routes cannot set English or visa targets for Australia.", "adjacent"]
+    ]
+  },
+  "seoul-six-month-korean-course-indonesian-student": {
+    "cluster": "Language-course funding, visa proof and student housing",
+    "links": [
+      ["seoul-student-rent-deposit-safety", "Turn the Yonsei budget into a housing decision by comparing dorms and low-deposit rooms and checking payment risk before locking away funds.", "adjacent"],
+      ["hanoi-couple-japan-student-vs-ssw-budgets-and-repayment", "Use the Japanese language-school budget to compare borrowing, first usable earnings and repayment before relying on a language course to fund itself; Japan's student and work permissions are not Korea's.", "direct"],
+      ["brazilian-couple-portugal-cplp-vs-ireland", "Compare another language-school budget that checks actual permission to work and protects several months' cash; Irish programme stamps and work-hour assumptions do not apply to Yonsei.", "direct"]
+    ]
+  },
+  "singapore-primary-one-registration-pr-family": {
+    "cluster": "Status- and address-sensitive school registration",
+    "links": [
+      ["surabaya-teen-singapore-secondary-aeis-plan-a-local-sponsor-and-budgets", "Contrast another Singapore school-entry plan where the child's status changes the route and shortlist; international secondary AEIS and Student's Pass sponsorship are not PR Primary One criteria.", "adjacent"],
+      ["manchester-secondary-school-hong-kong-family", "Borrow the practice of checking the admissions authority and keeping a practical fallback when access to selective places is uncertain; English secondary transfer rules cannot predict Singapore allocations.", "adjacent"],
+      ["kuala-lumpur-international-school-two-kids", "If considering a fee-paying fallback, reuse the head-to-head comparison of offers, all-in costs, language support and commute; Malaysian fees and admissions do not predict a Singapore place.", "adjacent"]
+    ]
+  },
+  "study-abroad-from-india-total-cost-application-plan": {
+    "cluster": "Cross-country master's budgets, loan scenarios and application timing",
+    "links": [
+      ["germany-masters-pakistani-cs-graduate-budget", "Deepen the Germany CS/Data Science branch with a prerequisite-by-prerequisite shortlist and currency stress test; use the Indian applicant's documentation and exchange rate, not the Lahore route.", "direct"],
+      ["germany-masters-budget-indian-student", "Use a worked India-to-Germany case to check proof, cash and the APS timeline; check if the mechanical-engineering test and admission details apply to the reader's own field.", "direct"],
+      ["uk-masters-nigeria-cost-application-plan", "For the UK data-science options, copy the method of tagging dated versus confirmed tuition and scheduling scholarship decisions before deposits; verify funds and documents for the actual Indian applicant.", "direct"],
+      ["thai-engineer-masters-australia-vs-new-zealand", "Add a programme-length and post-study payback check to the Australian CS shortlist; its construction and engineering figures do not transfer, and New Zealand is only a comparator if added to the search.", "direct"]
+    ]
+  },
+  "surabaya-teen-singapore-secondary-aeis-plan-a-local-sponsor-and-budgets": {
+    "cluster": "International secondary entry, sponsor gate and school fallback",
+    "links": [
+      ["manchester-secondary-school-hong-kong-family", "Compare another early-teen transfer where testing, academic English and a credible backup each need time; Manchester council and grammar routes do not validate AEIS or Student's Pass eligibility.", "direct"],
+      ["kuala-lumpur-international-school-two-kids", "Use the language support, complete fees and school-run comparison to scrutinize a private-school fallback rather than assuming a higher fee improves fit; reprice in Singapore and check that school separately.", "adjacent"],
+      ["singapore-primary-one-registration-pr-family", "Contrast how school entry changes with the child's age and status, and borrow the practice of keeping a wider shortlist; Primary One priority and address rules are not secondary international admissions rules.", "adjacent"]
+    ]
+  },
+  "thai-engineer-masters-australia-vs-new-zealand": {
+    "cluster": "Engineering master's cost, funding gate and graduate payback",
+    "links": [
+      ["jakarta-couple-australia-vs-new-zealand-study-spouse-funds-test", "Compare the same two destinations using actual tuition, city costs and a separate immigration funds test; do not use a couple's spouse rights or cash requirement for a solo engineer.", "direct"],
+      ["australia-masters-vietnamese-student-budget", "Compare how course length and a confirmed scholarship can change the Australian funding decision; finance tuition, admissions and career outcomes do not transfer to engineering.", "direct"],
+      ["vietnamese-student-new-zealand-post-study-work-visa-route", "Before trusting the Christchurch payback, check that the exact qualification leads to the intended post-study work route; the diploma and bachelor examples are not master's eligibility decisions.", "adjacent"],
+      ["lagos-analyst-mba-abroad-vs-online", "Use another mid-career student's opportunity-cost test to put current salary, borrowing and a protected reserve into the return calculation; MBA recruiting and pay evidence are not engineering outcomes.", "adjacent"]
+    ]
+  },
+  "uk-masters-nigeria-cost-application-plan": {
+    "cluster": "UK data science MSc fees, funding and application calendar",
+    "links": [
+      ["french-graduate-uk-masters-manchester-budget-shortfall", "Compare current, dated course fees and rent across London and Manchester for the same intake, then work backward to affordable tuition; the French student's funding and visa evidence are not yours.", "direct"],
+      ["lagos-analyst-mba-abroad-vs-online", "If UK offers are still unfunded, use a Nigeria-based model for preserving current income, stress-testing exchange rates and protecting an emergency reserve; its MBA fees and online options are not MSc alternatives without checking fit.", "adjacent"],
+      ["study-abroad-from-india-total-cost-application-plan", "Borrow the CS and data-science application calendar and loan-gap comparison to set backups and decision dates; recheck requirements and lenders for Nigeria rather than using the Indian figures.", "direct"]
+    ]
+  }
+}

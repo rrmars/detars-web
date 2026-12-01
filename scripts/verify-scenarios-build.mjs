@@ -1,8 +1,9 @@
 // Run after npm run build. Checks every generated scenario, not just visual samples.
 import assert from "node:assert/strict";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
+import { verifyRelatedScenarios } from "./scenarios/verify-related.mjs";
 import { collectUrls } from "./indexnow.mjs";
 import { labels, segments, siteLocales, scenarioPath } from "./scenarios/content.mjs";
 
@@ -38,7 +39,6 @@ const assertLocalization = (route, html) => {
 };
 let xmlAlternateCount = 0;
 let proofCount = 0;
-let relatedCount = 0;
 const pilot = new Set(["offline-ocr-six-document-test", "local-speech-to-text-five-clip-test", "local-offline-translation-four-engine-test"]);
 const llms = read("public/llms.txt");
 const queued = new Set(collectUrls());
@@ -51,6 +51,7 @@ const internalLinks = (html) => [...html.matchAll(/<a\b[^>]*\shref="([^"]+)"/g)]
 const switcher = (html) => [...(html.match(/<div class="lang-pop"[\s\S]*?<\/div>/)?.[0] ?? "").matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
 const translated = new Set(["en", "zh"]);
 const published = {};
+const domains = new Map();
 let faqCount = 0;
 for (const locale of siteLocales) {
   const dir = join(root, "src/content/scenarios", locale);
@@ -65,6 +66,7 @@ for (const locale of siteLocales) {
     const slug = file.slice(0, -3);
     const route = scenarioPath(locale, slug).replace(/\/$/, "");
     (published[slug] ??= []).push(locale);
+    if (locale === "en") domains.set(slug, data.domain);
     const url = `https://detars.xyz${route}`;
     const html = read(`dist${route}/index.html`);
     xmlAlternateCount += assertLocalization(route, html);
@@ -103,11 +105,6 @@ for (const locale of siteLocales) {
       assert.ok([...proof].length <= 200, `${route}: proof length`);
       assert.ok(html.indexOf("data-proof-summary") < html.indexOf("report-body"), `${route}: proof before the report`);
     }
-    const related = [...html.matchAll(/<a\b[^>]*\bdata-related-scenario\b[^>]*>/g)].map(([tag]) => attrs(tag).href);
-    if (pilotLocale) {
-      assert.deepEqual(related.sort(), [...pilot].filter((key) => key !== slug).map((key) => `${scenarioPath(locale, key).replace(/\/$/, "")}/`).sort());
-      relatedCount += related.length;
-    } else if (!pilot.has(slug)) assert.equal(related.length, 0, `${route}: no unrelated links`);
     assert.equal(article.author["@type"], "Organization");
     assert.equal(article.author.name, "DeTars");
     assert.equal(article.headline, data.title);
@@ -203,5 +200,6 @@ for (const locale of scenarioOnly) assert.ok(!existsSync(join(root, "dist", segm
 assert.deepEqual([...xmlByUrl.keys()].filter(isScenarioUrl).sort(), [...expectedSitemap].sort(), "scenario sitemap scope");
 assert.ok([...xmlByUrl].every(([url, xml]) => isScenarioUrl(url) || !xml.includes("<xhtml:link")), "no alternates added to unrelated URLs");
 assert.equal(proofCount, 6);
-assert.equal(relatedCount, 12);
-console.log(JSON.stringify({ xmlAlternateCount, proofCount, relatedCount, counts, indexPages: Object.keys(indexKinds).length + 1, indexKinds, ordinaryPagesChecked: checkedOrdinary, faqPages: faqCount, status: "passed" }, null, 2));
+const { exportRows, ...related } = verifyRelatedScenarios(root, published, domains, pilot);
+if (process.env.SCENARIO_RELATED_AUDIT) writeFileSync(process.env.SCENARIO_RELATED_AUDIT, JSON.stringify(exportRows, null, 2) + "\n");
+console.log(JSON.stringify({ xmlAlternateCount, proofCount, related, counts, indexPages: Object.keys(indexKinds).length + 1, indexKinds, ordinaryPagesChecked: checkedOrdinary, faqPages: faqCount, status: "passed" }, null, 2));

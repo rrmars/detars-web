@@ -1,17 +1,17 @@
 ---
 import { render } from "astro:content";
-import { getRelatedScenarios, scenarioDate, scenarioDomain, scenarioProof, type Scenario } from "@/lib/scenarios";
+import { scenarioDate, scenarioDomain, scenarioProof, type Scenario } from "@/lib/scenarios";
 import { scenarioCopy } from "@/lib/scenario-i18n";
 import { withLocale } from "@/lib/site";
 import ScenarioNext from "@/components/ScenarioNext.astro";
+import ScenarioRelated from "@/components/ScenarioRelated.astro";
 import ScenarioReplay from "@/components/ScenarioReplay.astro";
 
-type Props = { entry: Scenario };
-const { entry } = Astro.props;
+type Props = { entry: Scenario; related: Scenario[] };
+const { entry, related } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
 const proof = scenarioProof(entry);
-const related = await getRelatedScenarios(entry);
 const copy = scenarioCopy(d.locale);
 const audience = typeof d.audience === "string" ? d.audience : d.audience[d.locale] ?? d.audience.en;
 ---
@@ -27,12 +27,15 @@ const audience = typeof d.audience === "string" ? d.audience : d.audience[d.loca
   </header>
   <ScenarioReplay slug={d.slug} locale={d.locale} />
   <p class="scroll-hint">{copy.scrollHint}</p>
-  <div class="prose report-body"><Content /></div>
-  <div class="request-tools" data-request-tools hidden>
-    <button type="button" class="btn-ghost" data-copy-request>{copy.copyRequest}</button>
-    <span role="status" data-copy-status></span>
+  <div class="prose report-body">
+    <Content />
+    <div class="request-tools" data-request-tools hidden>
+      <button type="button" class="btn-ghost" data-copy-request>{copy.copyRequest}</button>
+      <span role="status" data-copy-status></span>
+    </div>
+    <ScenarioRelated locale={d.locale} related={related} />
   </div>
-  <ScenarioNext entry={entry} related={related} />
+  <ScenarioNext entry={entry} />
   <!-- The importer appends one fully expanded, dated source list to Content.
        Keep a single source-list owner so long guides do not repeat every citation. -->
   <footer class="report-foot">
@@ -85,7 +88,7 @@ const audience = typeof d.audience === "string" ? d.audience : d.audience[d.loca
   .meta { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px; color: var(--faint); font-family: var(--sg); }
   .audience { margin-top: 16px; font-size: 13px; color: var(--muted); line-height: 1.7; }
   .report-body { margin-top: 28px; max-width: none; min-width: 0; overflow-wrap: anywhere; }
-  .report-body :global(h2) { font-weight: 700; font-size: clamp(22px,2.6vw,30px); letter-spacing: -.02em; margin: 44px 0 0; scroll-margin-top: 100px; }
+  .report-body :global(h2:not(.scenario-related h2)) { font-weight: 700; font-size: clamp(22px,2.6vw,30px); letter-spacing: -.02em; margin: 44px 0 0; scroll-margin-top: 100px; }
   .report-body :global(h3) { font-size: 19px; margin: 30px 0 0; scroll-margin-top: 100px; }
   .report-body :global(h4) { font-size: 17px; margin-top: 26px; }
   .report-body :global(p) { margin-top: 16px; font-size: 17px; line-height: 1.78; color: var(--muted); }
@@ -112,5 +115,5 @@ const audience = typeof d.audience === "string" ? d.audience : d.audience[d.loca
   .request-tools span { font-size: 12px; color: var(--accent2); }
   .report-foot { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 12px; color: var(--faint); line-height: 1.8; overflow-wrap: anywhere; }
   @media (max-width: 860px) { .report-head { padding-top: 38px; } h1 { line-height: 1.2; } .back { margin-bottom: 24px; } }
-  @media (max-width: 600px) { .report-body :global(p) { font-size: 16px; line-height: 1.9; } .report-body :global(li) { font-size: 15px; line-height: 1.85; } .report-body :global(h2) { margin-top: 38px; font-size: 24px; } .report-body :global(blockquote) { padding: 6px 20px 20px; } }
+  @media (max-width: 600px) { .report-body :global(p) { font-size: 16px; line-height: 1.9; } .report-body :global(li) { font-size: 15px; line-height: 1.85; } .report-body :global(h2:not(.scenario-related h2)) { margin-top: 38px; font-size: 24px; } .report-body :global(blockquote) { padding: 6px 20px 20px; } }
 </style>
