@@ -1,13 +1,14 @@
 import { getCollection, type CollectionEntry } from "astro:content";
+import { scenarioGeoPilot } from "@/data/scenario-geo-pilot";
 import domainMap from "@/data/scenario-domains.json";
 import { intlTag, scenarioCopy, scenarioDomainNames } from "@/lib/scenario-i18n";
-import { scenarioLocales, toAbsoluteUrl, withLocale, type AnyLocale } from "@/lib/site";
+import { localeHtmlLang, scenarioLocales, toAbsoluteUrl, withLocale, type AnyLocale } from "@/lib/site";
 
 export type Scenario = CollectionEntry<"scenarios">;
 export type ScenarioLocale = AnyLocale;
 export const scenarioDomains: readonly { id: string; en: string; zh: string }[] = domainMap.domains;
 export const scenarioSlug = (entry: Scenario): string => entry.data.slug;
-export const scenarioUrl = (entry: Scenario): string => withLocale(entry.data.locale, `/scenarios/${scenarioSlug(entry)}`);
+export const scenarioUrl = (entry: Scenario): string => withLocale(entry.data.locale, `/scenarios/${scenarioSlug(entry)}/`);
 
 export async function getScenarios(): Promise<Scenario[]> {
   return getCollection("scenarios", (entry) => import.meta.env.DEV || !entry.data.draft);
@@ -40,6 +41,23 @@ export async function getScenarioLocales(entry: Scenario): Promise<ScenarioLocal
   ));
 }
 
+export function scenarioProof(entry: Scenario): string | undefined {
+  const { translationKey, locale } = entry.data;
+  return locale === "en" || locale === "zh" ? scenarioGeoPilot[translationKey]?.[locale] : undefined;
+}
+
+export async function getRelatedScenarios(entry: Scenario): Promise<Scenario[]> {
+  const { translationKey, locale } = entry.data;
+  if (!Object.hasOwn(scenarioGeoPilot, translationKey)) return [];
+  const keys = Object.keys(scenarioGeoPilot).filter((key) => key !== translationKey);
+  const all = await getScenarios();
+  return keys.flatMap((key) => {
+    const other = all.find(({ data }) => data.translationKey === key && data.locale === locale)
+      ?? all.find(({ data }) => data.translationKey === key && data.locale === "en");
+    return other ? [other] : [];
+  });
+}
+
 /** Locales whose scenario index is a real, indexable page: English, Chinese (the original pair) and any locale with a translated guide. */
 export async function getIndexableScenarioLocales(): Promise<ScenarioLocale[]> {
   const all = await getScenarios();
@@ -66,13 +84,20 @@ export function scenarioJsonLd(entry: Scenario): Record<string, unknown>[] {
   const url = toAbsoluteUrl(scenarioUrl(entry));
   const result: Record<string, unknown>[] = [{
     "@context": "https://schema.org", "@type": "Article",
-    headline: d.title, description: d.description, inLanguage: d.locale,
+    headline: d.title, description: d.description, inLanguage: localeHtmlLang[d.locale],
     url, mainEntityOfPage: { "@type": "WebPage", "@id": url },
     ...(d.publishedAt ? { datePublished: d.publishedAt.toISOString() } : {}),
     ...(d.updatedAt ? { dateModified: d.updatedAt.toISOString() } : {}),
     author: { "@type": "Organization", name: "DeTars", url: toAbsoluteUrl("/") },
     citation: d.sources.map((source) => ({ "@type": "CreativeWork", name: source.title, url: source.url }))
   }];
+  result.push({
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: scenarioCopy(d.locale).back, item: toAbsoluteUrl(withLocale(d.locale, "/scenarios/")) },
+      { "@type": "ListItem", position: 2, name: d.title, item: url }
+    ]
+  });
   if (d.faq.length) result.push({
     "@context": "https://schema.org", "@type": "FAQPage",
     mainEntity: d.faq.map(({ q, a }) => ({ "@type": "Question", name: q,

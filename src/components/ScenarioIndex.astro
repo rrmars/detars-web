@@ -38,7 +38,7 @@ const chipLabel = (entry: (typeof cards)[number], language: AnyLocale) =>
     {cards.map((entry, index) => <article class:list={["scenario-card", { featured: index === 0 }]} data-domain={entry.data.domain} data-card-locale={entry.data.locale} lang={entry.data.locale}>
       <div class="card-top"><span lang={pageLang}>{scenarioDomain(entry, locale)}</span>{entry.data.locale !== locale && locale !== "en" && <span class="fallback-tag" lang="en" data-english-fallback>English</span>}<span class="number">{String(index + 1).padStart(2, "0")}</span></div>
       <div class="language-chips" aria-label={copy.languages}>
-        {entry.data.locales.map((language) => <a href={withLocale(language, `/scenarios/${entry.data.slug}`)} hreflang={hreflangMap[language]} lang={language}>{chipLabel(entry, language)}</a>)}
+        {entry.data.locales.map((language) => <a href={withLocale(language, `/scenarios/${entry.data.slug}/`)} hreflang={hreflangMap[language]} lang={hreflangMap[language]}>{chipLabel(entry, language)}</a>)}
       </div>
       <h2><a href={scenarioUrl(entry)}>{entry.data.title}</a></h2>
       <p class="answer">{entry.data.description}</p>

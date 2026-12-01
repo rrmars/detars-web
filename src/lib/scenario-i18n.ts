@@ -4,6 +4,12 @@
 import { scenarioDe } from "@/lib/scenario.de";
 import type { AnyLocale, ScenarioOnlyLocale } from "@/lib/site";
 
+export const scenarioDownloadLabel: Record<AnyLocale, string> = {
+  en: "Download DeTars", zh: "下载 DeTars", "zh-Hant": "下載 DeTars", ja: "DeTars をダウンロード",
+  fr: "Télécharger DeTars", es: "Descargar DeTars", ko: "DeTars 다운로드", "pt-BR": "Baixar DeTars",
+  de: "DeTars herunterladen", id: "Unduh DeTars", vi: "Tải DeTars", th: "ดาวน์โหลด DeTars"
+};
+
 export type ScenarioCopy = {
   title: string; description: string; kicker: string; heading: string; intro: string; invitation: string; quiet: string;
   action: string; all: string; count: string; read: string; languages: string; researched: string; producer: string; note: string;
