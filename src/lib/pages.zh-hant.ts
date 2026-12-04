@@ -127,8 +127,8 @@ export const pagesZhHant: Record<PageKey, PageContent> = {
   },
 
   download: {
-    title: "下載 DeTars | macOS 與 Windows",
-    description: "為 macOS 或 Windows 取得 DeTars。你的 AI 團隊跑在你自己的電腦上——記憶留在你自己的硬碟裡。",
+    title: "下載 DeTars | Mac（Apple silicon）",
+    description: "為 Mac（Apple silicon）取得 DeTars。你的 AI 團隊跑在你自己的電腦上——記憶留在你自己的硬碟裡。",
     kicker: "下載",
     h1: "在<span class='o'>你自己的</span>電腦上開始。",
     answer:

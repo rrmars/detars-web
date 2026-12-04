@@ -88,8 +88,8 @@ export const pagesDe: Record<PageKey, PageContent> = {
     cta: { label: "Echte Anwendungsfälle ansehen →", route: "/scenarios" }
   },
   download: {
-    title: "DeTars herunterladen | macOS und Windows",
-    description: "Hol dir DeTars für macOS oder Windows. Dein KI-Team läuft auf deinem eigenen Rechner — dein Gedächtnis bleibt auf deiner Festplatte.",
+    title: "DeTars für Mac herunterladen (Apple Silicon)",
+    description: "Hol dir DeTars für den Mac (Apple Silicon). Dein KI-Team läuft auf deinem eigenen Rechner — dein Gedächtnis bleibt auf deiner Festplatte.",
     kicker: "Download",
     h1: "Starte auf <span class='o'>deinem</span> Rechner.",
     answer: "DeTars läuft nativ auf macOS und Windows. Mit dem Download fängst du an, ohne dich auf ein Wartungsprojekt einzulassen — und dein Gedächtnis bleibt vom ersten Tag an auf deiner eigenen Festplatte.",

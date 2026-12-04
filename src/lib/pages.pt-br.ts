@@ -63,8 +63,8 @@ export const pagesPtBr: Record<PageKey, PageContent> = {
     cta: { label: "Ver cenários reais →", route: "/scenarios" }
   },
   download: {
-    title: "Baixe o DeTars | macOS e Windows",
-    description: "Tenha o DeTars para macOS ou Windows. Sua equipe de IA roda na sua própria máquina — sua memória fica no seu disco.",
+    title: "Baixe o DeTars para Mac (Apple silicon)",
+    description: "Tenha o DeTars para Mac (Apple silicon). Sua equipe de IA roda na sua própria máquina — sua memória fica no seu disco.",
     kicker: "Download", h1: "Comece na <span class='o'>sua</span> máquina.",
     answer: "O DeTars roda nativamente no macOS e no Windows. Baixar é começar, não assumir um projeto de manutenção — e sua memória fica no seu próprio disco desde o primeiro dia.",
     sections: [

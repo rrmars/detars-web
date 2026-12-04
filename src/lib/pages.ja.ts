@@ -130,8 +130,8 @@ export const pagesJa: Record<PageKey, PageContent> = {
   },
 
   download: {
-    title: "DeTarsをダウンロード | macOSとWindows",
-    description: "macOSまたはWindows向けのDeTarsを入手。あなたのAIチームはあなた自身のマシンで動き——記憶はあなたのディスクに留まる。",
+    title: "DeTarsをダウンロード | Mac（Apple silicon）",
+    description: "Mac（Apple silicon）向けのDeTarsを入手。あなたのAIチームはあなた自身のマシンで動き——記憶はあなたのディスクに留まる。",
     kicker: "ダウンロード",
     h1: "<span class='o'>あなたの</span>マシンで始める。",
     answer:

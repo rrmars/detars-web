@@ -85,8 +85,8 @@ export const pagesKo: Record<PageKey, PageContent> = {
     cta: { label: "실제 활용 사례 보기 →", route: "/scenarios" }
   },
   download: {
-    title: "DeTars 다운로드 | macOS와 Windows",
-    description: "macOS 또는 Windows용 DeTars를 받으세요. AI 팀은 당신의 컴퓨터에서 실행되고, 기억은 당신의 디스크에 남습니다.",
+    title: "DeTars 다운로드 | Mac(Apple silicon)",
+    description: "Mac(Apple silicon)용 DeTars를 받으세요. AI 팀은 당신의 컴퓨터에서 실행되고, 기억은 당신의 디스크에 남습니다.",
     kicker: "다운로드",
     h1: "<span class='o'>당신의</span> 컴퓨터에서 시작하세요.",
     answer: "DeTars는 macOS와 Windows에서 네이티브로 실행됩니다. 다운로드는 시작이지 유지보수 프로젝트를 떠맡는 일이 아닙니다. 기억은 첫날부터 당신의 디스크에 남습니다.",

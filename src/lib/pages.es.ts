@@ -130,8 +130,8 @@ export const pagesEs: Record<PageKey, PageContent> = {
   },
 
   download: {
-    title: "Descargar DeTars | macOS y Windows",
-    description: "Consigue DeTars para macOS o Windows. Tu equipo de IA corre en tu propia máquina — tu memoria se queda en tu disco.",
+    title: "Descargar DeTars para Mac (Apple silicon)",
+    description: "Consigue DeTars para Mac (Apple silicon). Tu equipo de IA corre en tu propia máquina — tu memoria se queda en tu disco.",
     kicker: "Descargar",
     h1: "Empieza en <span class='o'>tu</span> máquina.",
     answer:
