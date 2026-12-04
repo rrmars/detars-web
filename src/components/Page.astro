@@ -2,10 +2,12 @@
 import type { PageContent } from "@/lib/pages";
 import { withLocale, type Locale } from "@/lib/site";
 import { t } from "@/lib/ui-labels";
+import { mirrorDl } from "@/lib/download";
 
 type Props = { locale: Locale; content: PageContent };
 const { locale, content } = Astro.props;
 const answerLabel = t("answerShort", locale);
+const slowDownloadLabel = t("slowDownloadAlt", locale);
 ---
 
 <section class="page-head shell" lang={content.lang}>
@@ -46,11 +48,18 @@ const answerLabel = t("answerShort", locale);
             <div class="tiles">
               {b.items.map((tl) =>
                 tl.href ? (
-                  <a class="tile tile--link" href={tl.href}>
-                    <h3 set:html={tl.title} />
-                    <p set:html={tl.sub} />
-                    <span class="note note--dl">↓ {tl.note}</span>
-                  </a>
+                  <div class="tile-cell">
+                    <a class="tile tile--link" href={tl.href} data-dl={mirrorDl(tl.href) ? "" : undefined}>
+                      <h3 set:html={tl.title} />
+                      <p set:html={tl.sub} />
+                      <span class="note note--dl">↓ {tl.note}</span>
+                    </a>
+                    {mirrorDl(tl.href) && (
+                      <a class="dl-alt" href={mirrorDl(tl.href)} rel="nofollow" hidden>
+                        {slowDownloadLabel}
+                      </a>
+                    )}
+                  </div>
                 ) : (
                   <div class="tile">
                     <h3 set:html={tl.title} />
@@ -100,6 +109,27 @@ const answerLabel = t("answerShort", locale);
   )}
 </section>
 
+<script is:inline>
+  // Backup download route: shown once the visitor starts a download (the
+  // browser owns the transfer, so the page cannot measure its speed), and
+  // shown up front where GitHub's asset CDN is usually slow (mainland China
+  // time zones). Nothing on the page names a region.
+  (() => {
+    const alts = document.querySelectorAll(".dl-alt");
+    if (!alts.length) return;
+    const reveal = (el) => { if (el) el.hidden = false; };
+    let tz = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch {}
+    if (["Asia/Shanghai", "Asia/Chongqing", "Asia/Chungking", "Asia/Harbin", "Asia/Urumqi", "Asia/Kashgar", "PRC"].includes(tz)) {
+      alts.forEach(reveal);
+      return;
+    }
+    document.querySelectorAll(".tile--link[data-dl]").forEach((tile) => {
+      tile.addEventListener("click", () => reveal(tile.parentElement?.querySelector(".dl-alt")));
+    });
+  })();
+</script>
+
 <style>
   .updated { margin-top: 18px; font-family: var(--mono); font-size: 13px; color: var(--faint); }
   .notice { margin-top: 12px; max-width: 64ch; font-size: 14px; line-height: 1.65; color: var(--muted); border-left: 2px solid var(--accent); padding: 2px 0 2px 12px; }
@@ -129,6 +159,13 @@ const answerLabel = t("answerShort", locale);
   .tile--link { display: block; transition: border-color 0.2s, transform 0.2s; }
   .tile--link:hover { border-color: var(--accent); transform: translateY(-2px); }
   .tile--link .note--dl { color: var(--accent); font-weight: 500; }
+  /* The backup link hangs below its tile so tiles in a row keep one height. */
+  .tile-cell { position: relative; display: flex; }
+  .tile-cell .tile--link { flex: 1; }
+  .tiles:has(.dl-alt:not([hidden])) { row-gap: 44px; margin-bottom: 30px; }
+  .dl-alt { position: absolute; left: 4px; top: calc(100% + 10px); white-space: nowrap; font-size: 13px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .dl-alt:hover { color: var(--text); }
+  .dl-alt[hidden] { display: none; }
 
   /* in-copy links (legal pages): tiles and buttons keep their own styles */
   .notice :global(a),

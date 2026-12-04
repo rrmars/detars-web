@@ -42,6 +42,17 @@ const BASE = "https://github.com/rrmars/detars-releases/releases/latest/download
 
 export const dl = (asset: string): string => `${BASE}/${asset}`;
 
+// Backup route for first-install downloads where GitHub's asset CDN is slow.
+// Same accelerator the desktop app uses for update downloads
+// (momoclaw apps/desktop/src/shared/github-update-manifest.ts DEFAULT_UPDATE_MIRRORS,
+// probed 2026-12-03: follows the latest/download alias and serves byte ranges).
+// Change both lists together when a mirror goes away.
+const MIRROR_PREFIX = "https://ghfast.top/";
+
+/** The backup-route URL for a GitHub release download, or undefined for any other link. */
+export const mirrorDl = (href: string): string | undefined =>
+  href.startsWith(`${BASE}/`) ? `${MIRROR_PREFIX}${href}` : undefined;
+
 export const assets = {
   macArm: "DeTars-mac-arm64.dmg",
   macIntel: "DeTars-mac-x64.dmg",
