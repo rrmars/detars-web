@@ -106,6 +106,7 @@ export const siteName = "DeTars";
 // official profile (YouTube, X, LinkedIn, Product Hunt...) here once it exists.
 export const siteSameAs: readonly string[] = [
   "https://huggingface.co/DeTars",
+  "https://github.com/DeTars",
   "https://github.com/rrmars/detars-releases"
 ];
 
