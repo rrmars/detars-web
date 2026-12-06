@@ -17,7 +17,7 @@ export const packsEn: PacksCopy = {
   index: {
     metaTitle: "DeTars Packs | Apps that are useful, fun, and yours",
     metaDescription:
-      "A pack is a whole app: it finishes one hard thing for you, and stays with you through one long thing. Summon, destiny, AI video, investing, research, coding, data, talking-head, pet care.",
+      "A pack is a whole app: it finishes one hard thing for you, and stays with you through one long thing. Summon, destiny, AI video, equity, research, coding, data, talking-head, pet care.",
     kicker: "An app store that is yours",
     h1: "Apps that are useful, fun, <span class='o'>and yours alone.</span>",
     answer:
@@ -242,9 +242,9 @@ export const packsEn: PacksCopy = {
     },
 
     equity: {
-      name: "Investing",
+      name: "Equity",
       tagline: "You saw that opportunity coming. You just didn't hold it",
-      metaTitle: "Investing | You saw the opportunity coming. Now hold it",
+      metaTitle: "Equity | You saw the opportunity coming. Now hold it",
       metaDescription:
         "A partner with a better memory and a cooler head than yours: it holds the thread for you, holds you to the rules you wrote, and on the day you're about to break one, it stops you.",
       h1: "You saw that opportunity coming. <span class='o'>You just didn't hold it.</span>",

@@ -284,7 +284,7 @@ export function legalEn(href: Href): Record<LegalKey, PageContent> {
             {
               type: "p",
               html:
-                "The investing pack provides information and records only and does not constitute investment advice. The pet pack does not provide diagnoses and is not a substitute for a licensed veterinarian."
+                "The equity pack provides information and records only and does not constitute investment advice. The pet pack does not provide diagnoses and is not a substitute for a licensed veterinarian."
             }
           ]
         },

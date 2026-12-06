@@ -96,7 +96,7 @@ const en: HomeCopy = {
       meta: "chief of staff · watching every task",
       input: "Keep an eye on these projects for me. Bundle anything that needs me.",
       work: "minding 4 tasks · syncing dependencies · checking deliverables",
-      result: "<b>Today's digest</b><br>✓ Research report delivered, sources checked<br>⟳ Short film on cut 2, due tonight<br>⚑ Investing review: 1 call needs you",
+      result: "<b>Today's digest</b><br>✓ Research report delivered, sources checked<br>⟳ Short film on cut 2, due tonight<br>⚑ Equity review: 1 call needs you",
       story: "The more projects you run, the more tiring it is to keep track. <b>Your chief of staff coordinates the whole team</b>: passes on new requests, sorts out dependencies, checks what comes back — and brings you only the results and the decisions that are really yours. Other AIs wait to be asked; this one keeps the big picture for you."
     },
     {
@@ -156,14 +156,14 @@ const en: HomeCopy = {
     },
     {
       av: "◈",
-      pack: "Investing",
+      pack: "Equity",
       via: "Slack",
       meta: "pack: equity · no broker, no order tool",
       input: "Someone mentioned a stock — I asked in passing",
       work: "unpacking your thesis · watching the evidence",
       result: "🔔 Came back on its own: the earnings changed your reason #2. Want to talk?",
       story: "Your reasons, the counter-arguments and the checkpoints, all in one place. <b>When news lands, it asks first: which of your reasons does this change?</b> It helps you think clearly and never touches your account.",
-      link: { href: "/packs/investing", label: "See Investing →" }
+      link: { href: "/packs/equity", label: "See Equity →" }
     },
     {
       av: "▦",
@@ -407,7 +407,7 @@ const zh: HomeCopy = {
       work: "拆解持有理由 · 持续巡检证据",
       result: "🔔 主动回来：财报改变了你的第 2 条理由，要不要聊聊？",
       story: "把看好的理由、反方意见和验证点放在一起。<b>新消息一来，它先问：这改变了你哪条理由？</b>只帮你想清楚，不碰你的账户。",
-      link: { href: "/zh/packs/investing", label: "看看投资陪伴 →" }
+      link: { href: "/zh/packs/equity", label: "看看投资陪伴 →" }
     },
     {
       av: "▦",

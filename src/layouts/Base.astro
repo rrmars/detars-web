@@ -51,12 +51,17 @@ const {
   noindex = false
 } = Astro.props;
 
-// GitHub Pages serves scenario directories at the trailing-slash URL; align head and sitemap.
+// GitHub Pages serves every page as a directory: "/ja" 301s to "/ja/". Canonical,
+// hreflang and og:url must name the final trailing-slash URL, as the sitemap does.
 const headRoute = /^\/scenarios(?:\/|$)/.test(route) && !route.endsWith("/") ? `${route}/` : route;
-const canonicalUrl = toAbsoluteUrl(withLocale(canonicalLocale, headRoute));
+const pageUrl = (entry: AnyLocale) => {
+  const path = withLocale(entry, headRoute);
+  return toAbsoluteUrl(path.endsWith("/") ? path : `${path}/`);
+};
+const canonicalUrl = pageUrl(canonicalLocale);
 const alternates = alternateLocales.map((entry) => ({
   hrefLang: hreflangMap[entry],
-  href: toAbsoluteUrl(withLocale(entry, headRoute))
+  href: pageUrl(entry)
 }));
 
 // Locales without a localized social image share the English image.
@@ -109,7 +114,7 @@ const baseLd = [
       <>
         <link rel="canonical" href={canonicalUrl} />
         {alternates.map((a) => <link rel="alternate" hreflang={a.hrefLang} href={a.href} />)}
-        <link rel="alternate" hreflang="x-default" href={toAbsoluteUrl(withLocale("en", headRoute))} />
+        <link rel="alternate" hreflang="x-default" href={pageUrl("en")} />
       </>
     )}
 

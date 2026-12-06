@@ -46,7 +46,7 @@ export const pagesFr: Record<PageKey, PageContent> = {
             type: "cards",
             items: [
               { tag: "Summon", title: "🕯️ Une figure que vous aimeriez interroger", body: "Nommez une figure historique ; elle vous parle avec sa propre voix et reste dans son rôle." },
-              { tag: "Investing", title: "💡 Une action dont vous avez entendu parler", body: "Mentionnez-la une fois ; elle continue de surveiller et revient dès qu'il se passe quelque chose. Aucun courtier n'est connecté et aucun outil de passage d'ordre n'existe." },
+              { tag: "Equity", title: "💡 Une action dont vous avez entendu parler", body: "Mentionnez-la une fois ; elle continue de surveiller et revient dès qu'il se passe quelque chose. Aucun courtier n'est connecté et aucun outil de passage d'ordre n'existe." },
               { tag: "Voiceover", title: "🎙️ Un plan face caméra", body: "Filmez sur le pouce ; recevez un montage avec sous-titres — votre vraie voix conservée, pas remplacée par une synthèse vocale." },
               { tag: "Research", title: "🔍 Quelque chose entendu au passage", body: "Une ligne ; recevez un rapport sourcé et un suivi continu du sujet." }
             ]
@@ -183,7 +183,7 @@ export const pagesFr: Record<PageKey, PageContent> = {
               { q: "Ça ne fait qu'envelopper OpenAI/Anthropic ? Vous mourez quand ils baissent les prix.", a: "Les baisses de prix ont déjà eu lieu — et elles nous aident. Le prix par token chute d'environ 10× tandis que les boucles d'agents poussent l'usage d'environ 100×, donc la facture de l'agent grand public augmente. Le routage conscient du cache + l'agnosticisme fournisseur + la coopération locale sont le fossé, et il prend de la valeur à mesure que les prix baissent." },
               { q: "L'IA à souveraineté locale est un cimetière (Rewind, Humane, Pi).", a: "C'est juste. Notre différence : nous ne vendons pas le « local » comme une fonctionnalité, nous vendons une équipe d'IA privée et fiable comme expérience — la souveraineté est un sous-produit. Et les épisodes de blocage, ajoutés à la régulation, font passer le marché des 1 % de geeks vers le grand public." },
               { q: "Mes données sont-elles privées ?", a: "Mémoire et identité sont des fichiers sur votre disque ; les nouvelles mémoires passent par votre confirmation. La boucle vocale locale complète tourne sur l'appareil en v1. Limite honnête : la présence ambiante permanente est encore sur la feuille de route." },
-              { q: "Le pack Investing donne-t-il des conseils financiers / fait-il du trading ?", a: "Non. Il fait de la recherche personnelle, avec vérification des preuves et traçabilité des décisions. Il ne peut pas passer d'ordre : il n'existe nulle part dans le produit d'intégration de courtier, d'outil d'ordre, ni d'endroit où saisir des identifiants de courtage." },
+              { q: "Le pack Equity donne-t-il des conseils financiers / fait-il du trading ?", a: "Non. Il fait de la recherche personnelle, avec vérification des preuves et traçabilité des décisions. Il ne peut pas passer d'ordre : il n'existe nulle part dans le produit d'intégration de courtier, d'outil d'ordre, ni d'endroit où saisir des identifiants de courtage." },
               { q: "Pourquoi 2026 serait différente, alors que « l'année des agents » de 2025 ne l'a pas été ?", a: "Nous ne misons pas sur une seule année ; nous misons sur la décennie. 2025 n'a pas décollé parce que la fiabilité, l'économie unitaire et la confiance n'étaient pas au rendez-vous. C'est exactement ce que DeTars résout." }
             ]
           }
@@ -241,8 +241,8 @@ export const pagesFr: Record<PageKey, PageContent> = {
             type: "list",
             items: [
               "<b>Pet Care · en polissage.</b> OCR de carnet, 36 zones rouges santé sourcées, journal de croissance + rapport mensuel ; ouverture dès qu'il est prêt.",
-              "<b>2026-06 · Investing en service.</b> Vérification des preuves, revue des dérives de logique, traçabilité des décisions ; aucun courtier connecté, aucun outil d’ordre.",
-              "<b>Maintenant.</b> Huit packs ont leur propre page — Investing, Destiny, Research, Coding, montage talking-head, AI Video, Summon, Pet Care (bientôt) — et chaque page se termine par ce que ce pack ne sait pas faire."
+              "<b>2026-06 · Equity en service.</b> Vérification des preuves, revue des dérives de logique, traçabilité des décisions ; aucun courtier connecté, aucun outil d’ordre.",
+              "<b>Maintenant.</b> Huit packs ont leur propre page — Equity, Destiny, Research, Coding, montage talking-head, AI Video, Summon, Pet Care (bientôt) — et chaque page se termine par ce que ce pack ne sait pas faire."
             ]
           }
         ]

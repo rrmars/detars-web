@@ -103,7 +103,7 @@ export const homeKo: HomeCopy = {
       work: "투자 논리 분해 · 근거 지켜보기",
       result: "🔔 먼저 돌아온 알림: 실적 발표가 당신의 두 번째 이유를 바꿨어요. 이야기해 볼까요?",
       story: "당신의 투자 이유, 반대 논리, 점검 포인트를 한곳에. <b>뉴스가 나오면 먼저 묻습니다: 이 소식은 당신의 어떤 이유를 바꾸나요?</b> 생각을 정리하도록 도울 뿐, 계좌에는 절대 손대지 않습니다.",
-      link: { href: "/ko/packs/investing", label: "투자 보기 →" }
+      link: { href: "/ko/packs/equity", label: "투자 보기 →" }
     },
     {
       av: "▦",

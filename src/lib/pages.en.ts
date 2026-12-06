@@ -46,7 +46,7 @@ export const pagesEn: Record<PageKey, PageContent> = {
             type: "cards",
             items: [
               { tag: "Summon", title: "🕯️ A figure you wish you could ask", body: "Name someone from history; they talk with you in their own voice and stay in character." },
-              { tag: "Investing", title: "💡 A stock you heard about", body: "Mention it once; it keeps watching and comes back when something moves. It has no broker connection and no order tool." },
+              { tag: "Equity", title: "💡 A stock you heard about", body: "Mention it once; it keeps watching and comes back when something moves. It has no broker connection and no order tool." },
               { tag: "Voiceover", title: "🎙️ A talking-head clip", body: "Film on the go; get an edited cut with subtitles — your real voice kept, not replaced by TTS." },
               { tag: "Research", title: "🔍 Something you overheard", body: "One line; get a sourced report and ongoing tracking on the topic." }
             ]
@@ -183,7 +183,7 @@ export const pagesEn: Record<PageKey, PageContent> = {
               { q: "Does it just wrap OpenAI/Anthropic? You die when they cut prices.", a: "Price cuts already happened — and they help us. Per-token price falls ~10× while agent loops push usage ~100×, so the consumer-agent bill rises. Caching-aware routing + provider-agnostic + local cooperation is the moat, and it gets more valuable as prices drop." },
               { q: "Local-sovereignty AI is a graveyard (Rewind, Humane, Pi).", a: "Fair. Our difference: we don't sell 'local' as a feature, we sell a reliable private AI team as the experience — sovereignty is a byproduct. And brick events plus regulation are moving the market from 1% geeks toward the mainstream." },
               { q: "Is my data private?", a: "Memory and identity are files on your disk; new memories need your confirmation. The full local voice loop runs on-device in v1. Honest boundary: always-on ambient companionship is still roadmap." },
-              { q: "Is the investing pack giving financial advice / trading?", a: "No. It does personal research with evidence checks and decision trails. It cannot place an order, because there is no broker integration anywhere in the product, no order tool, and nowhere to put brokerage credentials." },
+              { q: "Is the equity pack giving financial advice / trading?", a: "No. It does personal research with evidence checks and decision trails. It cannot place an order, because there is no broker integration anywhere in the product, no order tool, and nowhere to put brokerage credentials." },
               { q: "Why will 2026 be different when 2025's 'year of agents' wasn't?", a: "We don't bet on a single year; we bet on the decade. 2025 didn't break out because reliability, unit economics, and trust weren't there. Those are exactly what DeTars solves." }
             ]
           }
@@ -241,8 +241,8 @@ export const pagesEn: Record<PageKey, PageContent> = {
             type: "list",
             items: [
               "<b>Pet Care · in polish.</b> Record OCR, 36 sourced health red-lines, growth journal + monthly report — it opens once the polish is done.",
-              "<b>2026-06 · Investing live.</b> Evidence checks, logic-drift review, decision trails; no broker connection, no order tool.",
-              "<b>Now.</b> Eight packs have a page of their own — investing, destiny, research, coding, talking-head editing, AI video, summon, pet care (coming soon) — and each page ends with what that pack cannot do."
+              "<b>2026-06 · Equity live.</b> Evidence checks, logic-drift review, decision trails; no broker connection, no order tool.",
+              "<b>Now.</b> Eight packs have a page of their own — equity, destiny, research, coding, talking-head editing, AI video, summon, pet care (coming soon) — and each page ends with what that pack cannot do."
             ]
           }
         ]

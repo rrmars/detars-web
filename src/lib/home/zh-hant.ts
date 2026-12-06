@@ -104,7 +104,7 @@ export const homeZhHant: HomeCopy = {
       work: "拆解持有理由 · 持續巡檢證據",
       result: "🔔 主動回來：財報改變了你的第 2 條理由，要不要聊聊？",
       story: "把看好的理由、反方意見和驗證點放在一起。<b>新消息一來，它先問：這改變了你哪條理由？</b>只幫你想清楚，不碰你的帳戶。",
-      link: { href: "/zh-hant/packs/investing", label: "看看投資陪伴 →" }
+      link: { href: "/zh-hant/packs/equity", label: "看看投資陪伴 →" }
     },
     {
       av: "▦",

@@ -20,11 +20,15 @@ export default defineConfig({
     })
   ],
   // /proof was retired; old links land on the scenario library instead.
+  // The investing pack was renamed Equity (/packs/investing -> /packs/equity).
   redirects: Object.fromEntries(
-    ["", "zh", "zh-hant", "ja", "fr", "es", "ko", "pt-br", "de"].map((seg) => [
-      seg ? `/${seg}/proof` : "/proof",
-      seg ? `/${seg}/scenarios` : "/scenarios"
-    ])
+    ["", "zh", "zh-hant", "ja", "fr", "es", "ko", "pt-br", "de"].flatMap((seg) => {
+      const p = seg ? `/${seg}` : "";
+      return [
+        [`${p}/proof`, `${p}/scenarios/`],
+        [`${p}/packs/investing`, `${p}/packs/equity/`]
+      ];
+    })
   ),
   // CommonMark drops **bold** whose closing ** sits after CJK punctuation and before a CJK letter
   // (e.g. "…$1,788。**但…"); this plugin applies the CJK-friendly flanking rules.

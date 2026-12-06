@@ -103,7 +103,7 @@ export const homeDe: HomeCopy = {
       work: "zerlegt deine These · beobachtet die Belege",
       result: "🔔 Meldet sich von selbst: Die Quartalszahlen ändern deinen Grund Nr. 2. Reden wir?",
       story: "Deine Gründe, die Gegenargumente und die Prüfpunkte an einem Ort. <b>Wenn Neuigkeiten kommen, fragt es zuerst: Welchen deiner Gründe ändert das?</b> Es hilft dir, klar zu denken, und rührt dein Konto nie an.",
-      link: { href: "/de/packs/investing", label: "Investieren ansehen →" }
+      link: { href: "/de/packs/equity", label: "Investieren ansehen →" }
     },
     {
       av: "▦",

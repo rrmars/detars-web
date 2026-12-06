@@ -13,7 +13,7 @@ const links = html => [...html.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[
 const switchLinks = html => links(html.match(/<div class="lang-pop"[\s\S]*?<\/div>/)?.[0] || '');
 const canonical = html => html.match(/<link rel="canonical" href="([^"]+)"/)?.[1]?.replace(/\/$/, '');
 const sitemap = fs.readdirSync(dist).filter(f => /^sitemap.*\.xml$/.test(f)).map(f => fs.readFileSync(path.join(dist, f), 'utf8')).join('\n');
-const packSlugs = ['summon', 'destiny', 'ai-video', 'investing', 'research', 'coding', 'data-studio', 'talking-head', 'pet-care'];
+const packSlugs = ['summon', 'destiny', 'ai-video', 'equity', 'research', 'coding', 'data-studio', 'talking-head', 'pet-care'];
 const pages = ['', 'how-it-works', 'reliable', 'download', 'faq', 'about', 'updates', 'research', 'packs', 'privacy', ...packSlugs.map(s => `packs/${s}`)];
 const englishResearch = read('research');
 const englishReportLinks = links(englishResearch).filter(href => /^\/research\/[^/#]+\/?$/.test(href));

@@ -46,7 +46,7 @@ export const packs: PackMeta[] = [
   { key: "summon", slug: "summon", glyph: "☾", hue: 250, status: "new" },
   { key: "metaphysics", slug: "destiny", glyph: "✷", hue: 275, status: "live" },
   { key: "aivideo", slug: "ai-video", glyph: "▶", hue: 45, status: "live" },
-  { key: "equity", slug: "investing", glyph: "◈", hue: 150, status: "live" },
+  { key: "equity", slug: "equity", glyph: "◈", hue: 150, status: "live" },
   { key: "content-research", slug: "research", glyph: "◎", hue: 205, status: "live" },
   { key: "programming", slug: "coding", glyph: "⌘", hue: 22, status: "live" },
   { key: "data-studio", slug: "data-studio", glyph: "▦", hue: 190, status: "live" },
