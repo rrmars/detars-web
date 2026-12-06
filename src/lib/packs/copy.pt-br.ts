@@ -135,10 +135,10 @@ export const packsPtBr: PacksCopy = {
     },
     equity: {
       name: "Equity",
-      tagline: "Você viu a oportunidade chegar. Só não conseguiu mantê-la",
-      metaTitle: "Equity | Você viu a oportunidade chegar. Agora segure",
+      tagline: "Chega uma notícia. Ele pergunta qual dos seus motivos ela muda",
+      metaTitle: "Equity | Chegou uma notícia: qual dos seus motivos muda?",
       metaDescription: "Um parceiro com memória melhor e cabeça mais fria que a sua: mantém o fio da ideia, faz você seguir as regras que escreveu e, no dia em que está prestes a quebrar uma, impede.",
-      h1: "Você viu a oportunidade chegar. <span class='o'>Só não conseguiu mantê-la.</span>",
+      h1: "Chega uma notícia. <span class='o'>Ele pergunta qual dos seus motivos ela muda.</span>",
       answer: "Grandes oportunidades levam trimestres para crescer. Uma tecnologia sai do laboratório, uma política entra em vigor, uma cadeia de suprimentos muda de rumo — e, em algum ponto, você esquece, duvida, vende no pior dia possível. O que faltava nunca foi mais uma fonte de informação. Era um parceiro com memória melhor e cabeça mais fria que a sua: ele mantém o fio da ideia, guarda as regras que você escreveu para si e, no dia em que está prestes a quebrar uma, impede.",
       stats: [
         { n: "Você mantém a ideia", l: "ele mantém o fio vivo por trimestres" },

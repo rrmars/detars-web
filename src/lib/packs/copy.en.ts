@@ -243,11 +243,11 @@ export const packsEn: PacksCopy = {
 
     equity: {
       name: "Equity",
-      tagline: "You saw that opportunity coming. You just didn't hold it",
-      metaTitle: "Equity | You saw the opportunity coming. Now hold it",
+      tagline: "News lands. It asks which of your reasons it changes",
+      metaTitle: "Equity | News lands. Which of your reasons does it change?",
       metaDescription:
         "A partner with a better memory and a cooler head than yours: it holds the thread for you, holds you to the rules you wrote, and on the day you're about to break one, it stops you.",
-      h1: "You saw that opportunity coming. <span class='o'>You just didn't hold it.</span>",
+      h1: "News lands. <span class='o'>It asks which of your reasons it changes.</span>",
       answer:
         "Big opportunities take quarters to grow. A technology leaves the lab, a policy lands, a supply chain reroutes — and somewhere in the middle you forget, you doubt, you sell on the worst possible day. What you were missing was never one more source of information. It was a partner with a better memory and a cooler head than yours: it holds the thread for you, it holds the rules you wrote for yourself, and on the day you're about to break one of them, it stops you.",
       stats: [

@@ -232,11 +232,11 @@ export const packsEs: PacksCopy = {
 
     equity: {
       name: "Equity",
-      tagline: "Viste venir esa oportunidad. Simplemente no la sostuviste",
-      metaTitle: "Equity | Viste venir esa oportunidad. Simplemente no la sostuviste",
+      tagline: "Llega una noticia. Pregunta cuál de tus razones cambia",
+      metaTitle: "Equity | Llega una noticia: ¿cuál de tus razones cambia?",
       metaDescription:
         "Un compañero con mejor memoria y más sangre fría que tú: te sostiene el hilo, sostiene las reglas que escribiste, y el día en que vas a saltarte una, te para.",
-      h1: "Viste venir esa oportunidad. <span class='o'>Simplemente no la sostuviste.</span>",
+      h1: "Llega una noticia. <span class='o'>Pregunta cuál de tus razones cambia.</span>",
       answer:
         "Las grandes oportunidades tardan trimestres en crecer. Una tecnología sale del laboratorio, una política aterriza, una cadena de suministro se desvía — y en algún punto del camino se te olvida, dudas, y vendes el peor día posible. Lo que te faltaba nunca fue una fuente de información más. Era un compañero con mejor memoria y más sangre fría que tú: te sostiene el hilo, sostiene las reglas que te escribiste, y el día en que vas a saltarte una, te para.",
       stats: [

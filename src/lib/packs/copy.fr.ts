@@ -232,11 +232,11 @@ export const packsFr: PacksCopy = {
 
     equity: {
       name: "Equity",
-      tagline: "Vous aviez vu cette occasion venir. Vous ne l’avez juste pas gardée",
-      metaTitle: "Equity | Vous aviez vu l’occasion venir. Gardez-la",
+      tagline: "Une nouvelle tombe. Il demande laquelle de vos raisons elle change",
+      metaTitle: "Equity | Une nouvelle tombe : laquelle de vos raisons change ?",
       metaDescription:
         "Un partenaire à la mémoire meilleure et à la tête plus froide que la vôtre : il tient le fil pour vous, il tient les règles que vous avez écrites, et le jour où vous êtes sur le point d’en briser une, il vous arrête.",
-      h1: "Vous aviez vu cette occasion venir. <span class='o'>Vous ne l’avez juste pas gardée.</span>",
+      h1: "Une nouvelle tombe. <span class='o'>Il demande laquelle de vos raisons elle change.</span>",
       answer:
         "Les grandes occasions mettent des trimestres à pousser. Une technologie sort du laboratoire, une politique entre en vigueur, une chaîne d’approvisionnement se détourne — et quelque part au milieu vous oubliez, vous doutez, vous vendez le pire jour possible. Ce qui vous manquait n’a jamais été une source d’information de plus. C’était un partenaire à la mémoire meilleure et à la tête plus froide que la vôtre : il tient le fil pour vous, il tient les règles que vous vous êtes écrites, et le jour où vous êtes sur le point d’en briser une, il vous arrête.",
       stats: [

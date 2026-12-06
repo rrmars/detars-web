@@ -144,10 +144,10 @@ export const packsDe: PacksCopy = {
     },
     equity: {
       name: "Equity",
-      tagline: "Du hast die Chance kommen sehen. Nur festgehalten hast du sie nicht",
-      metaTitle: "Equity | Du hast die Chance gesehen. Jetzt halte sie",
+      tagline: "Eine Nachricht kommt. Es fragt, welchen deiner Gründe sie ändert",
+      metaTitle: "Equity | Eine Nachricht kommt: Welcher deiner Gründe ändert sich?",
       metaDescription: "Ein Partner mit besserem Gedächtnis und kühlerem Kopf als du: Er hält den Faden, hält dich an deine eigenen Regeln und stoppt dich an dem Tag, an dem du eine brechen willst.",
-      h1: "Du hast die Chance kommen sehen. <span class='o'>Nur festgehalten hast du sie nicht.</span>",
+      h1: "Eine Nachricht kommt. <span class='o'>Es fragt, welchen deiner Gründe sie ändert.</span>",
       answer: "Große Chancen brauchen Quartale zum Wachsen. Eine Technologie verlässt das Labor, eine politische Maßnahme tritt in Kraft, eine Lieferkette ordnet sich neu — und irgendwo dazwischen vergisst du, zweifelst du, verkaufst am ungünstigsten Tag. Was dir fehlte, war nie eine weitere Informationsquelle. Es war ein Partner mit besserem Gedächtnis und kühlerem Kopf: Er hält für dich den Faden, bewahrt die Regeln, die du dir selbst gegeben hast, und stoppt dich an dem Tag, an dem du eine brechen willst.",
       stats: [
         { n: "Du bleibst dran", l: "es hält einen Faden über Quartale lebendig" },
