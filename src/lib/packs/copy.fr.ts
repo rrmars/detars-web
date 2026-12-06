@@ -231,9 +231,9 @@ export const packsFr: PacksCopy = {
     },
 
     equity: {
-      name: "Investissement",
+      name: "Equity",
       tagline: "Vous aviez vu cette occasion venir. Vous ne l’avez juste pas gardée",
-      metaTitle: "Investissement | Vous aviez vu l’occasion venir. Gardez-la",
+      metaTitle: "Equity | Vous aviez vu l’occasion venir. Gardez-la",
       metaDescription:
         "Un partenaire à la mémoire meilleure et à la tête plus froide que la vôtre : il tient le fil pour vous, il tient les règles que vous avez écrites, et le jour où vous êtes sur le point d’en briser une, il vous arrête.",
       h1: "Vous aviez vu cette occasion venir. <span class='o'>Vous ne l’avez juste pas gardée.</span>",

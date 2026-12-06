@@ -21,7 +21,7 @@ export const pagesPtBr: Record<PageKey, PageContent> = {
       ] }] },
       { h2: "Quatro formas de uso que já existem", blocks: [{ type: "cards", items: [
         { tag: "Invocação", title: "🕯️ Alguém da história a quem perguntar", body: "Diga o nome de uma figura histórica; ela conversa com você na própria voz e não sai do personagem." },
-        { tag: "Investimentos", title: "💡 Uma ação de que você ouviu falar", body: "Mencione uma vez; ele continua acompanhando e volta quando algo muda. Não tem conexão com corretoras nem ferramenta de ordens." },
+        { tag: "Equity", title: "💡 Uma ação de que você ouviu falar", body: "Mencione uma vez; ele continua acompanhando e volta quando algo muda. Não tem conexão com corretoras nem ferramenta de ordens." },
         { tag: "Vídeo falado", title: "🎙️ Um vídeo falando para a câmera", body: "Grave onde estiver; receba uma edição com legendas — sua voz real preservada, não substituída por TTS." },
         { tag: "Pesquisa", title: "🔍 Algo que você ouviu de passagem", body: "Uma linha; receba um relatório com fontes e acompanhamento contínuo do assunto." }
       ] }] },
@@ -116,8 +116,8 @@ export const pagesPtBr: Record<PageKey, PageContent> = {
     answer: "Um histórico de alterações curto e honesto. Nós o mantemos atualizado para que você — e os mecanismos de busca e sistemas de IA — sempre veja os fatos atuais.",
     sections: [{ h2: "Recentes", blocks: [{ type: "list", items: [
       "<b>Cuidados com pets · em refinamento.</b> OCR de registros, 36 limites críticos de saúde com fontes, diário de crescimento + relatório mensal; abre assim que estiver pronto.",
-      "<b>2026-06 · Investimentos disponível.</b> Verificação de evidências, revisão de desvios de lógica, registros de decisões; sem conexão com corretoras, sem ferramenta de ordens.",
-      "<b>Agora.</b> Oito packs têm uma página própria — investimentos, destino, pesquisa, programação, edição de vídeos falados, vídeo com IA, invocação, cuidados com pets (em breve) — e cada página termina com o que aquele pack não pode fazer."
+      "<b>2026-06 · Equity disponível.</b> Verificação de evidências, revisão de desvios de lógica, registros de decisões; sem conexão com corretoras, sem ferramenta de ordens.",
+      "<b>Agora.</b> Oito packs têm uma página própria — Equity, destino, pesquisa, programação, edição de vídeos falados, vídeo com IA, invocação, cuidados com pets (em breve) — e cada página termina com o que aquele pack não pode fazer."
     ] }] }]
   },
   research: {

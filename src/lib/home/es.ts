@@ -97,14 +97,14 @@ export const homeEs: HomeCopy = {
     },
     {
       av: "◈",
-      pack: "Inversión",
+      pack: "Equity",
       via: "Slack",
       meta: "pack: equity · sin bróker, sin herramienta de órdenes",
       input: "Alguien mencionó una acción y pregunté de pasada",
       work: "desgrana tu tesis · vigila las pruebas",
       result: "🔔 Volvió por su cuenta: los resultados cambian tu razón n.º 2. ¿Lo hablamos?",
       story: "Tus razones, los contraargumentos y los puntos de control, todo en un mismo sitio. <b>Cuando llega una noticia, primero pregunta: ¿cuál de tus razones cambia esto?</b> Te ayuda a pensar con claridad y nunca toca tu cuenta.",
-      link: { href: "/es/packs/equity", label: "Ver Inversión →" }
+      link: { href: "/es/packs/equity", label: "Ver Equity →" }
     },
     {
       av: "▦",

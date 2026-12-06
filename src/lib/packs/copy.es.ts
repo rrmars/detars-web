@@ -231,9 +231,9 @@ export const packsEs: PacksCopy = {
     },
 
     equity: {
-      name: "Inversión",
+      name: "Equity",
       tagline: "Viste venir esa oportunidad. Simplemente no la sostuviste",
-      metaTitle: "Inversión | Viste venir esa oportunidad. Simplemente no la sostuviste",
+      metaTitle: "Equity | Viste venir esa oportunidad. Simplemente no la sostuviste",
       metaDescription:
         "Un compañero con mejor memoria y más sangre fría que tú: te sostiene el hilo, sostiene las reglas que escribiste, y el día en que vas a saltarte una, te para.",
       h1: "Viste venir esa oportunidad. <span class='o'>Simplemente no la sostuviste.</span>",

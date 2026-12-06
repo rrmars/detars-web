@@ -73,12 +73,12 @@ export const ui: Record<string, L> = {
   , "ko": "찾으시는 페이지가 이동했거나 처음부터 존재하지 않았습니다.", "pt-BR": "A página que você procurava foi movida ou nunca existiu.", "de": "Die gesuchte Seite wurde verschoben oder hat nie existiert." },
   legalNote: {
     en: "The equity pack provides information and records, not investment advice. The pet pack does not diagnose and is not a substitute for a licensed vet.",
-    zh: "投资陪伴提供的是信息与记录,不构成投资建议。宠物管家不提供诊断,不能替代执业兽医。",
-    "zh-Hant": "投資陪伴提供的是資訊與記錄,不構成投資建議。寵物管家不提供診斷,不能替代執業獸醫。",
+    zh: "个股笔记提供的是信息与记录,不构成投资建议。宠物管家不提供诊断,不能替代执业兽医。",
+    "zh-Hant": "個股筆記提供的是資訊與記錄,不構成投資建議。寵物管家不提供診斷,不能替代執業獸醫。",
     ja: "投資packが提供するのは情報と記録であり、投資助言ではありません。ペットpackは診断を行わず、獣医師の代わりにはなりません。",
-    fr: "Le pack Investissement fournit de l'information et des archives, pas des conseils en investissement. Le pack animalier ne pose pas de diagnostic et ne remplace pas un vétérinaire.",
+    fr: "Le pack Equity fournit de l'information et des archives, pas des conseils en investissement. Le pack animalier ne pose pas de diagnostic et ne remplace pas un vétérinaire.",
     es: "El pack de inversión ofrece información y registros, no asesoramiento financiero. El pack de mascotas no diagnostica ni sustituye a un veterinario."
-  , "ko": "투자 팩은 정보와 기록을 제공하며 투자 자문을 제공하지 않습니다. 반려동물 팩은 진단하지 않으며 면허를 가진 수의사를 대신할 수 없습니다.", "pt-BR": "O pack de investimentos fornece informações e registros, não aconselhamento de investimentos. O pack de pets não faz diagnósticos nem substitui um veterinário habilitado.", "de": "Das Investment-Pack bietet Informationen und Aufzeichnungen, keine Anlageberatung. Das Tier-Pack stellt keine Diagnosen und ersetzt keinen zugelassenen Tierarzt." },
+  , "ko": "종목 노트 팩은 정보와 기록을 제공하며 투자 자문을 제공하지 않습니다. 반려동물 팩은 진단하지 않으며 면허를 가진 수의사를 대신할 수 없습니다.", "pt-BR": "O pack Equity fornece informações e registros, não aconselhamento de investimentos. O pack de pets não faz diagnósticos nem substitui um veterinário habilitado.", "de": "Das Investment-Pack bietet Informationen und Aufzeichnungen, keine Anlageberatung. Das Tier-Pack stellt keine Diagnosen und ersetzt keinen zugelassenen Tierarzt." },
   backHome: { en: "Back home →", zh: "回首页 →", "zh-Hant": "回首頁 →", ja: "ホームへ →", fr: "Accueil →", es: "Inicio →" , "ko": "홈으로 →", "pt-BR": "Voltar ao início →", "de": "Zur Startseite →" }
 };
 

@@ -3,7 +3,7 @@ import type { PacksCopy } from "@/lib/packs/types";
 export const packsDe: PacksCopy = {
   index: {
     metaTitle: "DeTars Packs | Apps, die nützlich sind, Spaß machen und dir gehören",
-    metaDescription: "Ein Pack ist eine ganze App: Es erledigt etwas Schwieriges für dich und begleitet dich bei etwas Langfristigem. Beschwören, Schicksal, KI-Video, Investieren, Recherche, Programmieren, Daten, Sprechvideos, Tierbetreuung.",
+    metaDescription: "Ein Pack ist eine ganze App: Es erledigt etwas Schwieriges für dich und begleitet dich bei etwas Langfristigem. Beschwören, Schicksal, KI-Video, Equity, Recherche, Programmieren, Daten, Sprechvideos, Tierbetreuung.",
     kicker: "Ein App-Store, der dir gehört",
     h1: "Apps, die nützlich sind, Spaß machen <span class='o'>und nur dir gehören.</span>",
     answer: "Ein Pack ist eine ganze App: Es erledigt etwas Schwieriges für dich und begleitet dich bei etwas Langfristigem. Jedes hat eigene Fähigkeiten, ein eigenes Temperament, eine eigene Oberfläche. Je mehr du es nutzt, desto besser kennt es dich — und dieses Verständnis gehört nur dir. Niemand kann es dir wegnehmen.",
@@ -143,9 +143,9 @@ export const packsDe: PacksCopy = {
       proofNote: "Der teure Fehler ist kein misslungener Render — sondern erst nach dem Bezahlen zu merken, dass die Geschichte falsch ankam. Deshalb wird sie zuerst auseinandergenommen, und zwar von jemandem, der sie nicht entworfen hat. Genau das ermöglicht die Kritik."
     },
     equity: {
-      name: "Investieren",
+      name: "Equity",
       tagline: "Du hast die Chance kommen sehen. Nur festgehalten hast du sie nicht",
-      metaTitle: "Investieren | Du hast die Chance gesehen. Jetzt halte sie",
+      metaTitle: "Equity | Du hast die Chance gesehen. Jetzt halte sie",
       metaDescription: "Ein Partner mit besserem Gedächtnis und kühlerem Kopf als du: Er hält den Faden, hält dich an deine eigenen Regeln und stoppt dich an dem Tag, an dem du eine brechen willst.",
       h1: "Du hast die Chance kommen sehen. <span class='o'>Nur festgehalten hast du sie nicht.</span>",
       answer: "Große Chancen brauchen Quartale zum Wachsen. Eine Technologie verlässt das Labor, eine politische Maßnahme tritt in Kraft, eine Lieferkette ordnet sich neu — und irgendwo dazwischen vergisst du, zweifelst du, verkaufst am ungünstigsten Tag. Was dir fehlte, war nie eine weitere Informationsquelle. Es war ein Partner mit besserem Gedächtnis und kühlerem Kopf: Er hält für dich den Faden, bewahrt die Regeln, die du dir selbst gegeben hast, und stoppt dich an dem Tag, an dem du eine brechen willst.",

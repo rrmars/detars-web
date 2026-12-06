@@ -12,7 +12,7 @@ export const packsZh: PacksCopy = {
   index: {
     metaTitle: "DeTars 应用 | 好用、好玩的专属应用",
     metaDescription:
-      "一个 pack 就是一个完整的应用:它替你把一件难事做完,也陪你把一件长事做久。召唤、命运、AI 视频、投资、调研、编程、数据工坊、口播、宠物。",
+      "一个 pack 就是一个完整的应用:它替你把一件难事做完,也陪你把一件长事做久。召唤、命运、AI 视频、个股笔记、调研、编程、数据工坊、口播、宠物。",
     kicker: "属于你的应用商店",
     h1: "好用、好玩的<span class='o'>专属应用。</span>",
     answer:
@@ -237,9 +237,9 @@ export const packsZh: PacksCopy = {
     },
 
     equity: {
-      name: "投资陪伴",
+      name: "个股笔记",
       tagline: "你早就看到那个机会了,只是没拿住",
-      metaTitle: "投资陪伴 | 你早就看到那个机会了,只是没拿住",
+      metaTitle: "个股笔记 | 你早就看到那个机会了,只是没拿住",
       metaDescription:
         "一个记性比你好、也比你冷静的搭子:这条线它替你守着,你自己写下的规矩它替你守着,到了你要违反自己规矩的那天,它拦你一下。",
       h1: "你早就看到那个机会了。<span class='o'>只是没拿住。</span>",

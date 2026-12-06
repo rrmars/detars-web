@@ -46,7 +46,7 @@ export const pagesEs: Record<PageKey, PageContent> = {
             type: "cards",
             items: [
               { tag: "Invocación", title: "🕯️ Alguien de la historia a quien preguntar", body: "Nombra a una figura histórica; te habla con su propia voz y no sale del personaje." },
-              { tag: "Inversión", title: "💡 Una acción de la que oíste hablar", body: "Menciónala una vez; sigue vigilando y vuelve cuando algo se mueve. No hay ningún bróker conectado ni herramienta para enviar órdenes." },
+              { tag: "Equity", title: "💡 Una acción de la que oíste hablar", body: "Menciónala una vez; sigue vigilando y vuelve cuando algo se mueve. No hay ningún bróker conectado ni herramienta para enviar órdenes." },
               { tag: "Locución", title: "🎙️ Un clip a cámara", body: "Graba sobre la marcha; recibe un montaje con subtítulos — con tu voz real, no reemplazada por TTS." },
               { tag: "Investigación", title: "🔍 Algo que escuchaste de pasada", body: "Una línea; recibe un informe con fuentes y seguimiento continuo del tema." }
             ]
@@ -241,8 +241,8 @@ export const pagesEs: Record<PageKey, PageContent> = {
             type: "list",
             items: [
               "<b>Cuidado de mascotas · puliéndose.</b> OCR de historiales, 36 líneas rojas de salud con fuentes, diario de crecimiento + informe mensual; se abrirá cuando esté listo.",
-              "<b>2026-06 · Inversión activo.</b> Verificación de evidencias, revisión de desvíos de lógica, registros de decisiones; sin bróker conectado y sin herramienta de órdenes.",
-              "<b>Ahora.</b> Ocho packs tienen su propia página — Inversión, Destino, Investigación, Programación, edición de locución, Vídeo con IA, Invocación y Mascotas (muy pronto) — y cada página termina con lo que ese pack no puede hacer."
+              "<b>2026-06 · Equity activo.</b> Verificación de evidencias, revisión de desvíos de lógica, registros de decisiones; sin bróker conectado y sin herramienta de órdenes.",
+              "<b>Ahora.</b> Ocho packs tienen su propia página — Equity, Destino, Investigación, Programación, edición de locución, Vídeo con IA, Invocación y Mascotas (muy pronto) — y cada página termina con lo que ese pack no puede hacer."
             ]
           }
         ]

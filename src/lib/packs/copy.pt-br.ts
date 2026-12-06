@@ -134,9 +134,9 @@ export const packsPtBr: PacksCopy = {
       proofNote: "O erro caro não é uma renderização que falhou — é descobrir que a história foi mal compreendida depois que o dinheiro já foi. Por isso a crítica vem primeiro, e quem a faz não participou da criação. É isso que permite criticar."
     },
     equity: {
-      name: "Investimentos",
+      name: "Equity",
       tagline: "Você viu a oportunidade chegar. Só não conseguiu mantê-la",
-      metaTitle: "Investimentos | Você viu a oportunidade chegar. Agora segure",
+      metaTitle: "Equity | Você viu a oportunidade chegar. Agora segure",
       metaDescription: "Um parceiro com memória melhor e cabeça mais fria que a sua: mantém o fio da ideia, faz você seguir as regras que escreveu e, no dia em que está prestes a quebrar uma, impede.",
       h1: "Você viu a oportunidade chegar. <span class='o'>Só não conseguiu mantê-la.</span>",
       answer: "Grandes oportunidades levam trimestres para crescer. Uma tecnologia sai do laboratório, uma política entra em vigor, uma cadeia de suprimentos muda de rumo — e, em algum ponto, você esquece, duvida, vende no pior dia possível. O que faltava nunca foi mais uma fonte de informação. Era um parceiro com memória melhor e cabeça mais fria que a sua: ele mantém o fio da ideia, guarda as regras que você escreveu para si e, no dia em que está prestes a quebrar uma, impede.",

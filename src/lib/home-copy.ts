@@ -400,14 +400,14 @@ const zh: HomeCopy = {
     },
     {
       av: "◈",
-      pack: "投资陪伴",
+      pack: "个股笔记",
       via: "Slack",
       meta: "pack: equity · 没接券商，没有下单工具",
       input: "听人提了一支股票，随口问了一句",
       work: "拆解持有理由 · 持续巡检证据",
       result: "🔔 主动回来：财报改变了你的第 2 条理由，要不要聊聊？",
       story: "把看好的理由、反方意见和验证点放在一起。<b>新消息一来，它先问：这改变了你哪条理由？</b>只帮你想清楚，不碰你的账户。",
-      link: { href: "/zh/packs/equity", label: "看看投资陪伴 →" }
+      link: { href: "/zh/packs/equity", label: "看看个股笔记 →" }
     },
     {
       av: "▦",

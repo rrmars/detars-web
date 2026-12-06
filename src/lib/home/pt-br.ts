@@ -96,14 +96,14 @@ export const homePtBr: HomeCopy = {
     },
     {
       av: "◈",
-      pack: "Investimentos",
+      pack: "Equity",
       via: "Slack",
       meta: "pack: equity · sem corretora, sem ferramenta de ordens",
       input: "Alguém comentou de uma ação — perguntei de passagem",
       work: "destrinchando sua tese · acompanhando as evidências",
       result: "🔔 Voltou por conta própria: o balanço mudou seu motivo nº 2. Quer conversar?",
       story: "Seus motivos, os contra-argumentos e os pontos de checagem, tudo num lugar só. <b>Quando sai uma notícia, ele pergunta primeiro: qual dos seus motivos isso muda?</b> Ajuda você a pensar com clareza e nunca mexe na sua conta.",
-      link: { href: "/pt-br/packs/equity", label: "Veja Investimentos →" }
+      link: { href: "/pt-br/packs/equity", label: "Veja Equity →" }
     },
     {
       av: "▦",

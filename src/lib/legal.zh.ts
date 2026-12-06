@@ -282,7 +282,7 @@ export function legalZh(href: Href): Record<LegalKey, PageContent> {
             },
             {
               type: "p",
-              html: "投资陪伴仅提供信息与记录,不构成投资建议。宠物管家不提供诊断,不能替代执业兽医。"
+              html: "个股笔记仅提供信息与记录,不构成投资建议。宠物管家不提供诊断,不能替代执业兽医。"
             }
           ]
         },
