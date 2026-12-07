@@ -101,15 +101,6 @@ export const scenarioNonDefaultLocales = scenarioLocales.filter((l) => l !== "en
 
 export const siteName = "DeTars";
 
-// Official DeTars profiles elsewhere, declared as schema.org `sameAs` so search
-// engines and AI answers tie them to this site as one entity. Add each new
-// official profile (YouTube, X, LinkedIn, Product Hunt...) here once it exists.
-export const siteSameAs: readonly string[] = [
-  "https://huggingface.co/DeTars",
-  "https://github.com/DeTars",
-  "https://github.com/rrmars/detars-releases"
-];
-
 export function withLocale(locale: AnyLocale, route: string): string {
   const seg = localeSegment[locale];
   const clean = route === "/" ? "" : route;

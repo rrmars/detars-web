@@ -7,7 +7,6 @@ import {
   locales,
   ogLocaleMap,
   siteName,
-  siteSameAs,
   toAbsoluteUrl,
   withLocale,
   type AnyLocale
@@ -88,8 +87,7 @@ const baseLd = [
     name: siteName,
     url: toAbsoluteUrl("/"),
     logo: toAbsoluteUrl("/brand/detars-mark.png"),
-    description,
-    sameAs: siteSameAs
+    description
   },
   { "@context": "https://schema.org", "@type": "WebSite", name: siteName, url: toAbsoluteUrl("/") },
   ...jsonLd
