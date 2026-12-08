@@ -1,11 +1,11 @@
 // Homepage block for DeTars-PII, our own on-device redaction model, published on
 // Hugging Face. Every number here is copied from the model card
-// (huggingface.co/DeTars/DeTars-PII-v1, release 3.1) — keep them in step with it.
+// (huggingface.co/DeTars/DeTars-PII, release 3.1) — keep them in step with it.
 import type { Locale } from "@/lib/site";
 
-export const PII_MODEL_URL = "https://huggingface.co/DeTars/DeTars-PII-v1";
+export const PII_MODEL_URL = "https://huggingface.co/DeTars/DeTars-PII";
 export const PII_COMPARE_URL = "https://huggingface.co/spaces/DeTars/DeTars-PII-Compare?utm_source=detars.xyz&utm_medium=home-privacy&utm_campaign=leak-test";
-export const PII_EVAL_URL = "https://huggingface.co/DeTars/DeTars-PII-v1/blob/main/EVALUATION.md";
+export const PII_EVAL_URL = "https://huggingface.co/DeTars/DeTars-PII/blob/main/EVALUATION.md";
 
 /** Independent test (ood-v1): 10 languages, 600 unseen documents, averages.
  *  leak = % of PII characters left unmasked; over = ordinary characters masked per 1,000.
