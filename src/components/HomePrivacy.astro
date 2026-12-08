@@ -2,7 +2,7 @@
 // DeTars-PII, our own on-device redaction model, open on Hugging Face.
 // Left: a sentence redacted on the device before it goes to the cloud.
 // Right: leak vs over-mask on the independent test, straight from the model card.
-import { homePrivacy, piiChart, PII_EVAL_URL, PII_MODEL_URL } from "@/lib/home-privacy";
+import { homePrivacy, piiChart, PII_COMPARE_URL, PII_EVAL_URL, PII_MODEL_URL } from "@/lib/home-privacy";
 import type { Locale } from "@/lib/site";
 
 type Props = { locale: Locale };
@@ -85,6 +85,7 @@ const langName: Record<Locale, string> = { zh: "中文", "zh-Hant": "繁中", en
 
   <div class="pv-cta reveal">
     <a class="btn-primary" href={PII_MODEL_URL} target="_blank" rel="noopener">{c.cta}</a>
+    <a class="pv-link" href={PII_COMPARE_URL} target="_blank" rel="noopener">{c.compareCta}</a>
     <a class="pv-link" href={PII_EVAL_URL} target="_blank" rel="noopener">{c.evalCta}</a>
   </div>
 </section>

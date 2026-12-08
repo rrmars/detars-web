@@ -4,6 +4,7 @@
 import type { Locale } from "@/lib/site";
 
 export const PII_MODEL_URL = "https://huggingface.co/DeTars/DeTars-PII-v1";
+export const PII_COMPARE_URL = "https://huggingface.co/spaces/DeTars/DeTars-PII-Compare?utm_source=detars.xyz&utm_medium=home-privacy&utm_campaign=leak-test";
 export const PII_EVAL_URL = "https://huggingface.co/DeTars/DeTars-PII-v1/blob/main/EVALUATION.md";
 
 /** Independent test (ood-v1): 10 languages, 600 unseen documents, averages.
@@ -35,6 +36,7 @@ export type HomePrivacyCopy = {
   better: string;
   note: string;
   cta: string;
+  compareCta: string;
   evalCta: string;
 };
 
@@ -58,6 +60,7 @@ const en: HomePrivacyCopy = {
   better: "better",
   note: "Independent test: 10 languages, 600 new documents never used in training. Every model ran locally with its published weights, at operating points locked before scoring. Self-run and reproducible; figures from the model card.",
   cta: "See the model on Hugging Face →",
+  compareCta: "Same sentence, three models. See who leaked the address →",
   evalCta: "Methods and known limits"
 };
 
@@ -81,6 +84,7 @@ const zh: HomePrivacyCopy = {
   better: "更好",
   note: "独立测试集：10 种语言、600 篇训练中从未见过的新文档。各模型都用公开权重在本地运行，阈值在评分前锁定。评测为自测、可复现，数据取自模型卡。",
   cta: "在 Hugging Face 查看模型 →",
+  compareCta: "同一句话，三个模型：看谁把地址漏了 →",
   evalCta: "评测方法与已知局限"
 };
 
@@ -104,6 +108,7 @@ const zhHant: HomePrivacyCopy = {
   yAxis: "誤遮的正常文字（每千字）",
   note: "獨立測試集：10 種語言、600 篇訓練中從未見過的新文件。各模型都用公開權重在本機執行，閾值在評分前鎖定。評測為自測、可重現，數據取自模型卡。",
   cta: "在 Hugging Face 查看模型 →",
+  compareCta: "同一句話，三個模型：看誰把地址漏了 →",
   evalCta: "評測方法與已知限制"
 };
 
@@ -127,6 +132,7 @@ const ja: HomePrivacyCopy = {
   better: "より良い",
   note: "独立テスト：10 言語、学習に使っていない新規文書 600 件。各モデルは公開ウェイトでローカル実行し、しきい値は採点前に固定。自社測定・再現可能で、数値はモデルカードから。",
   cta: "Hugging Face でモデルを見る →",
+  compareCta: "同じ一文、3つのモデル。誰が住所を漏らしたか見る →",
   evalCta: "評価方法と既知の限界"
 };
 
@@ -150,6 +156,7 @@ const ko: HomePrivacyCopy = {
   better: "더 좋음",
   note: "독립 테스트: 10개 언어, 학습에 쓰지 않은 새 문서 600건. 모든 모델은 공개 가중치로 로컬에서 실행했고, 임계값은 채점 전에 고정했습니다. 자체 측정이며 재현 가능하고, 수치는 모델 카드에서 가져왔습니다.",
   cta: "Hugging Face에서 모델 보기 →",
+  compareCta: "같은 문장, 세 모델. 어느 모델이 주소를 노출했는지 확인해 보세요 →",
   evalCta: "평가 방법과 알려진 한계"
 };
 
@@ -173,6 +180,7 @@ const fr: HomePrivacyCopy = {
   better: "mieux",
   note: "Test indépendant : 10 langues, 600 nouveaux documents jamais vus à l'entraînement. Chaque modèle a tourné en local avec ses poids publiés, seuils fixés avant toute notation. Mesures internes et reproductibles ; chiffres issus de la fiche du modèle.",
   cta: "Voir le modèle sur Hugging Face →",
+  compareCta: "Même phrase, trois modèles. Voyez lequel a laissé fuiter l’adresse →",
   evalCta: "Méthode et limites connues"
 };
 
@@ -196,6 +204,7 @@ const es: HomePrivacyCopy = {
   better: "mejor",
   note: "Prueba independiente: 10 idiomas, 600 documentos nuevos nunca usados en el entrenamiento. Cada modelo se ejecutó en local con sus pesos publicados y umbrales fijados antes de puntuar. Medición propia y reproducible; cifras de la ficha del modelo.",
   cta: "Ver el modelo en Hugging Face →",
+  compareCta: "La misma frase, tres modelos. Mira cuál filtró la dirección →",
   evalCta: "Método y límites conocidos"
 };
 
@@ -219,6 +228,7 @@ const ptBr: HomePrivacyCopy = {
   better: "melhor",
   note: "Teste independente: 10 idiomas, 600 documentos novos nunca usados no treino. Cada modelo rodou localmente com seus pesos publicados, com limiares fixados antes da pontuação. Medição própria e reproduzível; números do cartão do modelo.",
   cta: "Ver o modelo no Hugging Face →",
+  compareCta: "A mesma frase, três modelos. Veja qual vazou o endereço →",
   evalCta: "Método e limites conhecidos"
 };
 
@@ -242,6 +252,7 @@ const de: HomePrivacyCopy = {
   better: "besser",
   note: "Unabhängiger Test: 10 Sprachen, 600 neue, nie trainierte Dokumente. Jedes Modell lief lokal mit seinen veröffentlichten Gewichten, Schwellen vor der Bewertung festgelegt. Eigene, reproduzierbare Messung; Zahlen aus der Modellkarte.",
   cta: "Modell auf Hugging Face ansehen →",
+  compareCta: "Derselbe Satz, drei Modelle. Sieh, welches die Adresse preisgegeben hat →",
   evalCta: "Methode und bekannte Grenzen"
 };
 

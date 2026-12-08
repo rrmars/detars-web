@@ -79,3 +79,23 @@ test('home scenarios cover the packs, chief of staff and chat in every locale; p
   const catalog = read('src/lib/packs/catalog.ts');
   assert.ok(catalog.includes('slug: "pet-care", glyph: "❥", hue: 95, status: "coming"'));
 });
+
+test('privacy model links to the tracked comparison beside the Hugging Face model card in every locale', () => {
+  const source = read('src/lib/home-privacy.ts');
+  const url = 'https://huggingface.co/spaces/DeTars/DeTars-PII-Compare?utm_source=detars.xyz&utm_medium=home-privacy&utm_campaign=leak-test';
+  assert.ok(source.includes(`export const PII_COMPARE_URL = "${url}";`));
+  const copy = {
+    en: 'Same sentence, three models. See who leaked the address →',
+    zh: '同一句话，三个模型：看谁把地址漏了 →',
+    zhHant: '同一句話，三個模型：看誰把地址漏了 →',
+    ja: '同じ一文、3つのモデル。誰が住所を漏らしたか見る →'
+  };
+  for (const locale of ['en', 'zh', 'zhHant', 'ja', 'ko', 'fr', 'es', 'ptBr', 'de']) {
+    const block = source.split(`const ${locale}: HomePrivacyCopy = {`)[1]?.split('\n};')[0];
+    const label = block?.match(/^  compareCta: "(.+ →)",$/m)?.[1];
+    assert.ok(label, `${locale}: localized comparison label`);
+    if (Object.hasOwn(copy, locale)) assert.equal(label, copy[locale], locale);
+  }
+  const component = read('src/components/HomePrivacy.astro');
+  assert.match(component, /href=\{PII_MODEL_URL\}[^>]*>\{c\.cta\}<\/a>\s*<a[^>]*href=\{PII_COMPARE_URL\}[^>]*>\{c\.compareCta\}<\/a>/);
+});
