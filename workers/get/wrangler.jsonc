@@ -1,0 +1,12 @@
+{
+  // get.detars.xyz — download redirects, manifest passthrough and install.sh.
+  // Deploy: npx wrangler deploy --config workers/get/wrangler.jsonc
+  "name": "detars-get",
+  "main": "src/index.js",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": false,
+  "rules": [{ "type": "Text", "globs": ["**/*.sh"], "fallthrough": false }],
+  "routes": [{ "pattern": "get.detars.xyz", "custom_domain": true }]
+  // Download counting: enable Analytics Engine in the dashboard, then restore:
+  // "analytics_engine_datasets": [{ "binding": "DOWNLOADS", "dataset": "detars_downloads" }]
+}

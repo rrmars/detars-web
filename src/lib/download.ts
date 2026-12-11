@@ -1,33 +1,23 @@
 // Download wiring for the DeTars desktop app — FIRST INSTALL only.
 //
-// Binaries live in the detars-releases repo as GitHub Releases. The
-// `releases/latest/download/<asset>` URL is a permanent alias that always
-// points to the newest release, so these links never need to change.
+// Every first-install link goes through get.detars.xyz (Cloudflare Worker in
+// workers/get/). The Worker reads the published stable manifest
+// (detars-update-stable.json on the latest GitHub release of rrmars/detars-releases)
+// and 302-redirects to that release's versioned installer, e.g.
+// DeTars-<version>-arm64.dmg. Visitors see and copy only get.detars.xyz links;
+// where the bytes come from (GitHub today) can change in the Worker without
+// touching the site. Mainland-China visitors are routed to the mirror by the
+// Worker itself; `?via=mirror` / `?via=github` force a route.
 //
-// REQUIRED asset-name contract: the desktop release pipeline
-// (momoclaw/scripts/release-desktop.ts → stableAliasName) uploads these exact,
-// version-less alias copies alongside each canonical versioned binary, so the
-// latest/download alias resolves:
-//   - DeTars-mac-arm64.dmg   (Apple silicon)
-//   - DeTars-mac-x64.dmg     (Intel)
-//   - DeTars-win-x64.exe     (Windows NSIS installer)
+// From 2026-12-11 the release pipeline no longer uploads version-less alias
+// copies (DeTars-mac-arm64.dmg), so links must not point at
+// releases/latest/download/<alias> any more.
 //
-// IN-APP UPDATES do NOT use electron-updater / latest.yml, and do NOT go
-// through momocenter. The app fetches the public, login-free channel manifest
-// (detars-update-<channel>.json) published on the same detars-releases release,
-// compares versions, and verifies the artifact sha256 before installing. The
-// website only needs these first-install links; auto-update needs no website
-// wiring. (Source of truth: momoclaw/scripts/release-desktop.ts.)
+// IN-APP UPDATES do not use these links: the app reads the same manifest itself
+// and verifies the artifact sha256 (momoclaw/scripts/release-desktop.ts).
 //
-// Availability is tracked PER PLATFORM, not with one global flag: the release
-// pipeline builds for the machine it runs on, so Apple silicon ships first
-// while the Intel and Windows binaries do not exist yet. Linking a platform
-// before its asset exists would send people to a GitHub 404 — the tile stays
-// "coming soon" until the asset is actually published.
-//
-// Flip a flag only after confirming the alias resolves, e.g.:
-//   curl -sIL -o /dev/null -w '%{http_code}\n' \
-//     https://github.com/rrmars/detars-releases/releases/latest/download/DeTars-mac-arm64.dmg
+// Availability is tracked PER PLATFORM: only Apple silicon is published today.
+// Add a Worker route before flipping another platform on.
 
 export const availability = {
   macArm: true,
@@ -38,23 +28,16 @@ export const availability = {
 /** True once at least one platform is downloadable. */
 export const anyAvailable = Object.values(availability).some(Boolean);
 
-const BASE = "https://github.com/rrmars/detars-releases/releases/latest/download";
+const BASE = "https://get.detars.xyz";
 
 export const dl = (asset: string): string => `${BASE}/${asset}`;
 
-// Backup route for first-install downloads where GitHub's asset CDN is slow.
-// Same accelerator the desktop app uses for update downloads
-// (momoclaw apps/desktop/src/shared/github-update-manifest.ts DEFAULT_UPDATE_MIRRORS,
-// probed 2026-12-03: follows the latest/download alias and serves byte ranges).
-// Change both lists together when a mirror goes away.
-const MIRROR_PREFIX = "https://ghfast.top/";
-
-/** The backup-route URL for a GitHub release download, or undefined for any other link. */
+/** The backup-route URL for a get.detars.xyz download, or undefined for any other link. */
 export const mirrorDl = (href: string): string | undefined =>
-  href.startsWith(`${BASE}/`) ? `${MIRROR_PREFIX}${href}` : undefined;
+  href.startsWith(`${BASE}/`) ? `${href}?via=mirror` : undefined;
 
 export const assets = {
-  macArm: "DeTars-mac-arm64.dmg",
-  macIntel: "DeTars-mac-x64.dmg",
-  win: "DeTars-win-x64.exe"
+  macArm: "mac",
+  macIntel: "mac-x64",
+  win: "win"
 } as const;
