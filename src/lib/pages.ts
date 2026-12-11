@@ -21,7 +21,8 @@ export type Block =
   | { type: "cards"; items: { title: string; body: string; tag?: string }[] }
   | { type: "tiles"; items: { title: string; sub: string; note?: string; href?: string }[] }
   | { type: "faq"; items: { q: string; a: string }[] }
-  | { type: "table"; head: string[]; rows: string[][]; caption?: string };
+  | { type: "table"; head: string[]; rows: string[][]; caption?: string }
+  | { type: "commands"; items: { label: string; code: string }[]; note?: string };
 
 export type Section = { h2: string; id?: string; intro?: string; blocks: Block[] };
 

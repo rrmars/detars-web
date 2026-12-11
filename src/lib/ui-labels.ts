@@ -5,6 +5,8 @@ type L = Record<Locale, string>;
 export const ui: Record<string, L> = {
   researchEnglishNotice: {"en":"Articles without a translation open in English.","zh":"尚无本语言译文的文章会以英文打开。","zh-Hant":"尚無本語言譯文的文章會以英文開啟。","ja":"未翻訳の記事は英語で開きます。","fr":"Les articles non traduits s’ouvrent en anglais.","es":"Los artículos sin traducción se abren en inglés.","ko":"번역이 없는 글은 영어로 열립니다.","pt-BR":"Artigos sem tradução abrem em inglês.","de":"Artikel ohne Übersetzung werden auf Englisch geöffnet."},
   slowDownloadAlt: { en: "Slow download? Try the backup link", zh: "下载较慢？试试备用线路", "zh-Hant": "下載較慢？試試備用線路", ja: "ダウンロードが遅い場合は予備リンクへ", fr: "Téléchargement lent ? Essayez le lien de secours", es: "¿Descarga lenta? Prueba el enlace alternativo", ko: "다운로드가 느리다면 예비 링크를 이용하세요", "pt-BR": "Download lento? Tente o link alternativo", de: "Download zu langsam? Probier den Ersatzlink" },
+  copyCommand: { en: "Copy", zh: "复制", "zh-Hant": "複製", ja: "コピー", fr: "Copier", es: "Copiar", ko: "복사", "pt-BR": "Copiar", de: "Kopieren" },
+  copiedCommand: { en: "Copied", zh: "已复制", "zh-Hant": "已複製", ja: "コピーしました", fr: "Copié", es: "Copiado", ko: "복사됨", "pt-BR": "Copiado", de: "Kopiert" },
   answerShort: { en: "In short", zh: "一句话", "zh-Hant": "一句話", ja: "要点", fr: "En bref", es: "En resumen" , "ko": "요약", "pt-BR": "Em resumo", "de": "Kurz gesagt" },
   footerTagline: {
     en: "AI on your side.",

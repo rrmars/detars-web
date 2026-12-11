@@ -147,6 +147,10 @@ export const pagesZh: Record<PageKey, PageContent> = {
           }
         ]
       },
+      { h2: "其他安装方式", intro: "习惯用终端？下面两种方式装的是和上面按钮同一个经过苹果公证的安装包，安装前都会校验 SHA-256。", blocks: [{ type: "commands", items: [
+        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "终端一行安装", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      ], note: "Homebrew 第一次使用第三方仓库时需要先信任一次。无论用哪种方式安装，之后 DeTars 都会自动更新。" }] },
       {
         h2: "你会得到什么",
         blocks: [

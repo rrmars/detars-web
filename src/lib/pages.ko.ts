@@ -96,6 +96,10 @@ export const pagesKo: Record<PageKey, PageContent> = {
         { title: "macOS", sub: "Intel.", note: availability.macIntel ? ".dmg 다운로드" : "출시 예정", href: availability.macIntel ? dl(assets.macIntel) : undefined },
         { title: "Windows", sub: "Windows 10/11(x64).", note: availability.win ? ".exe 다운로드" : "출시 예정", href: availability.win ? dl(assets.win) : undefined }
       ] }] },
+      { h2: "다른 설치 방법", intro: "터미널이 편하신가요? 아래 방법 모두 위 버튼과 같은 공증된 앱을 설치하며, 설치 전에 SHA-256을 확인합니다.", blocks: [{ type: "commands", items: [
+        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "한 줄 설치(터미널)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      ], note: "Homebrew는 서드파티 tap을 처음 한 번 신뢰해야 합니다. 어떤 방법으로 설치하든 이후에는 DeTars가 스스로 업데이트합니다." }] },
       { h2: "얻게 되는 것", blocks: [{ type: "list", items: [
         "로컬에서 실행되고 당신을 기억하는 개인 AI 팀.",
         "모든 주요 모델과 로컬 모델을 언제든 전환 — 종속되지 않습니다.",

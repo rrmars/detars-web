@@ -150,6 +150,10 @@ export const pagesEn: Record<PageKey, PageContent> = {
           }
         ]
       },
+      { h2: "Other ways to install", intro: "Prefer the terminal? These install the same notarized app as the button above, and check its SHA-256 before installing.", blocks: [{ type: "commands", items: [
+        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "One-line install (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      ], note: "Homebrew asks you to trust a third-party tap once. DeTars updates itself after installing either way." }] },
       {
         h2: "What you get",
         blocks: [

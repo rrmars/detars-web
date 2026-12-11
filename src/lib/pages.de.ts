@@ -99,6 +99,10 @@ export const pagesDe: Record<PageKey, PageContent> = {
         { title: "macOS", sub: "Intel.", note: availability.macIntel ? ".dmg herunterladen" : "demnächst verfügbar", href: availability.macIntel ? dl(assets.macIntel) : undefined },
         { title: "Windows", sub: "Windows 10/11 (x64).", note: availability.win ? ".exe herunterladen" : "demnächst verfügbar", href: availability.win ? dl(assets.win) : undefined }
       ] }] },
+      { h2: "Weitere Installationswege", intro: "Lieber im Terminal? Beide Wege installieren dieselbe notarisierte App wie der Button oben und prüfen vorher ihren SHA-256.", blocks: [{ type: "commands", items: [
+        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "Einzeiler (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      ], note: "Homebrew verlangt, einem Drittanbieter-Tap einmal zu vertrauen. Egal wie du installierst: DeTars aktualisiert sich danach selbst." }] },
       { h2: "Was du bekommst", blocks: [{ type: "list", items: [
         "Ein privates KI-Team, das lokal läuft und sich an dich erinnert.",
         "Alle großen Modelle und lokale Modelle, jederzeit wechselbar — ohne Anbieterbindung.",

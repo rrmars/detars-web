@@ -150,6 +150,10 @@ export const pagesJa: Record<PageKey, PageContent> = {
           }
         ]
       },
+      { h2: "その他のインストール方法", intro: "ターミナル派の方へ。どちらも上のボタンと同じ公証済みアプリを入れ、インストール前に SHA-256 を検証します。", blocks: [{ type: "commands", items: [
+        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "ワンライナー（ターミナル）", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      ], note: "Homebrew ではサードパーティ tap を最初に一度だけ信頼する必要があります。どの方法でも、インストール後は DeTars が自動で更新します。" }] },
       {
         h2: "手に入るもの",
         blocks: [

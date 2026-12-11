@@ -8,6 +8,8 @@ type Props = { locale: Locale; content: PageContent };
 const { locale, content } = Astro.props;
 const answerLabel = t("answerShort", locale);
 const slowDownloadLabel = t("slowDownloadAlt", locale);
+const copyLabel = t("copyCommand", locale);
+const copiedLabel = t("copiedCommand", locale);
 ---
 
 <section class="page-head shell" lang={content.lang}>
@@ -86,6 +88,21 @@ const slowDownloadLabel = t("slowDownloadAlt", locale);
               </table>
             </div>
           );
+        if (b.type === "commands")
+          return (
+            <div class="cmds">
+              {b.items.map((c) => (
+                <div class="cmd">
+                  <div class="cmd-head">
+                    <span class="cmd-label" set:html={c.label} />
+                    <button type="button" class="cmd-copy" data-copied={copiedLabel}>{copyLabel}</button>
+                  </div>
+                  <pre><code>{c.code}</code></pre>
+                </div>
+              ))}
+              {b.note && <p class="cmd-note" set:html={b.note} />}
+            </div>
+          );
         if (b.type === "faq")
           return (
             <div class="faq">
@@ -108,6 +125,17 @@ const slowDownloadLabel = t("slowDownloadAlt", locale);
     </div>
   )}
 </section>
+
+<script is:inline>
+  document.querySelectorAll(".cmd-copy").forEach((btn) => {
+    const label = btn.textContent;
+    btn.addEventListener("click", async () => {
+      const code = btn.closest(".cmd")?.querySelector("code")?.textContent ?? "";
+      try { await navigator.clipboard.writeText(code); btn.textContent = btn.dataset.copied || label; } catch { return; }
+      setTimeout(() => { btn.textContent = label; }, 1600);
+    });
+  });
+</script>
 
 <script is:inline>
   // Backup download route: shown once the visitor starts a download (the
@@ -197,6 +225,16 @@ const slowDownloadLabel = t("slowDownloadAlt", locale);
   .tbl td { font-family: var(--mono); font-size: 16px; color: var(--muted); }
   .tbl thead th:last-child, .tbl td:last-child { text-align: right; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+  .cmds { margin-top: 20px; max-width: 640px; display: grid; gap: 14px; }
+  .cmd { border: 1px solid var(--line2); border-radius: 14px; background: rgba(255, 255, 255, 0.03); overflow: hidden; }
+  .cmd-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  .cmd-label { font-family: var(--sg); font-size: 12.5px; letter-spacing: 0.04em; color: var(--accent2); }
+  .cmd-copy { font: inherit; font-size: 12.5px; color: var(--muted); background: none; border: 1px solid var(--line2); border-radius: 8px; padding: 3px 10px; cursor: pointer; }
+  .cmd-copy:hover { color: var(--text); border-color: var(--accent); }
+  .cmd pre { margin: 0; padding: 14px 16px; overflow-x: auto; }
+  .cmd code { font-family: var(--mono); font-size: 14px; line-height: 1.7; color: var(--text); white-space: pre; }
+  .cmd-note { font-size: 13.5px; line-height: 1.65; color: var(--muted); }
 
   .faq { margin-top: 18px; max-width: 760px; border-top: 1px solid var(--line); }
   .faq details { border-bottom: 1px solid var(--line); padding: 6px 0; }
