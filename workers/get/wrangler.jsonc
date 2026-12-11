@@ -6,7 +6,8 @@
   "compatibility_date": "2026-05-01",
   "workers_dev": false,
   "rules": [{ "type": "Text", "globs": ["**/*.sh"], "fallthrough": false }],
-  "routes": [{ "pattern": "get.detars.xyz", "custom_domain": true }]
-  // Download counting: enable Analytics Engine in the dashboard, then restore:
-  // "analytics_engine_datasets": [{ "binding": "DOWNLOADS", "dataset": "detars_downloads" }]
+  // Custom domain get.detars.xyz is bound in the dashboard (Workers & Pages >
+  // detars-get > Domains); the deploy token has no zone route permission.
+  // Download counts: Workers Analytics Engine dataset detars_downloads.
+  "analytics_engine_datasets": [{ "binding": "DOWNLOADS", "dataset": "detars_downloads" }]
 }
