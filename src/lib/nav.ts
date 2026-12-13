@@ -16,14 +16,11 @@ export type FooterItem = NavItem | { href: string; label: Record<Locale, string>
 export const visibleIn = (locale: Locale, item: { locales?: readonly Locale[] }): boolean =>
   !item.locales || item.locales.includes(locale);
 
-// Why DeTars, Should I switch, Auto Privacy and Stories are written in English and Simplified Chinese.
-const editorialLocales = ["en", "zh"] as const;
-
 const sameEverywhere = (label: string): Record<Locale, string> =>
   Object.fromEntries(locales.map(locale => [locale, label])) as Record<Locale, string>;
 
 export const navItems: NavItem[] = [
-  { route: "/ai-team", locales: editorialLocales, label: { en: "AI team", zh: "AI 团队", "zh-Hant": "AI 團隊", ja: "AIチーム", fr: "Équipe IA", es: "Equipo de IA", "ko": "AI 팀", "pt-BR": "Equipe de IA", "de": "KI-Team" } },
+  { route: "/ai-team", label: { en: "AI team", zh: "AI 团队", "zh-Hant": "AI 團隊", ja: "AIチーム", fr: "Équipe IA", es: "Equipo de IA", "ko": "AI 팀", "pt-BR": "Equipe de IA", "de": "KI-Team" } },
   { route: "/how-it-works", label: { en: "How it works", zh: "怎么用", "zh-Hant": "怎麼用", ja: "使い方", fr: "Fonctionnement", es: "Cómo funciona" , "ko": "사용 방법", "pt-BR": "Como funciona", "de": "So funktioniert’s" } },
   { route: "/reliable", label: { en: "Why it's reliable", zh: "靠得住", "zh-Hant": "靠得住", ja: "信頼性", fr: "Fiabilité", es: "Fiabilidad" , "ko": "믿을 수 있는 이유", "pt-BR": "Por que é confiável", "de": "Warum es zuverlässig ist" } },
   { route: "/packs", label: { en: "Packs", zh: "应用", "zh-Hant": "應用", ja: "Pack", fr: "Packs", es: "Packs" , "ko": "팩", "pt-BR": "Packs", "de": "Packs" } },
@@ -54,9 +51,9 @@ export const footerGroups: { title: Record<Locale, string>; items: FooterItem[] 
     title: { en: "Why DeTars", zh: "为什么", "zh-Hant": "為什麼", ja: "DeTars とは", fr: "Pourquoi DeTars", es: "Por qué DeTars" , "ko": "왜 DeTars인가", "pt-BR": "Por que DeTars", "de": "Warum DeTars" },
     items: [
       navItems[0],
-      { route: "/switch", locales: editorialLocales, label: { en: "Should I switch?", zh: "要不要换", "zh-Hant": "要不要換", ja: "乗り換えるべき?", fr: "Faut-il changer ?", es: "¿Me cambio?", "ko": "바꿔야 할까?", "pt-BR": "Devo trocar?", "de": "Lohnt sich der Wechsel?" } },
-      { route: "/auto-privacy", locales: editorialLocales, label: { en: "Auto Privacy", zh: "自动隐私", "zh-Hant": "自動隱私", ja: "自動プライバシー", fr: "Confidentialité auto", es: "Privacidad automática", "ko": "자동 개인정보 보호", "pt-BR": "Privacidade automática", "de": "Auto-Datenschutz" } },
-      { route: "/stories", locales: editorialLocales, label: { en: "Stories", zh: "故事", "zh-Hant": "故事", ja: "ストーリー", fr: "Histoires", es: "Historias", "ko": "이야기", "pt-BR": "Histórias", "de": "Geschichten" } },
+      { route: "/switch", label: { en: "Should I switch?", zh: "要不要换", "zh-Hant": "要不要換", ja: "乗り換えるべき?", fr: "Faut-il changer ?", es: "¿Me cambio?", "ko": "바꿔야 할까?", "pt-BR": "Devo trocar?", "de": "Lohnt sich der Wechsel?" } },
+      { route: "/auto-privacy", label: { en: "Auto Privacy", zh: "自动隐私", "zh-Hant": "自動隱私", ja: "自動プライバシー", fr: "Confidentialité auto", es: "Privacidad automática", "ko": "자동 개인정보 보호", "pt-BR": "Privacidade automática", "de": "Auto-Datenschutz" } },
+      { route: "/stories", label: { en: "Stories", zh: "故事", "zh-Hant": "故事", ja: "ストーリー", fr: "Histoires", es: "Historias", "ko": "이야기", "pt-BR": "Histórias", "de": "Geschichten" } },
       { route: "/reliable", label: { en: "Why it's reliable", zh: "靠得住", "zh-Hant": "靠得住", ja: "信頼性", fr: "Fiabilité", es: "Fiabilidad" , "ko": "믿을 수 있는 이유", "pt-BR": "Por que é confiável", "de": "Warum es zuverlässig ist" } },
       { route: "/about", label: { en: "About", zh: "关于", "zh-Hant": "關於", ja: "DeTars について", fr: "À propos", es: "Acerca de" , "ko": "소개", "pt-BR": "Sobre", "de": "Über uns" } }
     ]

@@ -1,11 +1,11 @@
 import type { HomeCopy } from "@/lib/home-copy";
 
 export const homeJa: HomeCopy = {
-  metaTitle: "DeTars | みんなのためのAI？ これは、あなたのために。",
-  metaDescription: "AIチームがまるごと、あなたひとりのために。首席補佐官、アシスタント、ディレクター、映像ディレクター——全員があなたの味方。",
+  metaTitle: "DeTars | あなたの仕事のために。その先の暮らしのために。",
+  metaDescription: "DeTars があなたのコンピューターに専属の AI チームを。ディレクターが各タスクを成果物まで仕上げ、首席補佐官がプロジェクト間の矛盾を防ぎます。",
   heroEyebrow: "あなた専属のAIチーム",
-  heroH1: "みんなのためのAI？<br><span class='grad'>これは、あなたのために。</span>",
-  heroSub: "AIチームがまるごと、あなたひとりのために。<br>首席補佐官が全体を調整し、アシスタントが話し相手になり、ディレクターが日々の仕事を進め、映像ディレクターがあなたの動画を撮る——全員が、あなたの成功と幸せを願っている。",
+  heroH1: "<span class='nw'>あなたの</span><span class='nw'>仕事の</span><span class='nw'>ために。</span><br><span class='grad'><span class='nw'>その先の</span><span class='nw'>暮らしの</span><span class='nw'>ために。</span></span>",
+  heroSub: "ツールは目の前の一往復を速くする。チームは一週間の仕事をまるごと支える。<br>DeTars があなたのコンピューターに専属の AI チームを。ディレクターが各タスクを成果物まで仕上げる一方、首席補佐官は過去の決定を探し出し、新しい計画に問いを投げかけ、プロジェクト間の矛盾を防ぎます。取り戻した午後をどう過ごすかは、あなた次第です。",
   heroPrimary: "目標をひとつ渡す →",
   heroSecondary: "どう働くかを見る",
   futureKicker: "私たちがつくる未来",
@@ -241,5 +241,15 @@ export const homeJa: HomeCopy = {
   closeH2: "DeTarsは、あなたの永続的なサードパーティ端末。<br><span class='grad'>あなたの味方になるAI。</span>",
   closeP: "やりたいことを形にし、毎日をよりよくするお手伝い。<br>バックグラウンドで働き、いつものチャットアプリから指示を受け、自らフォローアップする、あなた専属のAIチーム。",
   closePrimary: "あなたのマシンで手に入れる →",
-  closeSecondary: "実際の活用シーンを見る"
+  closeSecondary: "実際の活用シーンを見る",
+  guides: {
+    kicker: "乗り換える前に",
+    h2: "一往復で用が済むなら、今の AI をそのままどうぞ。<br><span class='grad'>あなたがプロジェクトマネージャーになったら、乗り換えどき。</span>",
+    cards: [
+      { href: "/ja/ai-team/", title: "なぜ AI チームなのか", body: "一つの AI は目の前の一往復を手伝う。チームは 100 のタスクをさかのぼった先の約束を覚えている。" },
+      { href: "/ja/switch/", title: "乗り換えるべき?", body: "ChatGPT、Claude、OpenClaw、Hermes やスライドツールで十分なときと、DeTars を使う価値があるとき。17 の問いに正直に答えます。" },
+      { href: "/ja/auto-privacy/", title: "自動プライバシー", body: "名前は隠す。話のつじつまは合わせる。暗号解読なしで、AI に二つの契約書を比較してもらう。" },
+      { href: "/ja/stories/", title: "ストーリー", body: "最初に編集者に頼むのは、観客席の声をすべて消すこと。それから、もう一本作ってと頼みます。声だけを残したものを。" }
+    ]
+  }
 };

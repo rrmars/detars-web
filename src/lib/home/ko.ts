@@ -1,11 +1,11 @@
 import type { HomeCopy } from "@/lib/home-copy";
 
 export const homeKo: HomeCopy = {
-  metaTitle: "DeTars | 모두를 위한 AI? 이 AI는 당신을 위한 것입니다.",
-  metaDescription: "AI 팀 전체가, 오직 당신 한 사람을 위해. 비서실장, 어시스턴트, 디렉터, 영상 감독 — 모두 당신 편입니다.",
+  metaTitle: "DeTars | 당신의 일을 위한 AI 팀. 그리고 그 일을 하는 이유인 삶을 위해.",
+  metaDescription: "DeTars는 당신의 컴퓨터에 개인 AI 팀을 꾸려 줍니다. 디렉터가 각 작업을 끝까지 이끌고, 비서실장은 프로젝트들이 서로 어긋나지 않게 합니다.",
   heroEyebrow: "당신만의 AI 팀",
-  heroH1: "모두를 위한 AI?<br><span class='grad'>이 AI는 당신을 위한 것입니다.</span>",
-  heroSub: "AI 팀 전체가, 오직 당신 한 사람을 위해.<br>비서실장이 조율하고, 어시스턴트가 대화하고, 디렉터가 일상 업무를 이끌고, 영상 감독이 당신의 영상을 만듭니다 — 모두가 당신의 성공과 행복을 바랍니다.",
+  heroH1: "당신의 일을 위한 AI 팀.<br><span class='grad'>그리고 그 일을 하는 이유인 삶을 위해.</span>",
+  heroSub: "도구는 눈앞의 일을 빠르게 합니다. 팀은 한 주 전체를 함께 책임집니다.<br>DeTars는 당신의 컴퓨터에 개인 AI 팀을 꾸려 줍니다. 디렉터가 각 작업을 끝까지 이끌어 완성된 결과물을 전달하고, 비서실장은 지난 결정을 찾아내고 새 계획에 이의를 제기하며 서로 다른 프로젝트들이 어긋나지 않게 합니다. 되찾은 오후를 어떻게 보낼지는 당신의 몫입니다.",
   heroPrimary: "목표 하나로 시작하기 →",
   heroSecondary: "당신을 위해 어떻게 일하는지 보기",
   futureKicker: "우리가 만들어 가는 미래",
@@ -223,5 +223,15 @@ export const homeKo: HomeCopy = {
   closeH2: "DeTars는 당신의 영구적인 서드파티 터미널입니다.<br><span class='grad'>당신의 편에 서는 AI.</span>",
   closeP: "일을 해내고, 더 나은 일상을 살아가도록 돕습니다.<br>백그라운드에서 일하고, 평소 사용하는 채팅 앱으로 지시를 받으며, 먼저 진행 상황을 알려주는 개인 AI 팀입니다.",
   closePrimary: "당신의 컴퓨터에서 소유하기 →",
-  closeSecondary: "실제 활용 사례 보기"
+  closeSecondary: "실제 활용 사례 보기",
+  guides: {
+    kicker: "바꾸기 전에",
+    h2: "한 번에 해내는 AI는 그대로 쓰세요.<br><span class='grad'>당신이 프로젝트 관리자가 되는 날, 바꿔 보세요.</span>",
+    cards: [
+      { href: "/ko/ai-team/", title: "왜 AI 팀인가요?", body: "AI 하나는 눈앞의 일을 끝내도록 돕습니다. 팀은 백 개의 작업 전에 당신이 한 약속을 기억합니다." },
+      { href: "/ko/switch/", title: "바꿔야 할까?", body: "ChatGPT, Claude, OpenClaw, Hermes 또는 프레젠테이션 도구로 충분한 때와 DeTars가 제값을 하는 때에 관한 솔직한 답변 17개." },
+      { href: "/ko/auto-privacy/", title: "자동 개인정보 보호", body: "이름은 감추고 맥락은 그대로. 대응표를 뒤적이지 않고 AI에게 두 계약을 비교하게 하세요." },
+      { href: "/ko/stories/", title: "이야기", body: "처음에는 편집자에게 관중석의 소음을 전부 지워 달라고 합니다. 그러고는 두 번째 편집본을 부탁합니다. 소리만 남겨 달라고요." }
+    ]
+  }
 };

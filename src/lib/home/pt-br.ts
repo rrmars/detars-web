@@ -1,11 +1,11 @@
 import type { HomeCopy } from "@/lib/home-copy";
 
 export const homePtBr: HomeCopy = {
-  metaTitle: "DeTars | IA para todos? Esta é para você.",
-  metaDescription: "Uma equipe inteira de IA, trabalhando para uma só pessoa: você. Chefe de gabinete, assistente, diretor e cineasta — todos do seu lado.",
+  metaTitle: "DeTars | Uma equipe de IA para seu trabalho. E pela vida que você quer viver.",
+  metaDescription: "O DeTars coloca uma equipe pessoal de IA no seu computador: um diretor acompanha cada tarefa até a entrega, e um chefe de gabinete impede que seus projetos entrem em contradição.",
   heroEyebrow: "Sua equipe pessoal de IA",
-  heroH1: "IA para todos?<br><span class='grad'>Esta é para você.</span>",
-  heroSub: "Uma equipe inteira de IA, trabalhando para uma só pessoa: você.<br>Um chefe de gabinete para coordenar, um assistente para conversar, um diretor para tocar o dia a dia, um cineasta para seus vídeos — todos querem o seu sucesso e a sua felicidade.",
+  heroH1: "Uma equipe de IA para seu trabalho.<br><span class='grad'>E pela vida que você quer viver.</span>",
+  heroSub: "Uma ferramenta acelera a tarefa à sua frente. Uma equipe mantém a semana inteira nos trilhos.<br>O DeTars coloca uma equipe pessoal de IA no seu computador: um diretor acompanha cada tarefa até a entrega, enquanto seu chefe de gabinete recupera decisões passadas, questiona novos planos e impede que projetos diferentes entrem em contradição. O que você faz com a tarde que ganhou de volta é com você.",
   heroPrimary: "Comece com um objetivo →",
   heroSecondary: "Veja como ele trabalha para você",
   futureKicker: "O futuro que estamos construindo",
@@ -191,5 +191,15 @@ export const homePtBr: HomeCopy = {
   closeH2: "O DeTars é seu terminal independente permanente.<br><span class='grad'>IA do seu lado.</span>",
   closeP: "Para ajudar você a realizar seus projetos e viver melhor.<br>Uma equipe pessoal de IA que trabalha em segundo plano, recebe instruções pelos aplicativos de conversa que você usa e mantém você a par do andamento.",
   closePrimary: "Tenha o seu na sua máquina →",
-  closeSecondary: "Ver cenários reais"
+  closeSecondary: "Ver cenários reais",
+  guides: {
+    kicker: "Antes de trocar",
+    h2: "Fique com a IA que resolve tudo em uma única interação.<br><span class='grad'>Troque no dia em que você virar gerente de projeto.</span>",
+    cards: [
+      { href: "/pt-br/ai-team/", title: "Por que uma equipe de IA", body: "Uma IA ajuda você a concluir esta interação. Uma equipe se lembra da promessa que você fez cem tarefas atrás." },
+      { href: "/pt-br/switch/", title: "Devo trocar?", body: "Dezessete respostas honestas sobre quando ChatGPT, Claude, OpenClaw, Hermes ou sua ferramenta de apresentações bastam — e quando vale a pena usar o DeTars." },
+      { href: "/pt-br/auto-privacy/", title: "Privacidade automática", body: "Oculte os nomes. Mantenha a história coerente. Deixe a IA comparar dois contratos sem precisar decifrar códigos." },
+      { href: "/pt-br/stories/", title: "Histórias", body: "Primeiro, você pede ao editor que corte todo o barulho da torcida. Depois, pede uma segunda versão. Só com o barulho." }
+    ]
+  }
 };

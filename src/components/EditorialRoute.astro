@@ -8,7 +8,6 @@ import {
   editorialRoute,
   factsBody,
   getEditorial,
-  storiesIndexLocale,
   type EditorialEntry
 } from "@/lib/editorial";
 import { localeLabels, toAbsoluteUrl, withLocale, type Locale } from "@/lib/site";
@@ -23,7 +22,6 @@ const route = editorialRoute(d.section, d.slug);
 const pageLocales = await editorialLocales(d.section, d.slug);
 const { Content } = await render(entry);
 const isIndex = d.slug === "index";
-const mainLocale = locale === "en" || locale === "zh";
 
 const plain = (md: string) =>
   md
@@ -125,22 +123,20 @@ if (d.section === "switch" && isIndex) {
             {otherLanguages.map((l) => (<a href={editorialHref(l, "stories", d.slug)} hreflang={l}>{localeLabels[l]}</a>))}
           </p>
         )}
-        <a class="more" href={editorialHref(storiesIndexLocale(locale), "stories")}>{L.moreStories} →</a>
+        <a class="more" href={editorialHref(locale, "stories")}>{L.moreStories} →</a>
       </nav>
     )}
 
-    {mainLocale && (
-      <aside class="ed-facts">
-        <p class="lab">{L.facts}</p>
-        <p>{factsBody(locale as "en" | "zh")}</p>
-        <p class="links">
-          <a class="btn-primary" href={`${withLocale(locale, "/download")}/`}>{L.download}</a>
-          <a href={`${withLocale(locale, "/pricing")}/`}>{L.pricing}</a>
-          <a href={`${withLocale(locale, "/faq")}/`}>{L.faq}</a>
-          {d.section !== "switch" && <a href={editorialHref(locale, "switch")}>{L.switchIndex}</a>}
-        </p>
-      </aside>
-    )}
+    <aside class="ed-facts">
+      <p class="lab">{L.facts}</p>
+      <p>{factsBody(locale)}</p>
+      <p class="links">
+        <a class="btn-primary" href={`${withLocale(locale, "/download")}/`}>{L.download}</a>
+        <a href={`${withLocale(locale, "/pricing")}/`}>{L.pricing}</a>
+        <a href={`${withLocale(locale, "/faq")}/`}>{L.faq}</a>
+        {d.section !== "switch" && <a href={editorialHref(locale, "switch")}>{L.switchIndex}</a>}
+      </p>
+    </aside>
   </article>
 </Base>
 
@@ -154,6 +150,8 @@ if (d.section === "switch" && isIndex) {
   .ed-body :global(h3) { scroll-margin-top: 90px; }
   .ed-body :global(a) { color: var(--accent2); text-decoration: underline; text-decoration-color: rgba(255, 178, 122, 0.35); text-underline-offset: 3px; }
   .ed-body :global(a:hover) { text-decoration-color: var(--accent2); }
+  /* A translated page marks the links that still lead to an English-only page. */
+  .ed-body :global(.ed-lang) { display: inline-block; margin-left: 0.4em; padding: 0 5px; border: 1px solid var(--line2); border-radius: 4px; font-family: var(--sg); font-size: 0.68em; line-height: 1.6; letter-spacing: 0.06em; color: var(--faint); vertical-align: 0.12em; }
   .ed-body :global(p strong), .ed-body :global(li strong) { color: var(--text); font-weight: 600; }
   .ed-body :global(blockquote) { margin: 20px 0 0; padding: 16px 20px; border: 1px solid var(--line2); border-left: 3px solid var(--accent); border-radius: 12px; background: rgba(255, 255, 255, 0.03); }
   .ed-body :global(blockquote p) { margin: 0; color: var(--text); font-size: 16.5px; }

@@ -1,11 +1,11 @@
 import type { HomeCopy } from "@/lib/home-copy";
 
 export const homeDe: HomeCopy = {
-  metaTitle: "DeTars | KI für alle? Diese ist für dich.",
-  metaDescription: "Ein ganzes KI-Team, das für einen einzigen Menschen arbeitet: dich. Stabschef, Assistent, Director und Filmemacher — alle auf deiner Seite.",
+  metaTitle: "DeTars | Ein KI-Team für deine Arbeit. Und für das Leben, dem sie dient.",
+  metaDescription: "DeTars bringt ein persönliches KI-Team auf deinen Rechner: Ein Director führt jede Aufgabe bis zum fertigen Ergebnis, und ein Stabschef sorgt dafür, dass deine Projekte sich nicht widersprechen.",
   heroEyebrow: "Dein persönliches KI-Team",
-  heroH1: "KI für alle?<br><span class='grad'>Diese ist für dich.</span>",
-  heroSub: "Ein ganzes KI-Team, das für einen einzigen Menschen arbeitet: dich.<br>Ein Stabschef, der koordiniert, ein Assistent zum Reden, ein Director für deinen Arbeitsalltag, ein Filmemacher für deine Videos — alle wollen, dass du erfolgreich und glücklich bist.",
+  heroH1: "Ein KI-Team für deine Arbeit.<br><span class='grad'>Und für das Leben, dem sie dient.</span>",
+  heroSub: "Ein Tool beschleunigt den nächsten Schritt. Ein Team hält die ganze Woche zusammen.<br>DeTars bringt ein persönliches KI-Team auf deinen Rechner: Ein Director führt jede Aufgabe bis zum fertigen Ergebnis, während dein Stabschef frühere Entscheidungen aufspürt, neue Pläne hinterfragt und dafür sorgt, dass einzelne Projekte sich nicht widersprechen. Was du mit dem zurückgewonnenen Nachmittag machst, entscheidest du.",
   heroPrimary: "Mit einem Ziel anfangen →",
   heroSecondary: "Sieh, wie er für dich arbeitet",
   futureKicker: "Die Zukunft, an der wir arbeiten",
@@ -235,5 +235,15 @@ export const homeDe: HomeCopy = {
   closeH2: "DeTars ist dein dauerhaftes, unabhängiges Terminal.<br><span class='grad'>KI auf deiner Seite.</span>",
   closeP: "Damit du Dinge schaffst und besser lebst.<br>Ein persönliches KI-Team, das im Hintergrund arbeitet, Anweisungen über deine gewohnten Chat-Apps entgegennimmt und sich von selbst bei dir meldet.",
   closePrimary: "Hol es auf deinen eigenen Rechner →",
-  closeSecondary: "Echte Anwendungsfälle ansehen"
+  closeSecondary: "Echte Anwendungsfälle ansehen",
+  guides: {
+    kicker: "Bevor du wechselst",
+    h2: "Bleib bei jeder KI, die dich in einem Schritt ans Ziel bringt.<br><span class='grad'>Wechsle an dem Tag, an dem du zum Projektmanager wirst.</span>",
+    cards: [
+      { href: "/de/ai-team/", title: "Warum ein KI-Team", body: "Eine KI hilft dir beim nächsten Schritt. Ein Team erinnert sich an das Versprechen, das du vor hundert Aufgaben gegeben hast." },
+      { href: "/de/switch/", title: "Lohnt sich der Wechsel?", body: "Siebzehn ehrliche Antworten darauf, wann ChatGPT, Claude, OpenClaw, Hermes oder dein Folien-Tool ausreichen und wann sich DeTars lohnt." },
+      { href: "/de/auto-privacy/", title: "Auto-Datenschutz", body: "Namen verbergen. Zusammenhänge bewahren. Lass KI zwei Verträge vergleichen, ohne einen Geheimcode entschlüsseln zu müssen." },
+      { href: "/de/stories/", title: "Geschichten", body: "Erst bittest du den Editor, den ganzen Lärm von den Rängen herauszuschneiden. Dann bittest du um einen zweiten Schnitt. Nur den Lärm." }
+    ]
+  }
 };

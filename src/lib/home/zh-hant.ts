@@ -1,11 +1,11 @@
 import type { HomeCopy } from "@/lib/home-copy";
 
 export const homeZhHant: HomeCopy = {
-  metaTitle: "DeTars | AI 可以服務所有人。 這個，是為你的。",
-  metaDescription: "一整支 AI 團隊，只為你一個人。幕僚長、助手、總監、導演，每一位都盼你成事，也盼你過得好。",
+  metaTitle: "DeTars | 為你想做成的事，也為你想過的日子。",
+  metaDescription: "DeTars 在你的電腦上配齊一支私人 AI 團隊：每項任務有總監帶隊交出成品，跨專案有幕僚長翻回舊決定、補上不同工位之間的落差。",
   heroEyebrow: "你的私人 AI 團隊",
-  heroH1: "AI 可以服務所有人。<br><span class='grad'>這個，是為你的。</span>",
-  heroSub: "一整支 AI 團隊，只為你一個人。<br>幕僚長替你統籌，助手陪你聊，總監推進日常，導演拍你的片——每一位都盼你成事，也盼你過得好。",
+  heroH1: "為你<span class='nw'>想做成的事，</span><br><span class='grad'>也為你<span class='nw'>想過的日子。</span></span>",
+  heroSub: "工具幫你把眼前的工作做快，團隊幫你把整攤事接住。<br>DeTars 在你的電腦上配齊一支私人 AI 團隊：每項任務有總監帶隊交出成品，跨專案有幕僚長替你翻回舊決定、追問新方案、補上不同工位之間的落差。至於省下來的那個下午，歸你自己。",
   heroPrimary: "從一個目標開始 →",
   heroSecondary: "看它怎麼陪你做事",
   futureKicker: "我們正在創造的未來",
@@ -241,5 +241,15 @@ export const homeZhHant: HomeCopy = {
   closeH2: "DeTars 是永久的第三方終端夥伴。<br><span class='grad'>站在你這邊的 AI。</span>",
   closeP: "幫你把事做成，也把日子過好。<br>一支為你服務的私人 AI 團隊：在背景推進工作，透過你常用的聊天應用接受指令，並主動跟進。",
   closePrimary: "在你的電腦上擁有它 →",
-  closeSecondary: "看真實場景"
+  closeSecondary: "看真實場景",
+  guides: {
+    kicker: "換之前先看看",
+    h2: "一句話就能搞定的事，順手的 AI 留著就好。<br><span class='grad'>哪天你成了幾個 AI 之間的傳聲筒，再換一支團隊。</span>",
+    cards: [
+      { href: "/zh-hant/ai-team/", title: "為什麼是一支團隊", body: "單個 AI 幫你過這一關。一支團隊，記得你一百個任務以前答應過誰。" },
+      { href: "/zh-hant/switch/", title: "要不要換", body: "17 個問題，講清 ChatGPT、Claude、OpenClaw、Hermes、PPT 工具什麼時候夠用，什麼時候值得換到 DeTars。" },
+      { href: "/zh-hant/auto-privacy/", title: "自動隱私", body: "把名字遮住，把帳算清。讓 AI 核對合約，不用再翻自己編的密碼本。" },
+      { href: "/zh-hant/stories/", title: "你想過的日子", body: "第一版，請 AI 把看台上的聲音全剪掉。第二版，只要看台上的聲音。" }
+    ]
+  }
 };
