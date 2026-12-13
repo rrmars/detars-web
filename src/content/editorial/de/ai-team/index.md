@@ -94,7 +94,7 @@ Dein Stabschef fragt beim Team nach. Wenn du Crazy Chief einschaltest, fragt er 
 
 **„Einen Podcast starten“ war groß genug, um es sechs Monate aufzuschieben. „Papa eine Frage stellen“ war zu klein, um es zu vertagen.**
 
-[„Rutsch rüber, Mama“ lesen →](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
+[„Rutsch rüber, Mama“ lesen →](/de/stories/scoot-over-mom/) · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
 
 ### Warum fühlt sich dasselbe DeepSeek-Modell im DeTars Chat anders an?
 
@@ -110,7 +110,7 @@ Beim DeTars Chat haben wir an **Gesprächsrunde dreihundert** gedacht. Vielleich
 
 DeTars Chat ist als Assistent gebaut, der dich langfristig begleitet. Seine Anweisungen und Tool-Beschreibungen sind auf diese Aufgabe abgestimmt: wann er dich laut denken lässt, wann er das Angebot vom letzten Monat hervorholt, wann er einer Konzession widerspricht, die du bereuen würdest – und wie er, nachdem ihr es durchgesprochen habt, eine souveräne Antwort formuliert, die deine Position wahrt.
 
-[„Zwanzig Prozent Rabatt. Und wofür?“ lesen →](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+[„Zwanzig Prozent Rabatt. Und wofür?“ lesen →](/de/stories/twenty-percent-off/)
 
 ### Wenn ich schon ein hervorragendes Modell habe, wozu brauche ich ein Agent-Harness?
 
@@ -136,7 +136,7 @@ Vielleicht nimmst du einen weiteren Kunden an. Vielleicht schlägst du wieder da
 
 Wir haben DeTars gebaut, damit du die Wahl hast.
 
-[„Vier Takte“ lesen →](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · [Lohnt sich der Wechsel?](/de/switch/)
+[„Vier Takte“ lesen →](/de/stories/four-beats/) · [Lohnt sich der Wechsel?](/de/switch/)
 
 
 
@@ -144,13 +144,13 @@ Wir haben DeTars gebaut, damit du die Wahl hast.
 
 ### Vier Plätze am Tisch. Wen rufst du wann?
 
-**Du willst laut nachdenken? Ruf Chat.** „Soll ich diesen Auftrag annehmen?“ Hol das Angebot vom letzten Monat hervor und sprich es durch. Dein Assistent ist nicht dafür da, dir zu schmeicheln; er darf dir sagen, dass du viel zu viel verschenkst. [Zwanzig Prozent Rabatt. Und wofür?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Du willst laut nachdenken? Ruf Chat.** „Soll ich diesen Auftrag annehmen?“ Hol das Angebot vom letzten Monat hervor und sprich es durch. Dein Assistent ist nicht dafür da, dir zu schmeicheln; er darf dir sagen, dass du viel zu viel verschenkst. [Zwanzig Prozent Rabatt. Und wofür?](/de/stories/twenty-percent-off/)
 
 **Du brauchst fertige Arbeit auf dem Tisch? Ruf Cowork.** „Morgen früh stelle ich das vor.“ Gib dem Director deine Dateien und lass Fachleute die Zahlen prüfen, die Argumentation ausarbeiten und eine bearbeitbare PowerPoint gestalten. Arbeitest du mit Kundenverträgen? Wirf vorher einen Blick auf [Auto-Datenschutz](/de/auto-privacy/).
 
 **Arbeit zieht sich über Projekte und Monate? Ruf deinen Stabschef.** „Welche Teams arbeiten noch nach der Vereinbarung von letzter Woche?“ Er sucht das alte Angebot heraus, prüft, welche Version gilt, und trägt den neuen Liefertermin in den Produktionsplan und die Antworten an Kunden ein – damit du dieselbe Änderung nicht dreimal erklären musst. [Tisch Eins zahlt nichts](/de/ai-team/#tisch-eins-zahlt-nichts)
 
-**Alles ist bereit, nur du nicht? Schalte Crazy Chief ein.** Er stellt nebeneinander, was du in verschiedenen Wochen gesagt hast, und hilft dir, einen kleinen Schritt zu finden, den du heute tatsächlich gehst. [Rutsch rüber, Mama](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Alles ist bereit, nur du nicht? Schalte Crazy Chief ein.** Er stellt nebeneinander, was du in verschiedenen Wochen gesagt hast, und hilft dir, einen kleinen Schritt zu finden, den du heute tatsächlich gehst. [Rutsch rüber, Mama](/de/stories/scoot-over-mom/)
 
 ### Können verschiedene Modelle gegenseitig ihre Arbeit prüfen?
 
@@ -158,7 +158,7 @@ Ja – und der Widerspruch ist der eigentliche Sinn. Wenn ein Modell deinen Entw
 
 Verbinde GPT, Claude und Gemini mit DeTars und lass sie denselben Vorschlag unabhängig voneinander prüfen: Eines berechnet die Rendite, ein anderes nimmt deine schwächste Annahme auseinander, ein drittes liest wie ein skeptischer Käufer. Anschließend lässt du den Director ihre schärfste Meinungsverschiedenheit anhand der Ausgangszahlen prüfen und dir sagen, welche Seite standhält.
 
-Bei Code funktioniert es genauso. Sagen wir, zwei Theaterbesucher haben irgendwie exakt denselben Platz gekauft. Lass Claude Code versuchen, die Race Condition nachzustellen, Codex die Bestellungen prüfen und Antigravity den Ablauf aus Sicht der Theaterkasse durchgehen. Sobald der Fehler behoben ist, bleibt eine menschliche Frage: Wo sitzen die beiden heute Abend? [Reihe 7, Platz 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span>
+Bei Code funktioniert es genauso. Sagen wir, zwei Theaterbesucher haben irgendwie exakt denselben Platz gekauft. Lass Claude Code versuchen, die Race Condition nachzustellen, Codex die Bestellungen prüfen und Antigravity den Ablauf aus Sicht der Theaterkasse durchgehen. Sobald der Fehler behoben ist, bleibt eine menschliche Frage: Wo sitzen die beiden heute Abend? [Reihe 7, Platz 12](/de/stories/row-7-seat-12/)
 
 ### Zehn spezialisierte Packs für ihre jeweiligen Fachgebiete
 
@@ -176,15 +176,15 @@ Bei Code funktioniert es genauso. Sagen wir, zwei Theaterbesucher haben irgendwi
 
 **KI-Video** · Beginne mit einer Geschichte, die es wert ist, verfilmt zu werden, bevor jemand eine Einstellungsliste anfasst. Das Foto einer Brotdose – und eine Großfamilie, die geliehene Behälter nie zurückgibt – reichen für den Anfang eines Films.
 
-**Videoschnitt** · Ein Ordner voller Aufnahmen, zwei völlig unterschiedliche Zielgruppen. Für den College-Trainer schneidest du Mamas Jubel heraus. Für den Spieler machst du einen Schnitt, in dem nichts anderes zu hören ist. [Schalt meine Mama stumm](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Videoschnitt** · Ein Ordner voller Aufnahmen, zwei völlig unterschiedliche Zielgruppen. Für den College-Trainer schneidest du Mamas Jubel heraus. Für den Spieler machst du einen Schnitt, in dem nichts anderes zu hören ist. [Schalt meine Mama stumm](/de/stories/mute-my-mom/)
 
 ### Warum gehören zu einem Arbeitsteam auch Tarot und fiktive Figuren?
 
 Weil niemandes Kopf um Punkt sechs sauber Feierabend macht. Auf demselben Laptop, auf dem morgens um neun ein Firmendossier liegt, steht um Mitternacht ein halber Roman – und eine Nachricht an jemanden, den du seit sieben Jahren nicht gesehen hast und die du schon dreimal getippt und wieder gelöscht hast.
 
-**Schicksal** · Vergleiche zwei Geburtshoroskope, auch wenn dir eine Stunde fehlt, prüfe ein wichtiges Datum oder zieh drei Karten zu der Frage, ob du dich melden sollst – und komm Wochen später zurück, um derselben Legung eine neue Frage zu stellen. [Die fehlende Stunde](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Schicksal** · Vergleiche zwei Geburtshoroskope, auch wenn dir eine Stunde fehlt, prüfe ein wichtiges Datum oder zieh drei Karten zu der Frage, ob du dich melden sollst – und komm Wochen später zurück, um derselben Legung eine neue Frage zu stellen. [Die fehlende Stunde](/de/stories/the-missing-hour/)
 
-**Beschwören** · Wähle eine Figur, eine Version ihrer Welt und genau den Abend, an dem ihr euch begegnen sollt. Du hast die letzte Seite gelesen; sie hat sie noch nicht erlebt. Du kannst ihr erzählen, was kommt. Sie muss dir kein Wort glauben. [In welchem Kapitel bist du?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Beschwören** · Wähle eine Figur, eine Version ihrer Welt und genau den Abend, an dem ihr euch begegnen sollt. Du hast die letzte Seite gelesen; sie hat sie noch nicht erlebt. Du kannst ihr erzählen, was kommt. Sie muss dir kein Wort glauben. [In welchem Kapitel bist du?](/de/stories/which-chapter-are-you-in/)
 
 **DeTars. Ein KI-Team nur für dich.**
 

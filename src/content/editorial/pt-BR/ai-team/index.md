@@ -94,7 +94,7 @@ Seu chefe de gabinete acompanha a equipe. Ative o Crazy Chief e ele acompanha vo
 
 **“Começar um podcast” era grande o bastante para adiar por seis meses. “Fazer uma pergunta ao pai” era pequeno demais para deixar para depois.**
 
-[Leia Abre espaço, mãe →](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
+[Leia Abre espaço, mãe →](/pt-br/stories/scoot-over-mom/) · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
 
 ### Por que o mesmo modelo DeepSeek parece diferente no DeTars Chat?
 
@@ -110,7 +110,7 @@ Quando criamos o DeTars Chat, estávamos pensando na **trecentésima troca**. Ne
 
 O DeTars Chat foi feito para ser um assistente que trabalha ao seu lado a longo prazo. Suas instruções e descrições de ferramentas são ajustadas para esse trabalho: quando deixar você pensar em voz alta, quando recuperar o orçamento que enviou no mês passado, quando questionar uma concessão da qual você vai se arrepender e, depois de vocês discutirem o assunto, como escrever uma resposta ponderada que mantenha sua posição.
 
-[Leia Vinte por cento de desconto. Em troca de quê? →](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+[Leia Vinte por cento de desconto. Em troca de quê? →](/pt-br/stories/twenty-percent-off/)
 
 ### Se eu já tenho um ótimo modelo, qual é o valor de um ambiente de agente?
 
@@ -136,7 +136,7 @@ Talvez você aceite outro cliente. Talvez volte ao capítulo três do romance qu
 
 Criamos o DeTars para que a escolha seja sua.
 
-[Leia Quatro batidas →](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · [Devo trocar?](/pt-br/switch/)
+[Leia Quatro batidas →](/pt-br/stories/four-beats/) · [Devo trocar?](/pt-br/switch/)
 
 
 
@@ -144,13 +144,13 @@ Criamos o DeTars para que a escolha seja sua.
 
 ### Quatro lugares à mesa. Quem chamar em cada situação?
 
-**Pensando em voz alta? Chame o Chat.** “Devo aceitar este trabalho?” Recupere o orçamento do mês passado e converse sobre o assunto. Seu assistente não foi contratado para bajular você; ele pode dizer que você está cedendo demais. [Vinte por cento de desconto. Em troca de quê?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Pensando em voz alta? Chame o Chat.** “Devo aceitar este trabalho?” Recupere o orçamento do mês passado e converse sobre o assunto. Seu assistente não foi contratado para bajular você; ele pode dizer que você está cedendo demais. [Vinte por cento de desconto. Em troca de quê?](/pt-br/stories/twenty-percent-off/)
 
 **Precisa de um trabalho pronto na sua mesa? Chame o Cowork.** “Vou apresentar esta proposta amanhã de manhã.” Entregue seus arquivos ao diretor e deixe que especialistas confiram os números, construam o argumento e montem um PowerPoint editável. Trabalha com contratos de clientes? Dê uma olhada primeiro em [Privacidade automática](/pt-br/auto-privacy/).
 
 **O trabalho atravessa projetos e meses? Chame seu chefe de gabinete.** “Quais equipes ainda estão trabalhando com o acordo da semana passada?” Ele encontra o orçamento antigo, verifica qual versão está valendo e leva a nova data de entrega ao cronograma de produção e às respostas aos clientes — para você não precisar explicar a mesma mudança três vezes. [Não cobrem a Mesa Um](/pt-br/ai-team/#não-cobrem-a-mesa-um)
 
-**Tudo pronto, menos você? Ative o Crazy Chief.** Ele coloca lado a lado o que você disse em semanas diferentes e ajuda a encontrar um pequeno passo que você realmente dará hoje. [Abre espaço, mãe](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Tudo pronto, menos você? Ative o Crazy Chief.** Ele coloca lado a lado o que você disse em semanas diferentes e ajuda a encontrar um pequeno passo que você realmente dará hoje. [Abre espaço, mãe](/pt-br/stories/scoot-over-mom/)
 
 ### Modelos diferentes podem conferir o trabalho uns dos outros?
 
@@ -158,7 +158,7 @@ Sim — e a divergência é justamente o objetivo. Um modelo concordando com seu
 
 Conecte GPT, Claude e Gemini ao DeTars e peça que analisem a mesma proposta de forma independente: um modela o retorno, outro ataca sua premissa mais frágil, um terceiro lê como um comprador cético. Depois, peça ao diretor que leve a divergência mais importante de volta aos números de origem e diga qual lado se sustenta.
 
-Com código funciona da mesma forma. Digamos que duas pessoas tenham comprado exatamente o mesmo assento no teatro. Peça ao Claude Code que tente reproduzir a condição de corrida, ao Codex que audite os pedidos e ao Antigravity que percorra o fluxo de trabalho a partir da bilheteria. Depois de corrigido o bug, resta uma pergunta humana: onde essas duas pessoas vão se sentar hoje à noite? [Fileira 7, assento 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span>
+Com código funciona da mesma forma. Digamos que duas pessoas tenham comprado exatamente o mesmo assento no teatro. Peça ao Claude Code que tente reproduzir a condição de corrida, ao Codex que audite os pedidos e ao Antigravity que percorra o fluxo de trabalho a partir da bilheteria. Depois de corrigido o bug, resta uma pergunta humana: onde essas duas pessoas vão se sentar hoje à noite? [Fileira 7, assento 12](/pt-br/stories/row-7-seat-12/)
 
 ### Dez Packs especializados, feitos para cada ofício
 
@@ -176,15 +176,15 @@ Com código funciona da mesma forma. Digamos que duas pessoas tenham comprado ex
 
 **Vídeo com IA** · Comece com uma história que valha a pena filmar antes que alguém toque na lista de planos. Uma foto de uma marmita — e uma família inteira que nunca devolve recipientes emprestados — já bastam para começar um filme.
 
-**Edição de vídeo** · Uma pasta de gravações, dois públicos completamente diferentes. Para o técnico da faculdade, tire os gritos de incentivo da mãe. Para a atleta, monte uma versão que seja só a mãe. [Silencie minha mãe](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Edição de vídeo** · Uma pasta de gravações, dois públicos completamente diferentes. Para o técnico da faculdade, tire os gritos de incentivo da mãe. Para a atleta, monte uma versão que seja só a mãe. [Silencie minha mãe](/pt-br/stories/mute-my-mom/)
 
 ### Por que uma equipe de trabalho também inclui tarô e personagens fictícios?
 
 Porque ninguém desliga a cabeça precisamente às seis. O mesmo notebook que guarda um dossiê de empresa às nove da manhã guarda metade de um romance à meia-noite — e uma mensagem que você escreveu e apagou três vezes para alguém que não vê há sete anos.
 
-**Destino** · Compare dois mapas astrais (mesmo que falte uma hora), confira uma data importante ou tire três cartas para decidir se deve entrar em contato — e volte semanas depois para fazer uma nova pergunta à mesma tiragem. [A hora que falta](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Destino** · Compare dois mapas astrais (mesmo que falte uma hora), confira uma data importante ou tire três cartas para decidir se deve entrar em contato — e volte semanas depois para fazer uma nova pergunta à mesma tiragem. [A hora que falta](/pt-br/stories/the-missing-hour/)
 
-**Invocação** · Escolha um personagem, uma versão do mundo dele e a noite exata em que quer encontrá-lo. Você leu a última página; ele ainda não a viveu. Você pode contar o que vem pela frente. Ele não precisa acreditar em nada. [Em que capítulo você está?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Invocação** · Escolha um personagem, uma versão do mundo dele e a noite exata em que quer encontrá-lo. Você leu a última página; ele ainda não a viveu. Você pode contar o que vem pela frente. Ele não precisa acreditar em nada. [Em que capítulo você está?](/pt-br/stories/which-chapter-are-you-in/)
 
 **DeTars. Uma equipe de IA só para você.**
 

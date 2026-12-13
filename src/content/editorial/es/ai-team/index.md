@@ -94,7 +94,7 @@ Tu jefe de gabinete hace seguimiento con el equipo. Activa Crazy Chief y tambié
 
 **«Empezar un pódcast» era lo bastante grande como para aplazarlo seis meses. «Hacerle una pregunta a papá» era demasiado pequeño para dejarlo para otro día.**
 
-[Leer Scoot Over, Mom →](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
+[Leer Scoot Over, Mom →](/es/stories/scoot-over-mom/) · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
 
 ### ¿Por qué el mismo modelo de DeepSeek se siente distinto en DeTars Chat?
 
@@ -110,7 +110,7 @@ Cuando diseñamos DeTars Chat, pensábamos en **el turno trescientos**. Para ent
 
 DeTars Chat está diseñado para ser un asistente que trabaja a tu lado a largo plazo. Sus instrucciones y descripciones de herramientas están afinadas para ese trabajo: cuándo dejarte pensar en voz alta, cuándo recuperar el presupuesto que enviaste el mes pasado, cuándo cuestionar una concesión de la que te arrepentirás y, una vez hablado todo, cómo redactar una respuesta serena que mantenga tu postura.
 
-[Leer Twenty Percent Off. In Exchange for What? →](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+[Leer Twenty Percent Off. In Exchange for What? →](/es/stories/twenty-percent-off/)
 
 ### Si ya tengo un gran modelo, ¿qué aporta un entorno para agentes?
 
@@ -136,7 +136,7 @@ Quizá aceptes otro cliente. Quizá vuelvas al tercer capítulo de la novela que
 
 Construimos DeTars para que la elección sea tuya.
 
-[Leer Four Beats →](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · [¿Me cambio?](/es/switch/)
+[Leer Four Beats →](/es/stories/four-beats/) · [¿Me cambio?](/es/switch/)
 
 
 
@@ -144,13 +144,13 @@ Construimos DeTars para que la elección sea tuya.
 
 ### Cuatro lugares en la mesa. ¿A quién llamas y cuándo?
 
-**¿Pensando en voz alta? Llama a Chat.** «¿Acepto este trabajo?» Recupera el presupuesto del mes pasado y háblalo. Tu asistente no está contratado para halagarte; puede decirte que estás cediendo demasiado. [Twenty Percent Off. In Exchange for What?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+**¿Pensando en voz alta? Llama a Chat.** «¿Acepto este trabajo?» Recupera el presupuesto del mes pasado y háblalo. Tu asistente no está contratado para halagarte; puede decirte que estás cediendo demasiado. [Twenty Percent Off. In Exchange for What?](/es/stories/twenty-percent-off/)
 
 **¿Necesitas trabajo terminado sobre la mesa? Llama a Cowork.** «Presento esta propuesta mañana por la mañana». Entrega tus archivos al director y deja que los especialistas verifiquen las cifras, construyan el argumento y preparen un PowerPoint editable. ¿Trabajas con contratos de clientes? Echa primero un vistazo a [Privacidad automática](/es/auto-privacy/).
 
 **¿El trabajo se extiende entre proyectos y meses? Llama a tu jefe de gabinete.** «¿Qué equipos siguen trabajando con el acuerdo de la semana pasada?» Recupera el presupuesto anterior, comprueba qué versión sigue vigente y lleva la nueva fecha de entrega al calendario de producción y a las respuestas a los clientes, para que no tengas que explicar el mismo cambio tres veces. [No cobréis a la Mesa Uno](/es/ai-team/#no-cobréis-a-la-mesa-uno)
 
-**¿Todo está listo menos tú? Activa Crazy Chief.** Pone una junto a otra las cosas que has dicho en semanas distintas y te ayuda a encontrar un pequeño paso que de verdad darás hoy. [Scoot Over, Mom](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**¿Todo está listo menos tú? Activa Crazy Chief.** Pone una junto a otra las cosas que has dicho en semanas distintas y te ayuda a encontrar un pequeño paso que de verdad darás hoy. [Scoot Over, Mom](/es/stories/scoot-over-mom/)
 
 ### ¿Pueden distintos modelos comprobar el trabajo de los demás?
 
@@ -158,7 +158,7 @@ Sí, y el desacuerdo es precisamente la idea. Que un modelo asienta ante tu borr
 
 Conecta GPT, Claude y Gemini a DeTars y haz que revisen la misma propuesta de forma independiente: uno calcula el rendimiento, otro ataca tu supuesto más débil y un tercero lee como un comprador escéptico. Después, pide al director que contraste su desacuerdo más fuerte con las cifras originales y te diga qué postura se sostiene.
 
-Con el código funciona igual. Imagina que dos espectadores han comprado por algún motivo la misma butaca. Pide a Claude Code que intente reproducir la condición de carrera, a Codex que audite los pedidos y a Antigravity que recorra el proceso desde la taquilla. Una vez corregido el error, queda una pregunta humana: ¿dónde se sientan esas dos personas esta noche? [Row 7, Seat 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span>
+Con el código funciona igual. Imagina que dos espectadores han comprado por algún motivo la misma butaca. Pide a Claude Code que intente reproducir la condición de carrera, a Codex que audite los pedidos y a Antigravity que recorra el proceso desde la taquilla. Una vez corregido el error, queda una pregunta humana: ¿dónde se sientan esas dos personas esta noche? [Row 7, Seat 12](/es/stories/row-7-seat-12/)
 
 ### Diez packs especializados, hechos para cada oficio
 
@@ -176,15 +176,15 @@ Con el código funciona igual. Imagina que dos espectadores han comprado por alg
 
 **Vídeo con IA** · Empieza con una historia que merezca filmarse antes de que nadie toque una lista de planos. Una foto de una fiambrera y una familia extensa que nunca devuelve los recipientes prestados bastan para empezar una película.
 
-**Edición de vídeo** · Una carpeta de material, dos públicos completamente distintos. Para el entrenador universitario, elimina los gritos de ánimo de mamá. Para el jugador, monta una versión que no contenga nada más que a mamá. [Mute My Mom](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Edición de vídeo** · Una carpeta de material, dos públicos completamente distintos. Para el entrenador universitario, elimina los gritos de ánimo de mamá. Para el jugador, monta una versión que no contenga nada más que a mamá. [Mute My Mom](/es/stories/mute-my-mom/)
 
 ### ¿Por qué un equipo de trabajo también incluye tarot y personajes de ficción?
 
 Porque la cabeza de nadie ficha a las seis en punto. El mismo portátil que guarda un expediente de empresa a las nueve de la mañana guarda media novela a medianoche y un mensaje que has escrito y borrado tres veces para alguien a quien no ves desde hace siete años.
 
-**Destino** · Compara dos cartas natales (aunque te falte una hora), consulta una fecha importante o saca tres cartas para decidir si retomar el contacto, y vuelve semanas después a hacer una pregunta nueva sobre esa misma tirada. [The Missing Hour](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Destino** · Compara dos cartas natales (aunque te falte una hora), consulta una fecha importante o saca tres cartas para decidir si retomar el contacto, y vuelve semanas después a hacer una pregunta nueva sobre esa misma tirada. [The Missing Hour](/es/stories/the-missing-hour/)
 
-**Invocación** · Elige un personaje, una versión de su mundo y la noche exacta en que quieres conocerlo. Tú has leído la última página; él aún no la ha vivido. Puedes contarle lo que va a pasar. No tiene por qué creer ni una palabra. [Which Chapter Are You In?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Invocación** · Elige un personaje, una versión de su mundo y la noche exacta en que quieres conocerlo. Tú has leído la última página; él aún no la ha vivido. Puedes contarle lo que va a pasar. No tiene por qué creer ni una palabra. [Which Chapter Are You In?](/es/stories/which-chapter-are-you-in/)
 
 **DeTars. Un equipo de IA solo para ti.**
 

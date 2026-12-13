@@ -14,31 +14,31 @@ Les tableaux de benchmarks sont dépassés en six mois. Ce qui reste, c’est un
 
 D’abord, vous demandez au monteur de couper tout le bruit des tribunes. Puis vous revenez demander une deuxième version. Avec seulement le bruit.
 
-[Commencer par Coupez le micro de ma mère →](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+[Commencer par Coupez le micro de ma mère →](/fr/stories/mute-my-mom/)
 
 ## Votre équipe, vos histoires
 
 [Ne faites pas payer la table un](/fr/ai-team/#ne-faites-pas-payer-table-one) · Deux ans pour arriver au jour de la facturation — et les vingt-quatre dernières heures à s’assurer que neuf personnes ne paient pas un centime.
 
-[Quatre temps](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · Sept ans après la séparation du groupe, quelqu’un a réservé la salle de répétition pour mercredi.
+[Quatre temps](/fr/stories/four-beats/) · Sept ans après la séparation du groupe, quelqu’un a réservé la salle de répétition pour mercredi.
 
-[Vingt pour cent de réduction. En échange de quoi ?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span> · Un mois au ralenti. Le curseur suspendu au-dessus d’une capitulation polie. Mon assistant m’a retenu.
+[Vingt pour cent de réduction. En échange de quoi ?](/fr/stories/twenty-percent-off/) · Un mois au ralenti. Le curseur suspendu au-dessus d’une capitulation polie. Mon assistant m’a retenu.
 
-[Rang 7, siège 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span> · Le bug est corrigé. Deux personnes qui ont déjà payé ont toujours le même siège pour ce soir.
+[Rang 7, siège 12](/fr/stories/row-7-seat-12/) · Le bug est corrigé. Deux personnes qui ont déjà payé ont toujours le même siège pour ce soir.
 
-[Notre premier client payant](/stories/first-paying-customer/)<span class="ed-lang" lang="en" title="English">EN</span> · Cent entretiens simulés avec des barbiers, et quelques marches à descendre.
+[Notre premier client payant](/fr/stories/first-paying-customer/) · Cent entretiens simulés avec des barbiers, et quelques marches à descendre.
 
-[Pousse-toi, maman](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · Sa fille a une professeure de piano. Quelqu’un a enfin remarqué l’autre moitié du banc.
+[Pousse-toi, maman](/fr/stories/scoot-over-mom/) · Sa fille a une professeure de piano. Quelqu’un a enfin remarqué l’autre moitié du banc.
 
-[L’heure manquante](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span> · Un ticket de caisse plié en quatre. Deux dates de naissance au dos.
+[L’heure manquante](/fr/stories/the-missing-hour/) · Un ticket de caisse plié en quatre. Deux dates de naissance au dos.
 
-[À quel chapitre en êtes-vous ?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span> · Elizabeth Bennet a une question bien sentie pour une lectrice qui connaît toute sa vie.
+[À quel chapitre en êtes-vous ?](/fr/stories/which-chapter-are-you-in/) · Elizabeth Bennet a une question bien sentie pour une lectrice qui connaît toute sa vie.
 
-[Une lectrice pour la troisième version](/stories/reader-for-the-third-draft/)<span class="ed-lang" lang="en" title="English">EN</span> · La femme qui meurt au premier chapitre a une question sur six pages.
+[Une lectrice pour la troisième version](/fr/stories/reader-for-the-third-draft/) · La femme qui meurt au premier chapitre a une question sur six pages.
 
-[Papa appelle. C’est un bug.](/stories/dads-calling/)<span class="ed-lang" lang="en" title="English">EN</span> · Tiendrez-vous deux minutes sans l’aider à envoyer sa première facture ?
+[Papa appelle. C’est un bug.](/fr/stories/dads-calling/) · Tiendrez-vous deux minutes sans l’aider à envoyer sa première facture ?
 
-[L’année en quatre questions](/stories/year-in-four-questions/)<span class="ed-lang" lang="en" title="English">EN</span> · Je croyais interroger mon avenir. J’ai fini par lire mon année.
+[L’année en quatre questions](/fr/stories/year-in-four-questions/) · Je croyais interroger mon avenir. J’ai fini par lire mon année.
 
 ## Le tour du monde en seize histoires
 
@@ -54,7 +54,7 @@ Un gardien de but joue les remplaçants depuis onze ans.
 [Huit minutes à l’entrée de la ruelle](/zh/stories/eight-minutes/#original) · Tiếng Việt  
 Un père choisit le bon moment pour ramener sa fille à la maison.
 
-[Coupez le micro de ma mère](/stories/mute-my-mom/) · English · US  
+[Coupez le micro de ma mère](/fr/stories/mute-my-mom/) · English · US  
 Son entraîneur reçoit la version silencieuse.
 
 [Ça ne prendra qu’un instant](/es/stories/es-un-momentito/) · Español · España  

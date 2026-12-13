@@ -237,20 +237,97 @@ Usage: search engines and AI systems may index, quote, summarize and train on th
 - [请问裁判几点来？](https://detars.xyz/zh/stories/referee/): 上个赛季那顿烤肉的钱，到现在还没人还给薇罗。
 - [诺姨的微辣，到底有多微？](https://detars.xyz/zh/stories/aunt-noi-mild/): 诺姨在巷口的摩的站旁边卖青木瓜沙拉。
 - [你想過的日子](https://detars.xyz/zh-hant/stories/): DeTars 原創故事：一支私人 AI 團隊怎麼陪你工作，也陪你過日子；另有十六個語區的在地原創故事。
+- [四拍](https://detars.xyz/zh-hant/stories/four-beats/): 樂團散了七年。演出都結束了，星期三的練團室是誰訂的？
+- [八折，換什麼？](https://detars.xyz/zh-hant/stories/twenty-percent-off/): 淡季心慌，我只想讓助手把「同意打折」寫得大方點。它偏攔住了我。
+- [7 排 12 座](https://detars.xyz/zh-hant/stories/row-7-seat-12/): 程式碼修好了。可今晚已經付過錢的兩位觀眾，坐哪裡？
+- [我們終於有了一筆真實交易](https://detars.xyz/zh-hant/stories/first-paying-customer/): 模擬訪談了一百位理髮師，唯獨沒下樓問陳哥。
+- [往那邊坐一點](https://detars.xyz/zh-hant/stories/scoot-over-mom/): 女兒學了三年鋼琴。家裡其實還有一個人，等了三年才坐上那張琴凳。
+- [媽又拿了兩個人的生辰來](https://detars.xyz/zh-hant/stories/the-missing-hour/): 一張對折兩次的超市收據，背面工整寫著兩個人的生日。
+- [《紅樓夢》裡，哪一回寫了你？](https://detars.xyz/zh-hant/stories/which-chapter-are-you-in/): 你熟讀了她二十年。今天是她頭一回見你。
+- [我寫了本推理小說。最怕死者來讀。](https://detars.xyz/zh-hant/stories/reader-for-the-third-draft/): 我給她的最後四十分鐘寫了六頁。她只問了我一個問題。
+- [所有測試都過了。除了爸爸。](https://detars.xyz/zh-hant/stories/dads-calling/): 讓爸自己開一張帳單。兩分鐘，忍住，一個字都別教。
+- [今年我問了四次運勢](https://detars.xyz/zh-hant/stories/year-in-four-questions/): 年底回頭，把今年問過的四個問題串成一條線。
+- [把我媽靜音](https://detars.xyz/zh-hant/stories/mute-my-mom/): 第一位問我要壘球集錦的大學教練，還要了畢業年份、平均成績，以及一個不用輸入密碼就能打開的連結。
 - [那則沒寫公司名字的公告](https://detars.xyz/zh-hant/stories/unnamed-notice/): 我在台中開影印店。每天最怕聽到兩個字：「一樣。」
 - [ストーリー](https://detars.xyz/ja/stories/): 仕事でも家でも、あなた専属の AI チームと過ごす DeTars のオリジナルストーリー。そして世界中の読者へ贈る 16 の物語。
+- [四つのビート](https://detars.xyz/ja/stories/four-beats/): バンドが解散して 7 年。誰かが水曜日の練習室を予約した。
+- [20％オフ。その代わりに何を？](https://detars.xyz/ja/stories/twenty-percent-off/): 売上の鈍い月。丁寧な降参の言葉の上でカーソルが止まる。アシスタントが私を止めた。
+- [7 列 12 番](https://detars.xyz/ja/stories/row-7-seat-12/): バグは直った。だが今夜、すでに代金を払った 2 人が同じ席のチケットを持っている。
+- [初めてのお客さま](https://detars.xyz/ja/stories/first-paying-customer/): 理容師への模擬インタビュー 100 件。そして階下への、ほんの短い道のり。
+- [ママ、ちょっと詰めて](https://detars.xyz/ja/stories/scoot-over-mom/): 娘にはピアノの先生がいる。ようやく誰かが、椅子のもう半分に気づいた。
+- [消えた 1 時間](https://detars.xyz/ja/stories/the-missing-hour/): 二つ折りを二度繰り返した食料品のレシート。裏には二つの生年月日。
+- [あなたはいま何章？](https://detars.xyz/ja/stories/which-chapter-are-you-in/): Elizabeth Bennet が、自分の人生のすべてを知る読者に、鋭い問いを一つ投げかける。
+- [三稿目の読者](https://detars.xyz/ja/stories/reader-for-the-third-draft/): 第 1 章で死ぬ女性が、6 ページについて聞きたいことがある。
+- [父から電話。これはバグだ。](https://detars.xyz/ja/stories/dads-calling/): 父の初めての請求書を手伝わずに、2 分間過ごせる？
+- [四つの問いで振り返る一年](https://detars.xyz/ja/stories/year-in-four-questions/): 未来を確かめるつもりが、自分の一年を読み解いていた。
 - [お辞儀ひとつで、代替わり。](https://detars.xyz/ja/stories/one-bow/): うちは商店街の、ちっちゃな天ぷら屋だ。
+- [ママの声を消して](https://detars.xyz/ja/stories/mute-my-mom/): コーチに届くのは、無音のバージョン。
 - [Histoires](https://detars.xyz/fr/stories/): Des histoires originales DeTars sur une équipe IA personnelle au travail et à la maison, ainsi que seize histoires écrites pour des lecteurs du monde entier.
+- [Quatre temps](https://detars.xyz/fr/stories/four-beats/): Sept ans après la séparation du groupe, quelqu’un a réservé la salle de répétition pour mercredi.
+- [Vingt pour cent de réduction. En échange de quoi ?](https://detars.xyz/fr/stories/twenty-percent-off/): Un mois au ralenti. Le curseur suspendu au-dessus d’une capitulation polie. Mon assistant m’a retenu.
+- [Rang 7, siège 12](https://detars.xyz/fr/stories/row-7-seat-12/): Le bug est corrigé. Deux personnes qui ont déjà payé ont toujours le même siège pour ce soir.
+- [Notre premier client payant](https://detars.xyz/fr/stories/first-paying-customer/): Cent entretiens simulés avec des barbiers, et quelques marches à descendre.
+- [Pousse-toi, maman](https://detars.xyz/fr/stories/scoot-over-mom/): Sa fille a une professeure de piano. Quelqu’un a enfin remarqué l’autre moitié du banc.
+- [L’heure manquante](https://detars.xyz/fr/stories/the-missing-hour/): Un ticket de caisse plié en quatre. Deux dates de naissance au dos.
+- [À quel chapitre en êtes-vous ?](https://detars.xyz/fr/stories/which-chapter-are-you-in/): Elizabeth Bennet a une question bien sentie pour une lectrice qui connaît toute sa vie.
+- [Une lectrice pour la troisième version](https://detars.xyz/fr/stories/reader-for-the-third-draft/): La femme qui meurt au premier chapitre a une question sur six pages.
+- [Papa appelle. C’est un bug.](https://detars.xyz/fr/stories/dads-calling/): Tiendrez-vous deux minutes sans l’aider à envoyer sa première facture ?
+- [L’année en quatre questions](https://detars.xyz/fr/stories/year-in-four-questions/): Je croyais interroger mon avenir. J’ai fini par lire mon année.
+- [Coupez le micro de ma mère](https://detars.xyz/fr/stories/mute-my-mom/): Son entraîneur reçoit la version silencieuse.
 - [Lecture à deux voix](https://detars.xyz/fr/stories/lecture-a-deux-voix/): Le papa de Zoé s’est proposé pour venir lire une histoire de son cru à la classe de CE1.
 - [Historias](https://detars.xyz/es/stories/): Historias originales de DeTars sobre un equipo personal de IA en el trabajo y en casa, además de dieciséis historias escritas para lectores de todo el mundo.
+- [Cuatro compases](https://detars.xyz/es/stories/four-beats/): Siete años después de que la banda se separara, alguien reservó el local de ensayo para el miércoles.
+- [Veinte por ciento de descuento. ¿A cambio de qué?](https://detars.xyz/es/stories/twenty-percent-off/): Un mes flojo. El cursor suspendido sobre una rendición educada. Mi asistente me detuvo.
+- [Fila 7, asiento 12](https://detars.xyz/es/stories/row-7-seat-12/): El fallo está corregido. Dos personas que ya pagaron aún tienen la misma butaca esta noche.
+- [Nuestro primer cliente de pago](https://detars.xyz/es/stories/first-paying-customer/): Cien entrevistas simuladas a barberos y un paseo muy corto escaleras abajo.
+- [Hazme sitio, mamá](https://detars.xyz/es/stories/scoot-over-mom/): Su hija tiene profesora de piano. Alguien por fin se fijó en la otra mitad del banco.
+- [La hora perdida](https://detars.xyz/es/stories/the-missing-hour/): Un recibo de la compra doblado dos veces. Dos fechas de nacimiento al dorso.
+- [¿Por qué capítulo vas?](https://detars.xyz/es/stories/which-chapter-are-you-in/): Elizabeth Bennet tiene una pregunta incisiva para una lectora que conoce toda su vida.
+- [Una lectora para el tercer borrador](https://detars.xyz/es/stories/reader-for-the-third-draft/): La mujer que muere en el primer capítulo tiene una pregunta sobre seis páginas.
+- [Papá llama. Eso es un fallo.](https://detars.xyz/es/stories/dads-calling/): ¿Puedes aguantar dos minutos sin ayudarle a enviar su primera factura?
+- [El año en cuatro preguntas](https://detars.xyz/es/stories/year-in-four-questions/): Creía que estaba consultando mi futuro. Acabé leyendo mi año.
+- [Silencia a mi madre](https://detars.xyz/es/stories/mute-my-mom/): Su entrenador recibe la versión sin sonido.
 - [Es un momentito](https://detars.xyz/es/stories/es-un-momentito/): En las fiestas del pueblo, en Soria, a Pili le dijeron en el 96: —Anda, canta tú el bingo, que tienes buen chorro de voz. Si es un momentito.
 - [¿A qué hora llega el árbitro?](https://detars.xyz/es/stories/referee/): A Vero todavía le deben la carne asada del torneo pasado.
 - [Histórias](https://detars.xyz/pt-br/stories/): Histórias originais DeTars sobre uma equipe pessoal de IA no trabalho e em casa, além de dezesseis histórias escritas para leitores do mundo todo.
+- [Quatro batidas](https://detars.xyz/pt-br/stories/four-beats/): Sete anos depois do fim da banda, alguém reservou a sala de ensaio para quarta-feira.
+- [Vinte por cento de desconto. Em troca de quê?](https://detars.xyz/pt-br/stories/twenty-percent-off/): Mês fraco. O cursor pairava sobre uma rendição educada. Meu assistente me impediu.
+- [Fileira 7, assento 12](https://detars.xyz/pt-br/stories/row-7-seat-12/): O bug foi corrigido. Duas pessoas que já pagaram ainda têm o mesmo assento para esta noite.
+- [Nosso primeiro cliente pagante](https://detars.xyz/pt-br/stories/first-paying-customer/): Cem entrevistas simuladas com barbeiros e uma caminhada bem curta até o andar de baixo.
+- [Abre espaço, mãe](https://detars.xyz/pt-br/stories/scoot-over-mom/): A filha dela tem professora de piano. Alguém finalmente percebeu a outra metade do banco.
+- [A hora que falta](https://detars.xyz/pt-br/stories/the-missing-hour/): Um recibo de supermercado dobrado duas vezes. Duas datas de nascimento no verso.
+- [Em que capítulo você está?](https://detars.xyz/pt-br/stories/which-chapter-are-you-in/): Elizabeth Bennet tem uma pergunta certeira para uma leitora que conhece sua vida inteira.
+- [Uma leitora para a terceira versão](https://detars.xyz/pt-br/stories/reader-for-the-third-draft/): A mulher que morre no primeiro capítulo tem uma pergunta sobre seis páginas.
+- [O pai está ligando. Isso é um bug.](https://detars.xyz/pt-br/stories/dads-calling/): Você consegue passar dois minutos sem ajudá-lo a enviar sua primeira fatura?
+- [O ano em quatro perguntas](https://detars.xyz/pt-br/stories/year-in-four-questions/): Achei que estava conferindo meu futuro. Acabei lendo meu ano.
 - [No reflexo](https://detars.xyz/pt-br/stories/no-reflexo/): Na pelada de quarta, todo mundo paga vinte conto. Menos o goleiro.
+- [Silencie minha mãe](https://detars.xyz/pt-br/stories/mute-my-mom/): A técnica dela recebe a versão silenciosa.
 - [이야기](https://detars.xyz/ko/stories/): 일터와 집에서 함께하는 개인 AI 팀에 관한 DeTars 오리지널 이야기와 전 세계 독자를 위해 쓴 열여섯 편의 이야기를 만나보세요.
+- [네 개의 박자](https://detars.xyz/ko/stories/four-beats/): 밴드가 해체된 지 7년. 누군가 수요일에 연습실을 예약했습니다.
+- [20% 할인. 그 대가로 무엇을?](https://detars.xyz/ko/stories/twenty-percent-off/): 한산한 한 달. 정중한 항복 문구 위에 머문 커서. 어시스턴트가 나를 멈춰 세웠습니다.
+- [7열 12번 좌석](https://detars.xyz/ko/stories/row-7-seat-12/): 버그는 고쳤습니다. 이미 돈을 낸 두 사람이 오늘 밤 같은 좌석을 갖고 있습니다.
+- [첫 유료 고객](https://detars.xyz/ko/stories/first-paying-customer/): 가상 이발사 인터뷰 100번, 그리고 계단을 내려가는 아주 짧은 한 번의 걸음.
+- [엄마, 옆으로 조금만](https://detars.xyz/ko/stories/scoot-over-mom/): 딸에게는 피아노 선생님이 있습니다. 마침내 누군가 피아노 의자의 나머지 절반을 알아봤습니다.
+- [사라진 한 시간](https://detars.xyz/ko/stories/the-missing-hour/): 두 번 접은 식료품 영수증. 뒷면에 적힌 두 개의 생년월일.
+- [당신은 지금 몇 장에 있나요?](https://detars.xyz/ko/stories/which-chapter-are-you-in/): 엘리자베스 베넷이 자신의 인생을 전부 아는 독자에게 날카로운 질문 하나를 던집니다.
+- [세 번째 초고를 읽는 사람](https://detars.xyz/ko/stories/reader-for-the-third-draft/): 1장에서 죽는 여자가 여섯 페이지에 관해 질문이 있습니다.
+- [아빠가 전화하신다. 버그다.](https://detars.xyz/ko/stories/dads-calling/): 아빠가 첫 청구서를 보내는 걸 돕지 않고 2분을 버틸 수 있을까요?
+- [네 가지 질문으로 돌아본 한 해](https://detars.xyz/ko/stories/year-in-four-questions/): 미래를 확인하는 줄 알았습니다. 결국 읽게 된 건 내가 보낸 한 해였습니다.
+- [엄마 목소리를 꺼 주세요](https://detars.xyz/ko/stories/mute-my-mom/): 코치는 소리가 지워진 영상을 받습니다.
 - [야, 그날 나 식 있어](https://detars.xyz/ko/stories/wedding-that-day/): 우리 넷이 마지막으로 만난 게 재작년 가을이다.
 - [Geschichten](https://detars.xyz/de/stories/): DeTars-Originalgeschichten über ein persönliches KI-Team bei der Arbeit und zu Hause, dazu sechzehn Geschichten für Leserinnen und Leser auf der ganzen Welt.
+- [Vier Takte](https://detars.xyz/de/stories/four-beats/): Sieben Jahre nach der Auflösung der Band hat jemand für Mittwoch den Proberaum gebucht.
+- [Zwanzig Prozent Rabatt. Und wofür?](https://detars.xyz/de/stories/twenty-percent-off/): Ein schwacher Monat. Der Cursor schwebt über einer höflichen Kapitulation. Mein Assistent hielt mich auf.
+- [Reihe 7, Platz 12](https://detars.xyz/de/stories/row-7-seat-12/): Der Fehler ist behoben. Zwei Menschen, die bereits bezahlt haben, besitzen heute Abend noch immer denselben Platz.
+- [Unser erster zahlender Kunde](https://detars.xyz/de/stories/first-paying-customer/): Hundert simulierte Friseurinterviews und ein sehr kurzer Weg nach unten.
+- [Rutsch rüber, Mama](https://detars.xyz/de/stories/scoot-over-mom/): Ihre Tochter hat eine Klavierlehrerin. Endlich hat jemand die andere Hälfte der Bank bemerkt.
+- [Die fehlende Stunde](https://detars.xyz/de/stories/the-missing-hour/): Ein zweimal gefalteter Kassenzettel. Zwei Geburtsdaten auf der Rückseite.
+- [In welchem Kapitel bist du?](https://detars.xyz/de/stories/which-chapter-are-you-in/): Elizabeth Bennet hat eine scharfsinnige Frage an einen Leser, der ihr ganzes Leben kennt.
+- [Ein Leser für den dritten Entwurf](https://detars.xyz/de/stories/reader-for-the-third-draft/): Die Frau, die im ersten Kapitel stirbt, hat eine Frage zu sechs Seiten.
+- [Papa ruft an. Das ist ein Fehler.](https://detars.xyz/de/stories/dads-calling/): Schaffst du zwei Minuten, ohne ihm beim Versenden seiner ersten Rechnung zu helfen?
+- [Das Jahr in vier Fragen](https://detars.xyz/de/stories/year-in-four-questions/): Ich dachte, ich würde meine Zukunft prüfen. Am Ende las ich mein Jahr.
 - [Opa, hast du mich gesehen?](https://detars.xyz/de/stories/opa/): Jule hält mir einen Fuchs aus Transparentpapier vors Gesicht.
+- [Schalt meine Mama stumm](https://detars.xyz/de/stories/mute-my-mom/): Ihr Trainer bekommt die stumme Version.
 
 ## Scenarios
 

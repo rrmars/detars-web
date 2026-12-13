@@ -14,31 +14,31 @@ Benchmark-Tabellen sind nach sechs Monaten veraltet. Was bleibt, ist ein Nachmit
 
 Erst bittest du den Editor, den ganzen Lärm von den Rängen herauszuschneiden. Dann kommst du zurück und bittest um einen zweiten Schnitt. Nur den Lärm.
 
-[Fang mit „Schalt meine Mama stumm“ an →](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+[Fang mit „Schalt meine Mama stumm“ an →](/de/stories/mute-my-mom/)
 
 ## Dein Team, deine Geschichten
 
 [Tisch Eins zahlt nichts](/de/ai-team/#tisch-eins-zahlt-nichts) · Zwei Jahre bis zum Abrechnungstag – und die letzten vierundzwanzig Stunden damit verbracht, dafür zu sorgen, dass neun Menschen keinen Cent zahlen.
 
-[Vier Takte](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · Sieben Jahre nach der Auflösung der Band hat jemand für Mittwoch den Proberaum gebucht.
+[Vier Takte](/de/stories/four-beats/) · Sieben Jahre nach der Auflösung der Band hat jemand für Mittwoch den Proberaum gebucht.
 
-[Zwanzig Prozent Rabatt. Und wofür?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span> · Ein schwacher Monat. Der Cursor schwebt über einer höflichen Kapitulation. Mein Assistent hielt mich auf.
+[Zwanzig Prozent Rabatt. Und wofür?](/de/stories/twenty-percent-off/) · Ein schwacher Monat. Der Cursor schwebt über einer höflichen Kapitulation. Mein Assistent hielt mich auf.
 
-[Reihe 7, Platz 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span> · Der Fehler ist behoben. Zwei Menschen, die bereits bezahlt haben, besitzen heute Abend noch immer denselben Platz.
+[Reihe 7, Platz 12](/de/stories/row-7-seat-12/) · Der Fehler ist behoben. Zwei Menschen, die bereits bezahlt haben, besitzen heute Abend noch immer denselben Platz.
 
-[Unser erster zahlender Kunde](/stories/first-paying-customer/)<span class="ed-lang" lang="en" title="English">EN</span> · Hundert simulierte Friseurinterviews und ein sehr kurzer Weg nach unten.
+[Unser erster zahlender Kunde](/de/stories/first-paying-customer/) · Hundert simulierte Friseurinterviews und ein sehr kurzer Weg nach unten.
 
-[Rutsch rüber, Mama](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · Ihre Tochter hat eine Klavierlehrerin. Endlich hat jemand die andere Hälfte der Bank bemerkt.
+[Rutsch rüber, Mama](/de/stories/scoot-over-mom/) · Ihre Tochter hat eine Klavierlehrerin. Endlich hat jemand die andere Hälfte der Bank bemerkt.
 
-[Die fehlende Stunde](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span> · Ein zweimal gefalteter Kassenzettel. Zwei Geburtsdaten auf der Rückseite.
+[Die fehlende Stunde](/de/stories/the-missing-hour/) · Ein zweimal gefalteter Kassenzettel. Zwei Geburtsdaten auf der Rückseite.
 
-[In welchem Kapitel bist du?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span> · Elizabeth Bennet hat eine scharfsinnige Frage an einen Leser, der ihr ganzes Leben kennt.
+[In welchem Kapitel bist du?](/de/stories/which-chapter-are-you-in/) · Elizabeth Bennet hat eine scharfsinnige Frage an einen Leser, der ihr ganzes Leben kennt.
 
-[Ein Leser für den dritten Entwurf](/stories/reader-for-the-third-draft/)<span class="ed-lang" lang="en" title="English">EN</span> · Die Frau, die im ersten Kapitel stirbt, hat eine Frage zu sechs Seiten.
+[Ein Leser für den dritten Entwurf](/de/stories/reader-for-the-third-draft/) · Die Frau, die im ersten Kapitel stirbt, hat eine Frage zu sechs Seiten.
 
-[Papa ruft an. Das ist ein Fehler.](/stories/dads-calling/)<span class="ed-lang" lang="en" title="English">EN</span> · Schaffst du zwei Minuten, ohne ihm beim Versenden seiner ersten Rechnung zu helfen?
+[Papa ruft an. Das ist ein Fehler.](/de/stories/dads-calling/) · Schaffst du zwei Minuten, ohne ihm beim Versenden seiner ersten Rechnung zu helfen?
 
-[Das Jahr in vier Fragen](/stories/year-in-four-questions/)<span class="ed-lang" lang="en" title="English">EN</span> · Ich dachte, ich würde meine Zukunft prüfen. Am Ende las ich mein Jahr.
+[Das Jahr in vier Fragen](/de/stories/year-in-four-questions/) · Ich dachte, ich würde meine Zukunft prüfen. Am Ende las ich mein Jahr.
 
 ## In sechzehn Geschichten um die Welt
 
@@ -54,7 +54,7 @@ Ein Torwart springt seit elf Jahren ein.
 [Acht Minuten vor der Gasse](/zh/stories/eight-minutes/#original) · Tiếng Việt  
 Ein Vater wählt die richtige Stunde, um seine Tochter nach Hause zu holen.
 
-[Schalt meine Mama stumm](/stories/mute-my-mom/) · English · US  
+[Schalt meine Mama stumm](/de/stories/mute-my-mom/) · English · US  
 Ihr Trainer bekommt die stumme Version.
 
 [Das dauert nur einen Moment](/es/stories/es-un-momentito/) · Español · España  

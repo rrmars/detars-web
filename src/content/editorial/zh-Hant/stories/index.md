@@ -14,31 +14,31 @@ order: 0
 
 第一版，請 AI 把看台上的聲音全剪掉。第二版，只要看台上的聲音。
 
-[先讀《把我媽靜音》→](/zh/stories/mute-my-mom/) · [外公，你看見我了嗎？→](/zh/stories/opa/)
+[先讀《把我媽靜音》→](/zh-hant/stories/mute-my-mom/) · [外公，你看見我了嗎？→](/zh/stories/opa/)
 
 ## 你的團隊，你的故事
 
 [別收第一桌的錢](/zh-hant/ai-team/#別收第一桌的錢) · 上線收費前的最後二十四小時，他滿腦子都在忙著不收九個人的錢。
 
-[四拍](/zh/stories/four-beats/) · 樂團散了七年。演出都結束了，星期三的練團室是誰訂的？
+[四拍](/zh-hant/stories/four-beats/) · 樂團散了七年。演出都結束了，星期三的練團室是誰訂的？
 
-[八折，換什麼？](/zh/stories/twenty-percent-off/) · 淡季心慌，我只想讓助手把「同意打折」寫得大方點。它偏攔住了我。
+[八折，換什麼？](/zh-hant/stories/twenty-percent-off/) · 淡季心慌，我只想讓助手把「同意打折」寫得大方點。它偏攔住了我。
 
-[7 排 12 座](/zh/stories/row-7-seat-12/) · 程式碼修好了。可今晚已經付過錢的兩位觀眾，坐哪裡？
+[7 排 12 座](/zh-hant/stories/row-7-seat-12/) · 程式碼修好了。可今晚已經付過錢的兩位觀眾，坐哪裡？
 
-[我們終於有了一筆真實交易](/zh/stories/first-paying-customer/) · 模擬訪談了一百位理髮師，唯獨沒下樓問陳哥。
+[我們終於有了一筆真實交易](/zh-hant/stories/first-paying-customer/) · 模擬訪談了一百位理髮師，唯獨沒下樓問陳哥。
 
-[往那邊坐一點](/zh/stories/scoot-over-mom/) · 女兒學了三年鋼琴。家裡其實還有一個人，等了三年才坐上那張琴凳。
+[往那邊坐一點](/zh-hant/stories/scoot-over-mom/) · 女兒學了三年鋼琴。家裡其實還有一個人，等了三年才坐上那張琴凳。
 
-[媽又拿了兩個人的生辰來](/zh/stories/the-missing-hour/) · 一張對折兩次的超市收據，背面工整寫著兩個人的生日。
+[媽又拿了兩個人的生辰來](/zh-hant/stories/the-missing-hour/) · 一張對折兩次的超市收據，背面工整寫著兩個人的生日。
 
-[《紅樓夢》裡，哪一回寫了你？](/zh/stories/which-chapter-are-you-in/) · 你熟讀了她二十年。今天是她頭一回見你。
+[《紅樓夢》裡，哪一回寫了你？](/zh-hant/stories/which-chapter-are-you-in/) · 你熟讀了她二十年。今天是她頭一回見你。
 
-[我寫了本推理小說。最怕死者來讀。](/zh/stories/reader-for-the-third-draft/) · 我給她的最後四十分鐘寫了六頁。她只問了我一個問題。
+[我寫了本推理小說。最怕死者來讀。](/zh-hant/stories/reader-for-the-third-draft/) · 我給她的最後四十分鐘寫了六頁。她只問了我一個問題。
 
-[所有測試都過了。除了爸爸。](/zh/stories/dads-calling/) · 讓爸自己開一張帳單。兩分鐘，忍住，一個字都別教。
+[所有測試都過了。除了爸爸。](/zh-hant/stories/dads-calling/) · 讓爸自己開一張帳單。兩分鐘，忍住，一個字都別教。
 
-[今年我問了四次運勢](/zh/stories/year-in-four-questions/) · 年底回頭，把今年問過的四個問題串成一條線。
+[今年我問了四次運勢](/zh-hant/stories/year-in-four-questions/) · 年底回頭，把今年問過的四個問題串成一條線。
 
 ## 十六地，十六次打開電腦的理由
 
@@ -50,7 +50,7 @@ order: 0
 
 越南 · [巷口的八分鐘](/zh/stories/eight-minutes/) · 命運陪伴 · [Tiếng Việt](/zh/stories/eight-minutes/#original)
 
-美國 · [把我媽靜音](/zh/stories/mute-my-mom/) · Cowork × 影片剪輯 · [English · US](/stories/mute-my-mom/)
+美國 · [把我媽靜音](/zh-hant/stories/mute-my-mom/) · Cowork × 影片剪輯 · [English · US](/stories/mute-my-mom/)
 
 西班牙 · [就一小會兒](/zh/stories/es-un-momentito/) · 程式設計 · [Español · España](/es/stories/es-un-momentito/)
 

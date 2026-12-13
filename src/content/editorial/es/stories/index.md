@@ -14,31 +14,31 @@ Las tablas comparativas caducan en seis meses. Lo que permanece es una tarde que
 
 Primero le pides al editor que corte todo el ruido de las gradas. Luego vuelves y le pides un segundo montaje. Solo el ruido.
 
-[Empieza por Silencia a mi madre →](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+[Empieza por Silencia a mi madre →](/es/stories/mute-my-mom/)
 
 ## Tu equipo, tus historias
 
 [No cobréis a la Mesa Uno](/es/ai-team/#no-cobréis-a-la-mesa-uno) · Dos años hasta llegar al día de facturación y las últimas veinticuatro horas dedicadas a asegurarse de que nueve personas no paguen ni un céntimo.
 
-[Cuatro compases](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · Siete años después de que la banda se separara, alguien reservó el local de ensayo para el miércoles.
+[Cuatro compases](/es/stories/four-beats/) · Siete años después de que la banda se separara, alguien reservó el local de ensayo para el miércoles.
 
-[Veinte por ciento de descuento. ¿A cambio de qué?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span> · Un mes flojo. El cursor suspendido sobre una rendición educada. Mi asistente me detuvo.
+[Veinte por ciento de descuento. ¿A cambio de qué?](/es/stories/twenty-percent-off/) · Un mes flojo. El cursor suspendido sobre una rendición educada. Mi asistente me detuvo.
 
-[Fila 7, asiento 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span> · El fallo está corregido. Dos personas que ya pagaron aún tienen la misma butaca esta noche.
+[Fila 7, asiento 12](/es/stories/row-7-seat-12/) · El fallo está corregido. Dos personas que ya pagaron aún tienen la misma butaca esta noche.
 
-[Nuestro primer cliente de pago](/stories/first-paying-customer/)<span class="ed-lang" lang="en" title="English">EN</span> · Cien entrevistas simuladas a barberos y un paseo muy corto escaleras abajo.
+[Nuestro primer cliente de pago](/es/stories/first-paying-customer/) · Cien entrevistas simuladas a barberos y un paseo muy corto escaleras abajo.
 
-[Hazme sitio, mamá](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · Su hija tiene profesora de piano. Alguien por fin se fijó en la otra mitad del banco.
+[Hazme sitio, mamá](/es/stories/scoot-over-mom/) · Su hija tiene profesora de piano. Alguien por fin se fijó en la otra mitad del banco.
 
-[La hora perdida](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span> · Un recibo de la compra doblado dos veces. Dos fechas de nacimiento al dorso.
+[La hora perdida](/es/stories/the-missing-hour/) · Un recibo de la compra doblado dos veces. Dos fechas de nacimiento al dorso.
 
-[¿Por qué capítulo vas?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span> · Elizabeth Bennet tiene una pregunta incisiva para una lectora que conoce toda su vida.
+[¿Por qué capítulo vas?](/es/stories/which-chapter-are-you-in/) · Elizabeth Bennet tiene una pregunta incisiva para una lectora que conoce toda su vida.
 
-[Una lectora para el tercer borrador](/stories/reader-for-the-third-draft/)<span class="ed-lang" lang="en" title="English">EN</span> · La mujer que muere en el primer capítulo tiene una pregunta sobre seis páginas.
+[Una lectora para el tercer borrador](/es/stories/reader-for-the-third-draft/) · La mujer que muere en el primer capítulo tiene una pregunta sobre seis páginas.
 
-[Papá llama. Eso es un fallo.](/stories/dads-calling/)<span class="ed-lang" lang="en" title="English">EN</span> · ¿Puedes aguantar dos minutos sin ayudarle a enviar su primera factura?
+[Papá llama. Eso es un fallo.](/es/stories/dads-calling/) · ¿Puedes aguantar dos minutos sin ayudarle a enviar su primera factura?
 
-[El año en cuatro preguntas](/stories/year-in-four-questions/)<span class="ed-lang" lang="en" title="English">EN</span> · Creía que estaba consultando mi futuro. Acabé leyendo mi año.
+[El año en cuatro preguntas](/es/stories/year-in-four-questions/) · Creía que estaba consultando mi futuro. Acabé leyendo mi año.
 
 ## La vuelta al mundo en dieciséis historias
 
@@ -54,7 +54,7 @@ Un portero lleva once años cubriendo una ausencia.
 [Ocho minutos a la entrada del callejón](/zh/stories/eight-minutes/#original) · Tiếng Việt  
 Un padre elige la hora adecuada para llevar a su hija a casa.
 
-[Silencia a mi madre](/stories/mute-my-mom/) · English · US  
+[Silencia a mi madre](/es/stories/mute-my-mom/) · English · US  
 Su entrenador recibe la versión sin sonido.
 
 [Es un momentito](/es/stories/es-un-momentito/) · Español · España  

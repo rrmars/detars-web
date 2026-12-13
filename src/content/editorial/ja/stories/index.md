@@ -14,31 +14,31 @@ order: 0
 
 最初に編集者に頼むのは、観客席の声をすべて消すこと。それから、もう一本作ってと頼みます。声だけを残したものを。
 
-[「ママの声を消して」から読む →](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+[「ママの声を消して」から読む →](/ja/stories/mute-my-mom/)
 
 ## あなたのチーム、あなたの物語
 
 [1 番テーブルには請求しないで](/ja/ai-team/#テーブル-1-には請求しない) · 請求日を迎えるまで 2 年。そして最後の 24 時間は、9 人に一銭も払わせないために使った。
 
-[四つのビート](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · バンドが解散して 7 年。誰かが水曜日の練習室を予約した。
+[四つのビート](/ja/stories/four-beats/) · バンドが解散して 7 年。誰かが水曜日の練習室を予約した。
 
-[20％オフ。その代わりに何を？](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span> · 売上の鈍い月。丁寧な降参の言葉の上でカーソルが止まる。アシスタントが私を止めた。
+[20％オフ。その代わりに何を？](/ja/stories/twenty-percent-off/) · 売上の鈍い月。丁寧な降参の言葉の上でカーソルが止まる。アシスタントが私を止めた。
 
-[7 列 12 番](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span> · バグは直った。だが今夜、すでに代金を払った 2 人が同じ席のチケットを持っている。
+[7 列 12 番](/ja/stories/row-7-seat-12/) · バグは直った。だが今夜、すでに代金を払った 2 人が同じ席のチケットを持っている。
 
-[初めてのお客さま](/stories/first-paying-customer/)<span class="ed-lang" lang="en" title="English">EN</span> · 理容師への模擬インタビュー 100 件。そして階下への、ほんの短い道のり。
+[初めてのお客さま](/ja/stories/first-paying-customer/) · 理容師への模擬インタビュー 100 件。そして階下への、ほんの短い道のり。
 
-[ママ、ちょっと詰めて](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · 娘にはピアノの先生がいる。ようやく誰かが、椅子のもう半分に気づいた。
+[ママ、ちょっと詰めて](/ja/stories/scoot-over-mom/) · 娘にはピアノの先生がいる。ようやく誰かが、椅子のもう半分に気づいた。
 
-[消えた 1 時間](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span> · 二つ折りを二度繰り返した食料品のレシート。裏には二つの生年月日。
+[消えた 1 時間](/ja/stories/the-missing-hour/) · 二つ折りを二度繰り返した食料品のレシート。裏には二つの生年月日。
 
-[あなたはいま何章？](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span> · Elizabeth Bennet が、自分の人生のすべてを知る読者に、鋭い問いを一つ投げかける。
+[あなたはいま何章？](/ja/stories/which-chapter-are-you-in/) · Elizabeth Bennet が、自分の人生のすべてを知る読者に、鋭い問いを一つ投げかける。
 
-[三稿目の読者](/stories/reader-for-the-third-draft/)<span class="ed-lang" lang="en" title="English">EN</span> · 第 1 章で死ぬ女性が、6 ページについて聞きたいことがある。
+[三稿目の読者](/ja/stories/reader-for-the-third-draft/) · 第 1 章で死ぬ女性が、6 ページについて聞きたいことがある。
 
-[父から電話。これはバグだ。](/stories/dads-calling/)<span class="ed-lang" lang="en" title="English">EN</span> · 父の初めての請求書を手伝わずに、2 分間過ごせる？
+[父から電話。これはバグだ。](/ja/stories/dads-calling/) · 父の初めての請求書を手伝わずに、2 分間過ごせる？
 
-[四つの問いで振り返る一年](/stories/year-in-four-questions/)<span class="ed-lang" lang="en" title="English">EN</span> · 未来を確かめるつもりが、自分の一年を読み解いていた。
+[四つの問いで振り返る一年](/ja/stories/year-in-four-questions/) · 未来を確かめるつもりが、自分の一年を読み解いていた。
 
 ## 16 の物語で世界をめぐる
 
@@ -54,7 +54,7 @@ order: 0
 [路地の入り口で過ごす 8 分](/zh/stories/eight-minutes/#original) · Tiếng Việt  
 父は娘を家に連れ戻す、ちょうどいい時刻を選ぶ。
 
-[ママの声を消して](/stories/mute-my-mom/) · English · US  
+[ママの声を消して](/ja/stories/mute-my-mom/) · English · US  
 コーチに届くのは、無音のバージョン。
 
 [ほんのちょっとだけ](/es/stories/es-un-momentito/) · Español · España  

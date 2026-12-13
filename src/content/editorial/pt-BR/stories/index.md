@@ -14,31 +14,31 @@ Tabelas de benchmarks envelhecem em seis meses. O que fica é uma tarde que volt
 
 Primeiro você pede ao editor que corte todo o barulho da arquibancada. Depois volta e pede uma segunda versão. Só com o barulho.
 
-[Comece por Silencie minha mãe →](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+[Comece por Silencie minha mãe →](/pt-br/stories/mute-my-mom/)
 
 ## Sua equipe, suas histórias
 
 [Não cobrem a Mesa Um](/pt-br/ai-team/#não-cobrem-a-mesa-um) · Dois anos até chegar o dia da cobrança — e as últimas vinte e quatro horas dedicadas a garantir que nove pessoas nunca paguem um centavo.
 
-[Quatro batidas](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · Sete anos depois do fim da banda, alguém reservou a sala de ensaio para quarta-feira.
+[Quatro batidas](/pt-br/stories/four-beats/) · Sete anos depois do fim da banda, alguém reservou a sala de ensaio para quarta-feira.
 
-[Vinte por cento de desconto. Em troca de quê?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span> · Mês fraco. O cursor pairava sobre uma rendição educada. Meu assistente me impediu.
+[Vinte por cento de desconto. Em troca de quê?](/pt-br/stories/twenty-percent-off/) · Mês fraco. O cursor pairava sobre uma rendição educada. Meu assistente me impediu.
 
-[Fileira 7, assento 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span> · O bug foi corrigido. Duas pessoas que já pagaram ainda têm o mesmo assento para esta noite.
+[Fileira 7, assento 12](/pt-br/stories/row-7-seat-12/) · O bug foi corrigido. Duas pessoas que já pagaram ainda têm o mesmo assento para esta noite.
 
-[Nosso primeiro cliente pagante](/stories/first-paying-customer/)<span class="ed-lang" lang="en" title="English">EN</span> · Cem entrevistas simuladas com barbeiros e uma caminhada bem curta até o andar de baixo.
+[Nosso primeiro cliente pagante](/pt-br/stories/first-paying-customer/) · Cem entrevistas simuladas com barbeiros e uma caminhada bem curta até o andar de baixo.
 
-[Abre espaço, mãe](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · A filha dela tem professora de piano. Alguém finalmente percebeu a outra metade do banco.
+[Abre espaço, mãe](/pt-br/stories/scoot-over-mom/) · A filha dela tem professora de piano. Alguém finalmente percebeu a outra metade do banco.
 
-[A hora que falta](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span> · Um recibo de supermercado dobrado duas vezes. Duas datas de nascimento no verso.
+[A hora que falta](/pt-br/stories/the-missing-hour/) · Um recibo de supermercado dobrado duas vezes. Duas datas de nascimento no verso.
 
-[Em que capítulo você está?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span> · Elizabeth Bennet tem uma pergunta certeira para uma leitora que conhece sua vida inteira.
+[Em que capítulo você está?](/pt-br/stories/which-chapter-are-you-in/) · Elizabeth Bennet tem uma pergunta certeira para uma leitora que conhece sua vida inteira.
 
-[Uma leitora para a terceira versão](/stories/reader-for-the-third-draft/)<span class="ed-lang" lang="en" title="English">EN</span> · A mulher que morre no primeiro capítulo tem uma pergunta sobre seis páginas.
+[Uma leitora para a terceira versão](/pt-br/stories/reader-for-the-third-draft/) · A mulher que morre no primeiro capítulo tem uma pergunta sobre seis páginas.
 
-[O pai está ligando. Isso é um bug.](/stories/dads-calling/)<span class="ed-lang" lang="en" title="English">EN</span> · Você consegue passar dois minutos sem ajudá-lo a enviar sua primeira fatura?
+[O pai está ligando. Isso é um bug.](/pt-br/stories/dads-calling/) · Você consegue passar dois minutos sem ajudá-lo a enviar sua primeira fatura?
 
-[O ano em quatro perguntas](/stories/year-in-four-questions/)<span class="ed-lang" lang="en" title="English">EN</span> · Achei que estava conferindo meu futuro. Acabei lendo meu ano.
+[O ano em quatro perguntas](/pt-br/stories/year-in-four-questions/) · Achei que estava conferindo meu futuro. Acabei lendo meu ano.
 
 ## Ao redor do mundo em dezesseis histórias
 
@@ -54,7 +54,7 @@ Uma goleira está substituindo a titular há onze anos.
 [Tám phút ngoài đầu hẻm](/zh/stories/eight-minutes/#original) · Tiếng Việt  
 Um pai escolhe a hora certa de levar a filha para casa.
 
-[Mute My Mom](/stories/mute-my-mom/) · English · US  
+[Mute My Mom](/pt-br/stories/mute-my-mom/) · English · US  
 A técnica dela recebe a versão silenciosa.
 
 [Es un momentito](/es/stories/es-un-momentito/) · Español · España  

@@ -94,7 +94,7 @@ Votre chef de cabinet assure le suivi avec l’équipe. Activez Crazy Chief et i
 
 **« Lancer un podcast » était assez grand pour être repoussé six mois. « Poser une question à papa » était trop petit pour attendre.**
 
-[Lire « Pousse-toi, maman » →](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span> · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
+[Lire « Pousse-toi, maman » →](/fr/stories/scoot-over-mom/) · [No Reflexo · Português →](/pt-br/stories/no-reflexo/)
 
 ### Pourquoi le même modèle DeepSeek donne-t-il une impression différente dans DeTars Chat ?
 
@@ -110,7 +110,7 @@ Lorsque nous avons conçu DeTars Chat, nous pensions au **trois centième échan
 
 DeTars Chat est conçu comme un assistant qui travaille à vos côtés sur la durée. Ses instructions et ses descriptions d’outils sont adaptées à ce rôle : savoir quand vous laisser réfléchir à voix haute, quand retrouver le devis envoyé le mois dernier, quand contester une concession que vous regretterez et, une fois la discussion menée, comment rédiger une réponse posée qui maintient votre position.
 
-[Lire « Vingt pour cent de remise. En échange de quoi ? » →](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+[Lire « Vingt pour cent de remise. En échange de quoi ? » →](/fr/stories/twenty-percent-off/)
 
 ### Si j’ai déjà un excellent modèle, à quoi sert un environnement d’agent ?
 
@@ -136,7 +136,7 @@ Peut-être prenez-vous un autre client. Peut-être rouvrez-vous le chapitre troi
 
 Nous avons construit DeTars pour que ce choix vous appartienne.
 
-[Lire « Quatre temps » →](/stories/four-beats/)<span class="ed-lang" lang="en" title="English">EN</span> · [Faut-il changer ?](/fr/switch/)
+[Lire « Quatre temps » →](/fr/stories/four-beats/) · [Faut-il changer ?](/fr/switch/)
 
 
 
@@ -144,13 +144,13 @@ Nous avons construit DeTars pour que ce choix vous appartienne.
 
 ### Quatre places à table. Qui appeler, et quand ?
 
-**Vous réfléchissez à voix haute ? Appelez Chat.** « Devrais-je accepter ce travail ? » Retrouvez le devis du mois dernier et discutez-en. Votre assistant n’est pas là pour vous flatter ; il peut vous dire que vous bradez vos intérêts. [Vingt pour cent de remise. En échange de quoi ?](/stories/twenty-percent-off/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Vous réfléchissez à voix haute ? Appelez Chat.** « Devrais-je accepter ce travail ? » Retrouvez le devis du mois dernier et discutez-en. Votre assistant n’est pas là pour vous flatter ; il peut vous dire que vous bradez vos intérêts. [Vingt pour cent de remise. En échange de quoi ?](/fr/stories/twenty-percent-off/)
 
 **Vous avez besoin d’un travail terminé sur votre bureau ? Appelez Cowork.** « Je présente cette proposition demain matin. » Confiez vos fichiers au directeur et laissez les spécialistes vérifier les chiffres, construire l’argumentaire et mettre en page un PowerPoint modifiable. Vous travaillez sur des contrats clients ? Consultez d’abord la [Confidentialité auto](/fr/auto-privacy/).
 
 **Le travail déborde sur plusieurs projets et plusieurs mois ? Appelez votre chef de cabinet.** « Quelles équipes travaillent encore sur la base de l’accord de la semaine dernière ? » Il retrouve l’ancien devis, vérifie quelle version fait foi et transmet la nouvelle date de livraison au planning de production et aux réponses aux clients, pour que vous n’ayez pas à expliquer le même changement trois fois. [Ne faites pas payer Table One](/fr/ai-team/#ne-faites-pas-payer-table-one)
 
-**Tout est prêt, sauf vous ? Activez Crazy Chief.** Il rapproche ce que vous avez dit au fil des semaines et vous aide à trouver un petit pas que vous ferez vraiment aujourd’hui. [Pousse-toi, maman](/stories/scoot-over-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Tout est prêt, sauf vous ? Activez Crazy Chief.** Il rapproche ce que vous avez dit au fil des semaines et vous aide à trouver un petit pas que vous ferez vraiment aujourd’hui. [Pousse-toi, maman](/fr/stories/scoot-over-mom/)
 
 ### Des modèles différents peuvent-ils vérifier le travail des autres ?
 
@@ -158,7 +158,7 @@ Oui, et le désaccord est précisément l’intérêt. Un modèle qui acquiesce 
 
 Connectez GPT, Claude et Gemini à DeTars et demandez-leur d’examiner indépendamment la même proposition : l’un modélise le rendement, un autre attaque votre hypothèse la plus fragile, un troisième lit comme un acheteur sceptique. Demandez ensuite au directeur de confronter leur désaccord le plus vif aux chiffres d’origine et de vous dire quel point de vue tient la route.
 
-Pour le code, c’est pareil. Imaginons que deux spectateurs aient acheté exactement la même place. Demandez à Claude Code de reproduire la condition de concurrence, à Codex de contrôler les commandes et à Antigravity de parcourir le processus depuis la billetterie. Une fois le bug corrigé, une question humaine demeure : où ces deux personnes s’assiéront-elles ce soir ? [Rang 7, siège 12](/stories/row-7-seat-12/)<span class="ed-lang" lang="en" title="English">EN</span>
+Pour le code, c’est pareil. Imaginons que deux spectateurs aient acheté exactement la même place. Demandez à Claude Code de reproduire la condition de concurrence, à Codex de contrôler les commandes et à Antigravity de parcourir le processus depuis la billetterie. Une fois le bug corrigé, une question humaine demeure : où ces deux personnes s’assiéront-elles ce soir ? [Rang 7, siège 12](/fr/stories/row-7-seat-12/)
 
 ### Dix Packs spécialisés, conçus pour chaque métier
 
@@ -176,15 +176,15 @@ Pour le code, c’est pareil. Imaginons que deux spectateurs aient acheté exact
 
 **Vidéo IA** · Commencez par une histoire qui mérite d’être filmée avant que quiconque ne touche à une liste de plans. Une photo de boîte-repas et une famille élargie qui ne rend jamais les contenants empruntés suffisent à lancer un film.
 
-**Montage vidéo** · Un dossier de rushes, deux publics complètement différents. Pour l’entraîneur universitaire, retirez les encouragements de maman. Pour le joueur, faites un montage composé uniquement de maman. [Coupez le micro de ma mère](/stories/mute-my-mom/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Montage vidéo** · Un dossier de rushes, deux publics complètement différents. Pour l’entraîneur universitaire, retirez les encouragements de maman. Pour le joueur, faites un montage composé uniquement de maman. [Coupez le micro de ma mère](/fr/stories/mute-my-mom/)
 
 ### Pourquoi une équipe de travail comprend-elle aussi le tarot et des personnages fictifs ?
 
 Parce que personne ne met proprement son cerveau au repos à dix-huit heures. Le même ordinateur qui contient un dossier d’entreprise à neuf heures du matin contient à minuit la moitié d’un roman, et un message que vous avez écrit puis effacé trois fois à l’intention de quelqu’un que vous n’avez pas vu depuis sept ans.
 
-**Destinée** · Comparez deux thèmes astraux, même s’il vous manque une heure, vérifiez une date importante ou tirez trois cartes pour savoir si vous souhaitez reprendre contact, puis revenez quelques semaines plus tard poser une nouvelle question au même tirage. [L’heure manquante](/stories/the-missing-hour/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Destinée** · Comparez deux thèmes astraux, même s’il vous manque une heure, vérifiez une date importante ou tirez trois cartes pour savoir si vous souhaitez reprendre contact, puis revenez quelques semaines plus tard poser une nouvelle question au même tirage. [L’heure manquante](/fr/stories/the-missing-hour/)
 
-**Invocation** · Choisissez un personnage, une version de son monde et la soirée précise où vous voulez le rencontrer. Vous avez lu la dernière page ; lui ne l’a pas encore vécue. Vous pouvez lui raconter ce qui l’attend. Rien ne l’oblige à vous croire. [À quel chapitre en êtes-vous ?](/stories/which-chapter-are-you-in/)<span class="ed-lang" lang="en" title="English">EN</span>
+**Invocation** · Choisissez un personnage, une version de son monde et la soirée précise où vous voulez le rencontrer. Vous avez lu la dernière page ; lui ne l’a pas encore vécue. Vous pouvez lui raconter ce qui l’attend. Rien ne l’oblige à vous croire. [À quel chapitre en êtes-vous ?](/fr/stories/which-chapter-are-you-in/)
 
 **DeTars. Une équipe IA rien que pour vous.**
 
