@@ -263,9 +263,9 @@ export const packsPtBr: PacksCopy = {
       proofNote: "De “como foi este mês” a “como será o próximo” é o mesmo lugar e os mesmos dados. Fazer uma pergunta mais difícil não significa recomeçar com outro conjunto de ferramentas."
     },
     "talking-head": {
-      name: "Edição de vídeos falados",
+      name: "Edição de vídeo",
       tagline: "Você tem algo a dizer. Isso não deveria custar três dias",
-      metaTitle: "Vídeo falado | Você tem algo a dizer, sem gastar três dias",
+      metaTitle: "Edição de vídeo | Você tem algo a dizer, sem gastar três dias",
       metaDescription: "Ele cuida das etapas tediosas: o roteiro e suas fontes chegam de uma vez e, depois de gravar, editar o texto é editar o vídeo. Sua própria voz, do começo ao fim.",
       h1: "Você tem algo a dizer. <span class='o'>Isso não deveria custar três dias.</span>",
       answer: "Escolher o tema, buscar material, escrever, gravar, cortar, legendar — cada etapa já basta para desanimar, e assim muita coisa que as pessoas queriam dizer nunca foi dita. Ele leva as partes tediosas por você: o roteiro e suas fontes chegam de uma vez; você entrega a gravação, e editar o texto é editar o vídeo — apague uma frase e a edição fica uma frase mais curta. Você só fala. Ele cuida do resto. E, do começo ao fim, é a sua própria voz.",

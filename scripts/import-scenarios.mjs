@@ -7,6 +7,7 @@ import { spawnSync } from 'node:child_process';
 import YAML from 'yaml';
 import { mapDomains, readJson } from './scenarios/domains.mjs';
 import { parseArticle, transformBody, sanitize, labels, siteLocales, scenarioPath } from './scenarios/content.mjs';
+import { llmsHeader, scenariosMarker } from './llms-header.mjs';
 
 // SCENARIOS_SITE_ROOT lets the regression tests import into a scratch site; normal runs write into this repository.
 const root = process.env.SCENARIOS_SITE_ROOT ? path.resolve(process.env.SCENARIOS_SITE_ROOT) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -122,7 +123,6 @@ audit.counts = { guides: slugs.length, en: pages.filter(p => p.locale === 'en').
 const otherLocales = Object.fromEntries(siteLocales.filter(locale => locale !== 'en' && locale !== 'zh').map(locale => [locale, pages.filter(p => p.locale === locale).length]).filter(([, n]) => n));
 if (Object.keys(otherLocales).length) audit.counts.otherLocales = otherLocales;
 write('docs/scenarios-attachment-audit.json', json(audit));
-const sections = [['/', 'DeTars — AI coworkers that finish the work'], ['/how-it-works/', 'How DeTars works'], ['/reliable/', 'Reliability and verification'], ['/packs/', 'Reusable task packs'], ['/scenarios/', 'Practical scenarios and decision guides'], ['/research/', 'Research'], ['/download/', 'Download DeTars'], ['/faq/', 'Frequently asked questions']];
-const llms = '# DeTars\n\n> AI coworkers for practical, verified work.\n\n## Main sections\n\n' + sections.map(([url, title]) => `- [${title}](https://detars.xyz${url})`).join('\n') + '\n\n## Scenarios\n\n' + pages.map(p => `- [${p.title.replace(/[\[\]\n]/g, '')}](https://detars.xyz${scenarioPath(p.locale, p.slug)}): ${p.description.replace(/\s+/g, ' ')}`).join('\n') + '\n';
+const llms = llmsHeader(root) + scenariosMarker.slice(1) + '\n' + pages.map(p => `- [${p.title.replace(/[\[\]\n]/g, '')}](https://detars.xyz${scenarioPath(p.locale, p.slug)}): ${p.description.replace(/\s+/g, ' ')}`).join('\n') + '\n';
 write('public/llms.txt', llms);
 console.log(JSON.stringify(audit.counts));

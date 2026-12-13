@@ -298,9 +298,9 @@ export const packsZh: PacksCopy = {
     },
 
     "content-research": {
-      name: "深度内容调研",
+      name: "内容调研",
       tagline: "你想弄明白一件事,搜出来全是互相抄的",
-      metaTitle: "深度内容调研 | 你想弄明白一件事,搜出来的全是互相抄的",
+      metaTitle: "内容调研 | 你想弄明白一件事,搜出来的全是互相抄的",
       metaDescription:
         "没人写过稿的圆桌、两小时的播客、项目真正的源代码——它都扒下来听写成文字。你拿到的是一句别人从没写下来过的话,而且点得开出处。",
       h1: "你想弄明白一件事。<span class='o'>搜出来的全是互相抄的。</span>",
@@ -482,9 +482,9 @@ export const packsZh: PacksCopy = {
     },
 
     "talking-head": {
-      name: "口播剪辑",
+      name: "视频剪辑",
       tagline: "你有话想说,不该为此花掉三天",
-      metaTitle: "口播剪辑 | 你有话想说,不该为此花掉三天",
+      metaTitle: "视频剪辑 | 你有话想说,不该为此花掉三天",
       metaDescription:
         "繁琐的那几步它替你扛了:稿子和出处一步接过来;你录完往里一丢,改文字就是在剪片。从头到尾是你自己的声音。",
       h1: "你有话想说。<span class='o'>不该为此花掉三天。</span>",

@@ -1,0 +1,12 @@
+---
+import EditorialRoute from "@/components/EditorialRoute.astro";
+import { englishPaths, type EditorialEntry } from "@/lib/editorial";
+
+export async function getStaticPaths() {
+  return englishPaths("stories");
+}
+
+const { entry } = Astro.props as { entry: EditorialEntry };
+---
+
+<EditorialRoute entry={entry} />

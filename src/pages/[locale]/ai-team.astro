@@ -1,0 +1,12 @@
+---
+import EditorialRoute from "@/components/EditorialRoute.astro";
+import { localizedPaths, type EditorialEntry } from "@/lib/editorial";
+
+export async function getStaticPaths() {
+  return localizedPaths("ai-team", true);
+}
+
+const { entry } = Astro.props as { entry: EditorialEntry };
+---
+
+<EditorialRoute entry={entry} />

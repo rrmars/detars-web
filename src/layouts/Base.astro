@@ -112,7 +112,8 @@ const baseLd = [
       <>
         <link rel="canonical" href={canonicalUrl} />
         {alternates.map((a) => <link rel="alternate" hreflang={a.hrefLang} href={a.href} />)}
-        <link rel="alternate" hreflang="x-default" href={pageUrl("en")} />
+        {/* x-default names a page that exists, the same one from every page of the group: English when there is one. */}
+        <link rel="alternate" hreflang="x-default" href={pageUrl(alternateLocales.includes("en") ? "en" : (alternateLocales[0] ?? canonicalLocale))} />
       </>
     )}
 

@@ -52,7 +52,7 @@ export const homeZhHant: HomeCopy = {
     },
     {
       av: "🔍",
-      pack: "深度內容調研",
+      pack: "內容調研",
       via: "Telegram",
       meta: "pack: research · 每個判斷附出處",
       input: "聽朋友說 Anthropic 要上市，想分析一下 AI 泡沫",
@@ -130,14 +130,14 @@ export const homeZhHant: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "口播剪輯",
+      pack: "影片剪輯",
       via: "LINE",
       meta: "pack: talking-head · 保留你的原聲",
       input: "在外面拍了段口播，主要講成本變化",
       work: "壓縮重複 · 修字幕 · 做數據卡",
       result: "✓ 完整預覽已出：原聲保留，關鍵數字做成了數據卡",
       story: "你有話想說，不該為了剪輯耗掉三天。<b>它整理敘事、修字幕、配圖表</b>，你只要指出「這裡停頓太長」「這句是重點」。",
-      link: { href: "/zh-hant/packs/talking-head", label: "看看口播剪輯 →" }
+      link: { href: "/zh-hant/packs/talking-head", label: "看看影片剪輯 →" }
     }
   ],
   phoneFoot: "同一個母題:輸入 → 後台長跑 → 主動回來",

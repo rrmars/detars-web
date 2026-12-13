@@ -292,9 +292,9 @@ export const packsZhHant: PacksCopy = {
     },
 
     "content-research": {
-      name: "深度內容調研",
+      name: "內容調研",
       tagline: "你想弄明白一件事,搜出來全是互相抄的",
-      metaTitle: "深度內容調研 | 你想弄明白一件事,搜出來的全是互相抄的",
+      metaTitle: "內容調研 | 你想弄明白一件事,搜出來的全是互相抄的",
       metaDescription:
         "沒人寫過稿的圓桌、兩小時的 Podcast、專案真正的原始碼——它都扒下來聽打成文字。你拿到的是一句別人從沒寫下來過的話,而且點得開出處。",
       h1: "你想弄明白一件事。<span class='o'>搜出來的全是互相抄的。</span>",
@@ -476,9 +476,9 @@ export const packsZhHant: PacksCopy = {
     },
 
     "talking-head": {
-      name: "口播剪輯",
+      name: "影片剪輯",
       tagline: "你有話想說,不該為此花掉三天",
-      metaTitle: "口播剪輯 | 你有話想說,不該為此花掉三天",
+      metaTitle: "影片剪輯 | 你有話想說,不該為此花掉三天",
       metaDescription:
         "繁瑣的那幾步它替你扛了:稿子和出處一步接過來;你錄完往裡一丟,改文字就是在剪片。從頭到尾是你自己的聲音。",
       h1: "你有話想說。<span class='o'>不該為此花掉三天。</span>",

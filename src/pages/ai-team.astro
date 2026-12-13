@@ -1,0 +1,8 @@
+---
+import EditorialRoute from "@/components/EditorialRoute.astro";
+import { getEditorial } from "@/lib/editorial";
+
+const [entry] = (await getEditorial("ai-team", "en")).filter((e) => e.data.slug === "index");
+---
+
+<EditorialRoute entry={entry} />

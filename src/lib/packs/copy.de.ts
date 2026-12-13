@@ -284,9 +284,9 @@ export const packsDe: PacksCopy = {
       proofNote: "Von ‚Wie war dieser Monat?‘ zu ‚Wie wird der nächste?‘ bleibst du am selben Ort und bei denselben Daten. Eine schwierigere Frage heißt nicht, mit anderen Tools neu anzufangen."
     },
     "talking-head": {
-      name: "Sprechvideo-Schnitt",
+      name: "Videoschnitt",
       tagline: "Du hast etwas zu sagen. Das sollte dich nicht drei Tage kosten",
-      metaTitle: "Sprechvideo | Etwas zu sagen – ohne drei Tage Arbeit",
+      metaTitle: "Videoschnitt | Etwas zu sagen – ohne drei Tage Arbeit",
       metaDescription: "Es übernimmt die mühsamen Schritte: Skript und Quellen kommen gemeinsam, und nach der Aufnahme bedeutet Text bearbeiten auch Video bearbeiten. Deine eigene Stimme, von Anfang bis Ende.",
       h1: "Du hast etwas zu sagen. <span class='o'>Das sollte dich nicht drei Tage kosten.</span>",
       answer: "Thema wählen, Material suchen, schreiben, aufnehmen, schneiden, untertiteln — jeder Schritt kann einen schon abschrecken. So blieb vieles ungesagt, das Menschen sagen wollten. Es übernimmt die mühsamen Schritte: Skript und Quellen kommen gemeinsam; du wirfst deine Aufnahme hinein, und den Text bearbeiten heißt das Video bearbeiten — ein Satz weniger im Text, ein Satz weniger im Schnitt. Du redest einfach. Es erledigt den Rest. Und von Anfang bis Ende bleibt es deine eigene Stimme.",

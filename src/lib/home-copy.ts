@@ -26,6 +26,9 @@ export type Scenario = {
 export type FutureViz = { device: string; privacy: string; local: string; cloud: string; wire: string };
 export type Scene = { idx: string; h3: string; story: string; head: string; lab: string; body: string[]; foot: string };
 
+/** Entry cards to the editorial sections; only locales that have those pages set it. */
+export type HomeGuides = { kicker: string; h2: string; cards: { href: string; title: string; body: string }[] };
+
 export type HomeCopy = {
   metaTitle: string;
   metaDescription: string;
@@ -57,14 +60,15 @@ export type HomeCopy = {
   closeP: string;
   closePrimary: string;
   closeSecondary: string;
+  guides?: HomeGuides;
 };
 
 const en: HomeCopy = {
-  metaTitle: "DeTars | AI for everyone? This one’s for you.",
-  metaDescription: "A whole AI team, working for one person: you. A chief of staff, an assistant, a director and a filmmaker — every one of them on your side.",
+  metaTitle: "DeTars | An AI team for the work you do. And the life you do it for.",
+  metaDescription: "DeTars puts a personal AI team on your computer: a director sees each task through to finished work, and a Chief of Staff keeps your projects from contradicting each other.",
   heroEyebrow: "Your personal AI team",
-  heroH1: "AI for everyone?<br><span class='grad'>This one’s for you.</span>",
-  heroSub: "A whole AI team, working for one person: you.<br>A chief of staff to coordinate, an assistant to talk to, a director to run your day-to-day work, a filmmaker for your videos — every one of them wants you to succeed, and to be happy.",
+  heroH1: "An AI team for the work you do.<br><span class='grad'>And the life you do it for.</span>",
+  heroSub: "A tool speeds up the turn in front of you. A team holds the whole week together.<br>DeTars puts a personal AI team on your computer: a director sees each task through to finished work, while your Chief of Staff tracks down past decisions, pushes back on new plans and keeps separate projects from contradicting each other. What you do with the afternoon you get back is up to you.",
   heroPrimary: "Start with a goal →",
   heroSecondary: "See it work for you",
   futureKicker: "The future we’re building",
@@ -111,7 +115,7 @@ const en: HomeCopy = {
     },
     {
       av: "🔍",
-      pack: "Research",
+      pack: "Content Research",
       via: "WhatsApp",
       meta: "pack: research · every claim sourced",
       input: "A friend says Anthropic is going public. Is AI a bubble?",
@@ -133,7 +137,7 @@ const en: HomeCopy = {
     },
     {
       av: "✷",
-      pack: "Destiny",
+      pack: "Destiny Companion",
       via: "DeTars",
       meta: "pack: destiny · the observatory",
       input: "I'm torn about switching jobs. Draw three cards for me?",
@@ -189,14 +193,14 @@ const en: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "Talking Head",
+      pack: "Video Editor",
       via: "Feishu",
       meta: "pack: talking-head · your real voice kept",
       input: "Filmed a talking-head clip on the go — it's about cost changes",
       work: "cutting repetition · fixing subtitles · building data cards",
       result: "✓ Full preview ready, your voice kept, key numbers turned into data cards",
       story: "You have something to say; you shouldn't lose three days to editing. <b>It restructures the story, fixes subtitles, adds charts</b> — you just point: “this pause is too long,” “this line matters.”",
-      link: { href: "/packs/talking-head", label: "See Talking Head →" }
+      link: { href: "/packs/talking-head", label: "See Video Editor →" }
     }
   ],
   phoneFoot: "One motif: input → runs in background → comes back",
@@ -300,15 +304,25 @@ const en: HomeCopy = {
   closeH2: "DeTars is your permanent third-party terminal.<br><span class='grad'>AI on your side.</span>",
   closeP: "Helping you get things done—and live better.<br>A personal AI team that works in the background, takes direction through the chat apps you use, and follows up with you.",
   closePrimary: "Own it on your machine →",
-  closeSecondary: "See real scenarios"
+  closeSecondary: "See real scenarios",
+  guides: {
+    kicker: "Before you switch",
+    h2: "Keep any AI that gets you there in one turn.<br><span class='grad'>Switch the day you become the project manager.</span>",
+    cards: [
+      { href: "/ai-team/", title: "Why an AI team", body: "One AI helps you finish this turn. A team remembers the promise you made a hundred tasks ago." },
+      { href: "/switch/", title: "Should I switch?", body: "Seventeen honest answers on when ChatGPT, Claude, OpenClaw, Hermes or your slide tool is enough, and when DeTars is worth it." },
+      { href: "/auto-privacy/", title: "Auto Privacy", body: "Hide the names. Keep the story straight. Let AI compare two contracts without a decoder ring." },
+      { href: "/stories/", title: "Stories", body: "First you ask the editor to cut all the noise from the stands. Then you ask for a second cut. Just the noise." }
+    ]
+  }
 };
 
 const zh: HomeCopy = {
-  metaTitle: "DeTars | AI 可以服务所有人。 这个，是为你的。",
-  metaDescription: "一整支 AI 团队，只为你一个人。幕僚长、助手、总监、导演，每一位都盼你成事，也盼你过得好。",
+  metaTitle: "DeTars | 为你想做成的事，也为你想过的日子。",
+  metaDescription: "DeTars 在你的电脑上配齐一支私人 AI 团队：每项任务有总监带队交出成品，跨项目有幕僚长翻回旧决定、补上不同工位之间的落差。",
   heroEyebrow: "你的私人 AI 团队",
-  heroH1: "AI 可以服务所有人。<br><span class='grad'>这个，是为你的。</span>",
-  heroSub: "一整支 AI 团队，只为你一个人。<br>幕僚长替你统筹，助手陪你聊，总监推进日常，导演拍你的片——每一位都盼你成事，也盼你过得好。",
+  heroH1: "为你<span class='nw'>想做成的事，</span><br><span class='grad'>也为你<span class='nw'>想过的日子。</span></span>",
+  heroSub: "工具帮你把眼前的活做快，团队帮你把整摊事接住。<br>DeTars 在你的电脑上配齐一支私人 AI 团队：每项任务有总监带队交出成品，跨项目有幕僚长替你翻回旧决定、追问新方案、补上不同工位之间的落差。至于省下来的那个下午，归你自己。",
   heroPrimary: "从一个目标开始 →",
   heroSecondary: "看它怎么陪你做事",
   futureKicker: "我们正在创造的未来",
@@ -433,14 +447,14 @@ const zh: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "口播剪辑",
+      pack: "视频剪辑",
       via: "飞书",
       meta: "pack: talking-head · 保留你的原声",
       input: "在外面拍了段口播，主要讲成本变化",
       work: "压缩重复 · 修字幕 · 做数据卡",
       result: "✓ 完整预览已出：原声保留，关键数字做成了数据卡",
       story: "你有话想说，不该为剪辑花掉三天。<b>它整理讲述、修字幕、配图表</b>，你只要指出“这里停顿太长”“这句是重点”。",
-      link: { href: "/zh/packs/talking-head", label: "看看口播剪辑 →" }
+      link: { href: "/zh/packs/talking-head", label: "看看视频剪辑 →" }
     }
   ],
   phoneFoot: "同一个母题:输入 → 后台长跑 → 主动回来",
@@ -544,7 +558,17 @@ const zh: HomeCopy = {
   closeH2: "DeTars 是永久的第三方终端伙伴。<br><span class='grad'>站在你这边的 AI。</span>",
   closeP: "帮你把事做成，也把日子过好。<br>一支为你服务的私人 AI 团队：在后台推进工作，通过你常用的聊天应用接受指令，并主动跟进。",
   closePrimary: "在你的电脑上拥有它 →",
-  closeSecondary: "看真实场景"
+  closeSecondary: "看真实场景",
+  guides: {
+    kicker: "换之前先看看",
+    h2: "一句话就能搞定的活，顺手的 AI 留着就行。<br><span class='grad'>哪天你成了几个 AI 之间的传话筒，再换一支团队。</span>",
+    cards: [
+      { href: "/zh/ai-team/", title: "为什么是一支团队", body: "单个 AI 帮你过这一关。一支团队，记得你一百个任务以前答应过谁。" },
+      { href: "/zh/switch/", title: "要不要换？", body: "17 个问题，讲清 ChatGPT、Claude、OpenClaw、Hermes、PPT 工具什么时候够用，什么时候值得换到 DeTars。" },
+      { href: "/zh/auto-privacy/", title: "自动隐私", body: "把名字遮住，把账算清。让 AI 核对合同，不用再翻自己编的密码本。" },
+      { href: "/zh/stories/", title: "你想过的日子", body: "第一版，请 AI 把看台上的声音全剪掉。第二版，只要看台上的声音。" }
+    ]
+  }
 };
 
 export const homeCopy: Record<Locale, HomeCopy> = { en, zh, "zh-Hant": homeZhHant, ja: homeJa, fr: homeFr, es: homeEs, ko: homeKo, "pt-BR": homePtBr, de: homeDe };

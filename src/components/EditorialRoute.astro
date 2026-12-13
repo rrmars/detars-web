@@ -1,0 +1,183 @@
+---
+// One editorial page (AI team, Should I switch, Auto Privacy, Stories) wrapped in the site layout.
+import Base from "@/layouts/Base.astro";
+import {
+  editorialHref,
+  editorialLabels,
+  editorialLocales,
+  editorialRoute,
+  factsBody,
+  getEditorial,
+  storiesIndexLocale,
+  type EditorialEntry
+} from "@/lib/editorial";
+import { localeLabels, toAbsoluteUrl, withLocale, type Locale } from "@/lib/site";
+import { render } from "astro:content";
+
+type Props = { entry: EditorialEntry };
+const { entry } = Astro.props;
+const d = entry.data;
+const locale = d.locale as Locale;
+const L = editorialLabels[locale];
+const route = editorialRoute(d.section, d.slug);
+const pageLocales = await editorialLocales(d.section, d.slug);
+const { Content } = await render(entry);
+const isIndex = d.slug === "index";
+const mainLocale = locale === "en" || locale === "zh";
+
+const plain = (md: string) =>
+  md
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/[*_`>#|]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+// Should I switch: grouped question list on the index, sibling questions on a detail page.
+const questions = d.section === "switch" ? (await getEditorial("switch", locale)).filter((e) => e.data.slug !== "index") : [];
+const groups = [...new Map(questions.map((q) => [q.data.group!, { id: q.data.group!, title: q.data.groupTitle!, items: [] as EditorialEntry[] }])).values()];
+for (const q of questions) groups.find((g) => g.id === q.data.group)!.items.push(q);
+const siblings = !isIndex ? questions.filter((q) => q.data.group === d.group && q.data.slug !== d.slug) : [];
+
+const kicker =
+  d.section === "stories" ? L.storyKicker : d.section === "switch" && !isIndex ? (d.groupTitle ?? L.guideKicker) : undefined;
+const otherLanguages = d.section === "stories" && !isIndex ? pageLocales.filter((l) => l !== locale) : [];
+
+const jsonLd: Record<string, unknown>[] = [];
+if (d.section === "switch" && isIndex) {
+  jsonLd.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: questions.map((q) => ({ "@type": "Question", name: q.data.title, acceptedAnswer: { "@type": "Answer", text: q.data.description } }))
+  });
+} else if (d.section === "switch") {
+  jsonLd.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [{ "@type": "Question", name: d.title, acceptedAnswer: { "@type": "Answer", text: plain(entry.body ?? "").slice(0, 1600) } }]
+  });
+} else {
+  jsonLd.push({
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: d.title,
+    description: d.description,
+    inLanguage: locale,
+    url: toAbsoluteUrl(editorialHref(locale, d.section, d.slug)),
+    author: { "@type": "Organization", name: "DeTars" },
+    publisher: { "@type": "Organization", name: "DeTars" }
+  });
+}
+---
+
+<Base
+  locale={locale}
+  route={route}
+  title={d.seoTitle}
+  description={d.description}
+  jsonLd={jsonLd}
+  alternateLocales={pageLocales}
+  languageLocales={pageLocales}
+  ogType="article"
+>
+  <article class="editorial shell" data-section={d.section}>
+    <header class="ed-head">
+      {kicker && <span class="kicker">{kicker}</span>}
+      <h1>{d.title}</h1>
+      {d.meta && <p class="ed-meta">{d.meta}</p>}
+    </header>
+
+    <div class="prose ed-body">
+      <Content />
+    </div>
+
+    {d.section === "switch" && isIndex && (
+      <nav class="ed-groups" aria-label={d.title}>
+        {groups.map((g) => (
+          <section>
+            <h2 id={g.id}>{g.title}</h2>
+            <ul>
+              {g.items.map((q) => (
+                <li><a href={editorialHref(locale, "switch", q.data.slug)}>{q.data.title}</a></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </nav>
+    )}
+
+    {siblings.length > 0 && (
+      <nav class="ed-related" aria-label={L.moreInGroup}>
+        <p class="lab">{L.moreInGroup}</p>
+        <ul>
+          {siblings.map((q) => (<li><a href={editorialHref(locale, "switch", q.data.slug)}>{q.data.title}</a></li>))}
+        </ul>
+        <a class="more" href={editorialHref(locale, "switch")}>{L.allQuestions} →</a>
+      </nav>
+    )}
+
+    {d.section === "stories" && !isIndex && (
+      <nav class="ed-related" aria-label={L.moreStories}>
+        <p class="lab">{L.originalStory}</p>
+        {otherLanguages.length > 0 && (
+          <p class="langs">
+            {L.alsoIn}:
+            {otherLanguages.map((l) => (<a href={editorialHref(l, "stories", d.slug)} hreflang={l}>{localeLabels[l]}</a>))}
+          </p>
+        )}
+        <a class="more" href={editorialHref(storiesIndexLocale(locale), "stories")}>{L.moreStories} →</a>
+      </nav>
+    )}
+
+    {mainLocale && (
+      <aside class="ed-facts">
+        <p class="lab">{L.facts}</p>
+        <p>{factsBody(locale as "en" | "zh")}</p>
+        <p class="links">
+          <a class="btn-primary" href={`${withLocale(locale, "/download")}/`}>{L.download}</a>
+          <a href={`${withLocale(locale, "/pricing")}/`}>{L.pricing}</a>
+          <a href={`${withLocale(locale, "/faq")}/`}>{L.faq}</a>
+          {d.section !== "switch" && <a href={editorialHref(locale, "switch")}>{L.switchIndex}</a>}
+        </p>
+      </aside>
+    )}
+  </article>
+</Base>
+
+<style>
+  .editorial { max-width: 780px; padding-bottom: 40px; }
+  .ed-head { padding: 84px 0 4px; }
+  .ed-head h1 { font-weight: 900; font-size: clamp(32px, 4.6vw, 58px); line-height: 1.1; letter-spacing: -0.03em; margin-top: 20px; text-wrap: balance; }
+  .ed-meta { margin-top: 16px; font-family: var(--sg); font-size: 13.5px; letter-spacing: 0.04em; color: var(--faint); }
+  .ed-body { max-width: none; margin-top: 34px; }
+  .ed-body :global(h2) { scroll-margin-top: 90px; }
+  .ed-body :global(h3) { scroll-margin-top: 90px; }
+  .ed-body :global(a) { color: var(--accent2); text-decoration: underline; text-decoration-color: rgba(255, 178, 122, 0.35); text-underline-offset: 3px; }
+  .ed-body :global(a:hover) { text-decoration-color: var(--accent2); }
+  .ed-body :global(p strong), .ed-body :global(li strong) { color: var(--text); font-weight: 600; }
+  .ed-body :global(blockquote) { margin: 20px 0 0; padding: 16px 20px; border: 1px solid var(--line2); border-left: 3px solid var(--accent); border-radius: 12px; background: rgba(255, 255, 255, 0.03); }
+  .ed-body :global(blockquote p) { margin: 0; color: var(--text); font-size: 16.5px; }
+  .ed-body :global(blockquote p + p) { margin-top: 10px; }
+  .ed-body :global(ol) { margin: 16px 0 0; padding-left: 22px; }
+  .ed-body :global(ol li) { font-size: 16.5px; line-height: 1.7; color: var(--muted); margin-top: 10px; }
+  .ed-body :global(table) { margin-top: 20px; width: 100%; border-collapse: collapse; font-size: 15px; }
+  .ed-body :global(th), .ed-body :global(td) { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; color: var(--muted); }
+  .ed-body :global(th) { color: var(--text); font-weight: 600; }
+  .ed-body :global(hr) { border: 0; border-top: 1px solid var(--line); margin: 40px 0 0; }
+  .ed-body :global(.story-original) { margin-top: 16px; padding-left: 18px; border-left: 2px solid var(--line2); }
+  .ed-body :global(.story-original[dir="rtl"]) { padding-left: 0; padding-right: 18px; border-left: 0; border-right: 2px solid var(--line2); }
+  .ed-groups { margin-top: 30px; }
+  .ed-groups h2 { font-weight: 700; font-size: clamp(22px, 2.4vw, 28px); letter-spacing: -0.02em; margin-top: 44px; scroll-margin-top: 90px; }
+  .ed-groups ul, .ed-related ul { list-style: none; padding: 0; margin: 14px 0 0; }
+  .ed-groups li, .ed-related li { border-top: 1px solid var(--line); }
+  .ed-groups li a, .ed-related li a { display: block; padding: 14px 2px; font-size: 17px; line-height: 1.5; color: var(--text); }
+  .ed-groups li a:hover, .ed-related li a:hover { color: var(--accent2); }
+  .ed-related, .ed-facts { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 24px; }
+  .lab { font-family: var(--sg); font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); }
+  .ed-related .more { display: inline-block; margin-top: 16px; color: var(--accent2); font-size: 15px; }
+  .ed-related .langs { margin-top: 12px; font-size: 15px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .ed-related .langs a { color: var(--accent2); }
+  .ed-facts p:not(.lab):not(.links) { margin-top: 12px; font-size: 15.5px; line-height: 1.7; color: var(--muted); }
+  .ed-facts .links { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; font-size: 15px; }
+  .ed-facts .links a:not(.btn-primary) { color: var(--accent2); }
+</style>

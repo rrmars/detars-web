@@ -1,0 +1,35 @@
+---
+// Entry cards from the home page to Why DeTars, Should I switch, Auto Privacy and Stories.
+import type { HomeGuides } from "@/lib/home-copy";
+
+type Props = { guides?: HomeGuides };
+const { guides } = Astro.props;
+---
+
+{guides && (
+  <section class="band shell guides" id="guides">
+    <div class="reveal">
+      <span class="kicker">{guides.kicker}</span>
+      <h2 set:html={guides.h2} />
+    </div>
+    <div class="guide-grid reveal">
+      {guides.cards.map((card) => (
+        <a class="guide" href={card.href}>
+          <span class="t">{card.title} →</span>
+          <span class="b">{card.body}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .guides h2 { margin-top: 18px; font-weight: 800; font-size: clamp(28px, 3.6vw, 46px); line-height: 1.15; letter-spacing: -0.025em; max-width: 24ch; text-wrap: balance; }
+  .guide-grid { margin-top: 36px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .guide { display: flex; flex-direction: column; gap: 12px; padding: 22px 22px 24px; border: 1px solid var(--line2); border-radius: 16px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012)); transition: border-color 0.2s, transform 0.2s; }
+  .guide:hover { border-color: rgba(255, 178, 122, 0.5); transform: translateY(-2px); }
+  .guide .t { font-weight: 700; font-size: 18px; color: var(--text); }
+  .guide .b { font-size: 15px; line-height: 1.65; color: var(--muted); }
+  @media (max-width: 1000px) { .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .guide-grid { grid-template-columns: 1fr; } }
+</style>

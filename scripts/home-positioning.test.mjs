@@ -26,8 +26,13 @@ test('all nine home translations carry explicit future-direction copy without al
   assert.ok(future.includes('id="future"'));
   for (const key of ['futureKicker', 'futureH2', 'futureP', 'futureViz']) assert.ok(future.includes(`t.${key}`));
   const en = read('src/lib/home-copy.ts');
-  assert.ok(en.includes('AI for everyone?<br>'));
-  assert.ok(en.includes('This one’s for you.'));
+  // 2026-12-13: the en/zh hero carries the brand line approved with the GEO editorial pages.
+  assert.ok(en.includes("heroH1: \"An AI team for the work you do.<br><span class='grad'>And the life you do it for.</span>\""));
+  assert.ok(en.includes("heroH1: \"为你<span class='nw'>想做成的事，</span><br><span class='grad'>也为你<span class='nw'>想过的日子。</span></span>\""));
+  for (const href of ['/ai-team/', '/switch/', '/auto-privacy/', '/stories/', '/zh/ai-team/', '/zh/switch/', '/zh/auto-privacy/', '/zh/stories/']) {
+    assert.ok(en.includes(`href: "${href}"`), `home guide card ${href}`);
+  }
+  assert.ok(component.indexOf('<HomeGuides') > component.indexOf('<!-- HOOK -->'));
   assert.ok(en.includes('we’re working toward a DeTars'));
   assert.ok(en.includes('relevant task inputs are sent to its provider'));
 });

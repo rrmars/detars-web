@@ -130,14 +130,14 @@ export const homeJa: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "ナレーション編集",
+      pack: "動画編集",
       via: "LINE",
       meta: "pack: talking-head · あなたの本物の声のまま",
       input: "出先でトーク動画を撮りました。コストの変化についての話です",
       work: "重複をカット · 字幕を修正 · データカードを作成",
       result: "✓ フルプレビュー完成。声はそのまま、重要な数字はデータカードに",
       story: "言いたいことがあるのに、編集に3日も取られるべきではありません。<b>話の構成を整え、字幕を直し、グラフを添えます</b>——あなたは「この間が長い」「この一言が大事」と指さすだけ。",
-      link: { href: "/ja/packs/talking-head", label: "ナレーション編集を見る →" }
+      link: { href: "/ja/packs/talking-head", label: "動画編集を見る →" }
     }
   ],
   phoneFoot: "同じ一つのかたち：入力 → バックグラウンドで走る → 戻ってくる",

@@ -1,5 +1,5 @@
 ---
-import { ctaLabel, mobileMenuLabel, navItems } from "@/lib/nav";
+import { ctaLabel, mobileMenuLabel, navItems, visibleIn } from "@/lib/nav";
 import { scenarioChrome } from "@/lib/scenario-i18n";
 import { hreflangMap, isScenarioOnly, localeLabels, locales, withLocale, type AnyLocale, type Locale } from "@/lib/site";
 
@@ -12,7 +12,7 @@ const chrome = isScenarioOnly(locale) ? scenarioChrome[locale] : undefined;
 const homeHref = scenarioOnly ? withLocale("en", "/") : withLocale(locale, "/");
 const navLinks = scenarioOnly
   ? [{ href: withLocale(locale, "/scenarios"), label: chrome!.scenarios, current: route === "/scenarios" || route.startsWith("/scenarios/") }]
-  : navItems.map((item) => ({ href: withLocale(locale, item.route), label: item.label[locale as Locale], current: route === item.route || route.startsWith(`${item.route}/`) }));
+  : navItems.filter((item) => visibleIn(locale as Locale, item)).map((item) => ({ href: withLocale(locale, item.route), label: item.label[locale as Locale], current: route === item.route || route.startsWith(`${item.route}/`) }));
 const ctaHref = scenarioOnly ? withLocale("en", "/download") : withLocale(locale, "/download");
 const ctaText = scenarioOnly ? chrome!.cta : ctaLabel[locale as Locale];
 ---

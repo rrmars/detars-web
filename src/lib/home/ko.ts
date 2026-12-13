@@ -129,14 +129,14 @@ export const homeKo: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "토킹 헤드 편집",
+      pack: "영상 편집",
       via: "Telegram",
       meta: "pack: talking-head · 실제 목소리 그대로",
       input: "밖에서 토킹 헤드 영상을 찍었어요. 비용 변화에 관한 내용이에요",
       work: "반복 구간 압축 · 자막 수정 · 데이터 카드 제작",
       result: "✓ 전체 미리보기 완성 — 목소리는 그대로, 핵심 수치는 데이터 카드로",
       story: "할 말이 있는데 편집에 사흘을 빼앗길 순 없죠. <b>이야기 구성을 다듬고, 자막을 고치고, 차트를 더합니다</b> — 당신은 “여기 쉼이 너무 길어”, “이 문장이 핵심이야”라고 짚기만 하면 됩니다.",
-      link: { href: "/ko/packs/talking-head", label: "토킹 헤드 편집 보기 →" }
+      link: { href: "/ko/packs/talking-head", label: "영상 편집 보기 →" }
     }
   ],
   phoneFoot: "하나의 흐름: 입력 → 백그라운드 작업 → 돌아오기",

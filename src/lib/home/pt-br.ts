@@ -129,14 +129,14 @@ export const homePtBr: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "Edição de vídeos falados",
+      pack: "Edição de vídeo",
       via: "WhatsApp",
       meta: "pack: talking-head · sua voz real preservada",
       input: "Gravei um vídeo falando pra câmera na rua — sobre a mudança nos custos",
       work: "cortando repetições · corrigindo legendas · montando cards de dados",
       result: "✓ Prévia completa pronta: sua voz preservada e os números-chave em cards de dados",
       story: "Você tem algo a dizer; não deveria perder três dias editando. <b>Ele reorganiza a narrativa, corrige as legendas e adiciona gráficos</b> — você só aponta: “essa pausa está longa demais”, “essa frase é importante”.",
-      link: { href: "/pt-br/packs/talking-head", label: "Veja Edição de vídeos falados →" }
+      link: { href: "/pt-br/packs/talking-head", label: "Veja Edição de vídeo →" }
     }
   ],
   phoneFoot: "Um mesmo padrão: envie → trabalha em segundo plano → volta até você",

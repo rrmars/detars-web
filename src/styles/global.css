@@ -99,6 +99,8 @@ section.band { padding: 96px 0; position: relative; z-index: 2; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 12.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent2); font-family: var(--sg); font-weight: 600; }
 .eyebrow .p { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); animation: pulse 2.6s infinite; }
 @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 106, 61, 0.55); } 70% { box-shadow: 0 0 0 12px rgba(255, 106, 61, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 106, 61, 0); } }
+/* Keeps a CJK phrase on one line inside copy rendered with set:html (narrow screens break before it, not inside it). */
+.nw { white-space: nowrap; }
 .grad { background: linear-gradient(100deg, var(--accent) 8%, #fff 60%, var(--accent2) 98%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .o { color: var(--accent2); }
 

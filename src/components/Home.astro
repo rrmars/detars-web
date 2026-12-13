@@ -1,5 +1,6 @@
 ---
 import HomeFuture from "@/components/HomeFuture.astro";
+import HomeGuides from "@/components/HomeGuides.astro";
 import HomePrivacy from "@/components/HomePrivacy.astro";
 import HomeLive from "@/components/HomeLive.astro";
 import HomePacks from "@/components/HomePacks.astro";
@@ -41,6 +42,9 @@ const dl = (route: string) => withLocale(locale, route);
     <p set:html={t.hookP} />
   </div>
 </section>
+
+<!-- GUIDES -->
+<HomeGuides guides={t.guides} />
 
 <!-- LIVING WITH IT -->
 <HomeLive t={t} />
@@ -93,7 +97,7 @@ const dl = (route: string) => withLocale(locale, route);
 
 <style>
   .hero { text-align: center; padding: clamp(48px, 9vh, 104px) 0 110px; display: flex; flex-direction: column; align-items: center; }
-  .hero h1 { margin: 28px 0 0; font-weight: 900; font-size: clamp(50px, 7vw, 102px); line-height: 0.98; letter-spacing: -0.03em; }
+  .hero h1 { margin: 28px 0 0; font-weight: 900; font-size: clamp(50px, 7vw, 102px); line-height: 0.98; letter-spacing: -0.03em; text-wrap: balance; }
   .hero .sub { margin: 28px auto 0; max-width: 680px; text-wrap: balance; font-size: 18px; line-height: 1.72; color: #cdc6bf; font-weight: 300; }
   .hero .sub :global(b) { color: var(--text); font-weight: 500; }
   .proof { display: flex; margin-top: 62px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: rgba(255, 255, 255, 0.025); }

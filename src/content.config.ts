@@ -1,7 +1,7 @@
 import { glob } from "astro/loaders";
 import { defineCollection } from "astro:content";
 import { z } from "astro:schema";
-import { scenarioLocales } from "./lib/site";
+import { locales, scenarioLocales } from "./lib/site";
 
 const scenarioLocaleEnum = z.enum(scenarioLocales);
 
@@ -63,4 +63,28 @@ const scenarios = defineCollection({
   })
 });
 
-export const collections = { research, scenarios };
+// Editorial pages: Why DeTars (/ai-team), Should I switch (/switch), Auto Privacy and Stories.
+// Imported from the reviewed brand copy; each file is one page in one locale.
+const editorial = defineCollection({
+  loader: glob({
+    pattern: "**/*.md", base: "./src/content/editorial",
+    generateId: ({ entry }) => entry.replace(/\.md$/, "")
+  }),
+  schema: z.object({
+    title: z.string(),
+    seoTitle: z.string(),
+    description: z.string(),
+    locale: z.enum(locales),
+    section: z.enum(["ai-team", "switch", "auto-privacy", "stories"]),
+    slug: z.string(),
+    order: z.number(),
+    group: z.string().optional(),
+    groupTitle: z.string().optional(),
+    groupOrder: z.number().optional(),
+    kind: z.enum(["brand", "world"]).optional(),
+    meta: z.string().optional(),
+    originalLang: z.string().optional()
+  })
+});
+
+export const collections = { research, scenarios, editorial };

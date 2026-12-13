@@ -130,14 +130,14 @@ export const homeFr: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "Montage face caméra",
+      pack: "Montage vidéo",
       via: "Telegram",
       meta: "pack: talking-head · votre vraie voix conservée",
       input: "J'ai filmé une prise face caméra en déplacement — sur l'évolution des coûts",
       work: "coupe les redites · corrige les sous-titres · crée des cartes de données",
       result: "✓ Aperçu complet prêt, votre voix conservée, chiffres clés en cartes de données",
       story: "Vous avez quelque chose à dire ; vous ne devriez pas perdre trois jours au montage. <b>Elle restructure le propos, corrige les sous-titres, ajoute des graphiques</b> — vous n'avez qu'à pointer : « cette pause est trop longue », « cette phrase compte ».",
-      link: { href: "/fr/packs/talking-head", label: "Voir Montage face caméra →" }
+      link: { href: "/fr/packs/talking-head", label: "Voir Montage vidéo →" }
     }
   ],
   phoneFoot: "Un seul motif : entrée → tourne en arrière-plan → revient",

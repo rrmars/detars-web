@@ -123,9 +123,9 @@ export const packsEn: PacksCopy = {
     },
 
     metaphysics: {
-      name: "Destiny",
+      name: "Destiny Companion",
       tagline: "What you actually want to ask was never “how's my year looking”",
-      metaTitle: "Destiny | What you want to ask was never “how's my year looking”",
+      metaTitle: "Destiny Companion | What you want to ask was never “how's my year looking”",
       metaDescription:
         "Whether to leave, whether this person is worth trusting, whether now is the time. Five disciplines laid out and read properly, then explained the way someone who actually studied would explain it.",
       h1: "What you want to ask <span class='o'>was never “how's my year looking”.</span>",
@@ -303,9 +303,9 @@ export const packsEn: PacksCopy = {
     },
 
     "content-research": {
-      name: "Research",
+      name: "Content Research",
       tagline: "You want to understand something, and everything you find is copied",
-      metaTitle: "Research | Understand it from sources, not copies of copies",
+      metaTitle: "Content Research | Understand it from sources, not copies of copies",
       metaDescription:
         "A panel nobody transcribed, a two-hour podcast, a project's actual source code — it pulls them down and writes them out. You end up with a line nobody else has, with a citation you can open.",
       h1: "You want to understand something. <span class='o'>Everything you find is copied.</span>",
@@ -487,9 +487,9 @@ export const packsEn: PacksCopy = {
     },
 
     "talking-head": {
-      name: "Talking-head editing",
+      name: "Video Editor",
       tagline: "You have something to say. It shouldn't cost you three days",
-      metaTitle: "Talking-head | Say what you mean, without losing three days",
+      metaTitle: "Video Editor | Say what you mean, without losing three days",
       metaDescription:
         "It carries the tedious steps: the script and its sources arrive in one move, and once you've recorded, editing the text is editing the video. Your own voice, start to finish.",
       h1: "You have something to say. <span class='o'>It shouldn't cost you three days.</span>",

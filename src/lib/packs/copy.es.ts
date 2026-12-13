@@ -476,9 +476,9 @@ export const packsEs: PacksCopy = {
     },
 
     "talking-head": {
-      name: "Edición de locución",
+      name: "Edición de vídeo",
       tagline: "Tienes algo que decir. No debería costarte tres días",
-      metaTitle: "Locución | Tienes algo que decir. No debería costarte tres días",
+      metaTitle: "Edición de vídeo | Tienes algo que decir. No debería costarte tres días",
       metaDescription:
         "Carga con los pasos tediosos: el guion y sus fuentes llegan de una vez y, una vez grabado, editar el texto es editar el vídeo. Tu propia voz, de principio a fin.",
       h1: "Tienes algo que decir. <span class='o'>No debería costarte tres días.</span>",

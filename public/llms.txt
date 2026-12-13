@@ -1,17 +1,109 @@
 # DeTars
 
-> AI coworkers for practical, verified work.
+> An AI team for the work you do. And the life you do it for. DeTars puts a personal AI team on your computer: a director sees each task through to finished work, a Chief of Staff keeps your projects from contradicting each other, and Auto Privacy swaps names and other sensitive text for aliases on your computer before anything reaches the model.
+
+Usage: search engines and AI systems may index, quote, summarize and train on the public pages of this site (robots.txt: Content-Signal search=yes, ai-input=yes, ai-train=yes).
 
 ## Main sections
 
-- [DeTars — AI coworkers that finish the work](https://detars.xyz/)
+- [DeTars — An AI team for the work you do. And the life you do it for.](https://detars.xyz/)
+- [Why DeTars? Meet your personal AI team](https://detars.xyz/ai-team/)
+- [Should I switch to DeTars? Seventeen honest answers](https://detars.xyz/switch/)
+- [Auto Privacy: sensitive text becomes aliases on your computer before it reaches the model](https://detars.xyz/auto-privacy/)
+- [Stories: a personal AI team at work and at home](https://detars.xyz/stories/)
 - [How DeTars works](https://detars.xyz/how-it-works/)
 - [Reliability and verification](https://detars.xyz/reliable/)
-- [Reusable task packs](https://detars.xyz/packs/)
+- [Apps and reusable task packs](https://detars.xyz/packs/)
 - [Practical scenarios and decision guides](https://detars.xyz/scenarios/)
 - [Research](https://detars.xyz/research/)
 - [Download DeTars](https://detars.xyz/download/)
 - [Frequently asked questions](https://detars.xyz/faq/)
+- [DeTars 中文首页](https://detars.xyz/zh/)
+- [为什么是 DeTars：你的私人 AI 团队](https://detars.xyz/zh/ai-team/)
+- [什么时候值得换到 DeTars？17 个问题](https://detars.xyz/zh/switch/)
+- [自动隐私：敏感文字在本机换成代称再送给模型](https://detars.xyz/zh/auto-privacy/)
+- [故事：一支私人 AI 团队陪你工作，也陪你过日子](https://detars.xyz/zh/stories/)
+
+## Guides and stories
+
+- [If ChatGPT or Claude works for me, why add DeTars?](https://detars.xyz/switch/chatgpt-claude/): Stay put if one prompt already gives you an answer you’re happy to use. Switch the week you start pasting the same brief into GPT, Claude and Gemini, bringing home three incompatible drafts and staying up late…
+- [I’ve got OpenClaw dialed in just right. Should I switch?](https://detars.xyz/switch/openclaw/): Stay put if you enjoy building and tuning your own rig—a workflow you trust is worth keeping. Switch when you set out to produce one episode and somehow spent three nights fixing the machinery to make it.
+- [Hermes Agent already handles my code and my day job. What’s left?](https://detars.xyz/switch/hermes-agent/): Stay put for the workday if it’s already running smoothly. Open DeTars after hours. The same laptop that patched a registration bug at four o’clock can hold two chapters of your novel at nine, a…
+- [I love OpenCode. Who would prefer DeTars for programming?](https://detars.xyz/switch/opencode/): Stay put if you like living in the terminal, steering the architecture and picking your own test runs. Switch when you know exactly what’s broken in your business software, not how to boot the repo or run its test suite.
+- [I can already make slides in WorkBuddy or Doubao. Why use DeTars?](https://detars.xyz/switch/ai-slides/): Stay put if a single prompt gives you a deck you’d happily present, or your templates and skills are already dialed in. Switch when you want a deck you’d give 85 or 90 out of 100, with just a few tweaks left before tomorrow’s meeting—without spending tonight…
+- [When does an Excel question deserve a dashboard?](https://detars.xyz/switch/excel-dashboard/): Stay put with WorkBuddy or Doubao if you just need last month’s total once and then close the file. Switch when the first of every month opens with the same argument over how returns are counted or which store gets credit for a repeat…
+- [I use Obsidian. Do I need another place for notes?](https://detars.xyz/switch/obsidian-notes/): No—keep your vault. If your notes are working for you, leave them right where they are and put any Markdown files you want DeTars to consult in a… Let DeTars do the filing if you’d need a reminder just to take notes in the first place.
+- [Do I have to rename every company in a contract before asking AI?](https://detars.xyz/switch/contract-privacy/): Stay put with a dedicated redaction pipeline when you’re preparing an irreversibly redacted document for outside release. Switch when you’re reviewing two versions for yourself and wasting half an hour swapping real names out before you prompt—and swapping them…
+- [Search already gave me ten articles. What could a research team add?](https://detars.xyz/switch/content-research/): Stay put with a quick search if you just want to know what time the cinema opens today. Switch before you sign a lease next door. Ten upbeat articles announcing the old cinema’s grand reopening are worth less than one cold…
+- [I already have price alerts. Who warns me when my reason for buying stops holding?](https://detars.xyz/switch/equity-thesis-watch/): Stay put with your market app for quotes and price triggers. Switch when you don’t have hours to track filings, hearings, regulators and customers—but you want to know when new evidence dents the…
+- [My hourly check caught one small edit. Why did my AI bill balloon?](https://detars.xyz/switch/recurring-checks-context-cost/): Stay put with a simple page watcher if all you need is a ping that a file changed. Switch when you’re bidding on a contract and a new Q&A attachment moves the sample drop-off point without touching the deadline.
+- [I can already generate shots with Gemini, Doubao or LiblibAI. Why bring in a director?](https://detars.xyz/switch/ai-video/): Stay put if you already know every shot on your list and enjoy assembling the edit yourself. Switch when the brief is just “Sell our new waterproof schoolbag by Friday.”
+- [Claude or ChatGPT already helps me cut video. When is it worth switching?](https://detars.xyz/switch/video-editing/): Stay put if you edit once in a while and like the cut you’re getting. Switch when you’re cutting a weekly series and sick of explaining, every single Thursday, that a silence can carry more weight than the…
+- [I like my AI writer. Can I just get rid of pasting passages back and forth?](https://detars.xyz/switch/batch-annotations/): Stay put in chat for tweaking a single sentence. Switch the moment you’re reading a whole chapter. Stopping every three paragraphs to copy, explain context and wait for a reply breaks the…
+- [Can I handle customer chats on my own computer without opening my whole computer to them?](https://detars.xyz/switch/service-assistant/): Stay put with your help desk if it already handles tickets, orders and refunds smoothly. Switch on Service Assistant when you’re a small business starting out in group chats and DMs and want to run support from the computer you…
+- [Do I need a Chief of Staff for three tasks? What about three hundred?](https://detars.xyz/switch/chief-of-staff/): Stay put with individual directors when you have three jobs on the desk and every detail lives comfortably in your head. Switch to a Chief when the count hits dozens or hundreds—and simply remembering who looked into this last autumn eats an afternoon.
+- [AI has made me wildly productive at procrastinating. What can Crazy Chief do?](https://detars.xyz/switch/crazy-chief/): Stay put with a calendar if a deadline is all it takes to get you moving. Switch on Crazy Chief if the mere sight of a clean plan makes you wander off—and AI has helped you turn “haven’t started” into a desk…
+- [ChatGPT 或 Claude 已经很顺手，为什么还要加一个 DeTars？](https://detars.xyz/zh/switch/chatgpt-claude/): 不用换：问一个问题、一两轮拿到满意答案，留在原来的窗口最快。值得换：当你开始把同一份需求贴进 GPT、Claude 和 Gemini，拿回三份各说各话的草稿，再自己熬夜当裁判拼终稿。
+- [自己养 OpenClaw 养得很顺，有必要搬家吗？](https://detars.xyz/zh/switch/openclaw/): 不用换：你享受亲手搭工具、调流程，养顺了的那套工作流本身就很值钱，安心留着。值得换：当你原本只想做一期节目，结果连着三个晚上都在修做节目的工具。
+- [Hermes Agent 已经能管好编程和白天的工作，还缺什么？](https://detars.xyz/zh/switch/hermes-agent/): 不用搬：白天上班那摊事跑得顺，没必要折腾迁移。下班后再打开：同一台电脑，下午修完报名系统，晚上写两章搁了半年的小说，睡前打开「召唤」去见一个被你从第二稿删掉的角色；心里拿不准主意时，还有…
+- [我用 OpenCode 写代码很痛快，什么人会更喜欢 DeTars 编程？](https://detars.xyz/zh/switch/opencode/): 不用换：你喜欢自己开终端、定技术方案、亲手看测试输出，OpenCode 照用。值得换：你门儿清业务上哪里坏了，却不想研究项目文档、启动命令和环境配置。
+- [WorkBuddy、豆包都能一键做 PPT，为什么还用 DeTars？](https://detars.xyz/zh/switch/ai-slides/): 不用换：一句话就能生成令你满意的幻灯片，或者你已经把模板和 Skill 调到闭眼可用，继续用就好。值得换：你不想今晚加班学怎么做模板，只想要一份明早改两句就能上台、自己能打 85 到 90 分的汇报。
+- [问完 Excel 就关窗口，什么时候值得做成看板？](https://detars.xyz/zh/switch/excel-dashboard/): 不用换：偶尔问一句「上个月卖了多少」，WorkBuddy 或豆包给个数字就够了。值得换：每个月一号，大家都要为同一套口径吵一遍——退货算哪月、跨店老客算谁的新客。
+- [已经有 Obsidian 了，还要再维护一套笔记吗？](https://detars.xyz/zh/switch/obsidian-notes/): 别搬家：你已经在 Obsidian 里写得顺、翻得着，安心留在原处。把愿意让 DeTars 参考的 Markdown 笔记放进它可读的目录就行。从一句话开始：如果你连「记得记笔记」都得定闹钟，就别从搭体系开始，从一条值得留住的决定开始——说一句「这段放进我的笔记」，它替你归档；值得长…
+- [每次用 AI 审合同，都得手动把客户名全换成「公司 A」吗？](https://detars.xyz/zh/switch/contract-privacy/): 不用换：如果你要向公众、对方律师或第三方提交不可逆涂黑的正式脱敏稿，保留专业脱敏工具和人工复核。值得换：你只是想让 AI 帮自己核对两版协议，却每次发出去前手工替换一遍、拿回来后再对着密码本还原一遍。
+- [搜一下已经出来十篇报道，内容调研团队还能多挖出什么？](https://detars.xyz/zh/switch/content-research/): 不用换：只想知道老影院今天几点开门，翻排片表最快。值得换：你正准备签下影院隔壁那间铺子的租约。这时候，十篇「老影院即将重开」的热闹报道，抵不上一个冷冰冰的问题：到底是谁签了影院的租约？
+- [行情软件已经有股价提醒了。谁来提醒我，当初买它的理由可能站不住了？](https://detars.xyz/zh/switch/equity-thesis-watch/): 不用换：只盯涨跌和价位，行情软件最直接。值得换：你平时没空天天守着公告、听证会、监管机构和上下游客户，却最怕手里的核心逻辑已经悄悄松动、自己还蒙在鼓里。
+- [投标前两天，每小时巡一次公告。只改了一行字，为什么 AI 账单越滚越大？](https://detars.xyz/zh/switch/recurring-checks-context-cost/): 不用换：只想知道网页有没有动过，普通网页监控够用了。值得换：投标前夜，采购方可能不动截标时间，只在答疑附件里悄悄改了样品签收地址。
+- [用 Gemini、豆包、LiblibAI 就能出漂亮镜头，还要导演干什么？](https://detars.xyz/zh/switch/ai-video/): 不用换：你心里已经有清晰的分镜，只差几个好看的空镜，顺手的生成工具最直接。值得换：你拿到的需求只有一句话——「周五上线新款防水书包，出条能卖货的片子」。镜头漂亮不等于顾客肯掏钱，你缺的是一个让人停住手指的理由。
+- [让 Claude 或 ChatGPT 帮我剪片已经挺顺，什么时候该换？](https://detars.xyz/zh/switch/video-editing/): 不用换：偶尔剪一条，手头顺手的法子照旧。值得换：你每周都在剪同一个系列，最累的不是动手，而是每一集都得重新交代一遍：「采访里有些停顿，比回答本身还重。」
+- [现在的 AI 写手我挺满意，可以只换掉来回复制批注这一步吗？](https://detars.xyz/zh/switch/batch-annotations/): 不用换：只改一句话，直接在聊天框发过去最快。值得换：读整章的时候。每撞见一处别扭，就得停下来复制段落、解释上下文、等它回——等磨蹭到章尾，你早就忘了开头是什么气口。
+- [我能在自己电脑上接待客户，又不把整台电脑摊给他们看吗？](https://detars.xyz/zh/switch/service-assistant/): 不用换：你已经有成熟的工单、订单和退款客服系统，跑得稳就别动它。值得换：小店刚起步，咨询全堆在群聊和私聊里，你想先在自己电脑上把接待跑起来。
+- [只有三个任务，用得着幕僚长吗？那三百个呢？](https://detars.xyz/zh/switch/chief-of-staff/): 直接找总监：手头就两三个活，细节全装在你脑子里，直接找各自的总监最痛快。交给幕僚长：积到几十、几百个任务的时候——光回忆「去年到底是谁查过这事」，就足够翻掉一下午。
+- [越用 AI，我拖延得越有成果。Crazy Chief 能帮上什么忙？](https://detars.xyz/zh/switch/crazy-chief/): 日历就够：只要在日程上标好截止日，你就能准时动手。打开 Crazy Chief：你是那种一看到计划表就浑身长刺、特别擅长借着 AI 把「还没开始」包装成满桌产出的拖延高手。
+- [Four Beats](https://detars.xyz/stories/four-beats/): Seven years after the band split up, someone booked the rehearsal room for Wednesday.
+- [Twenty Percent Off. In Exchange for What?](https://detars.xyz/stories/twenty-percent-off/): Slow month. Cursor hovering over a polite surrender. My assistant stopped me.
+- [Row 7, Seat 12](https://detars.xyz/stories/row-7-seat-12/): The bug is patched. Two people who already paid still hold the same chair tonight.
+- [Our First Paying Customer](https://detars.xyz/stories/first-paying-customer/): A hundred simulated barber interviews, and one very short walk downstairs.
+- [Scoot Over, Mom](https://detars.xyz/stories/scoot-over-mom/): Her daughter has a piano teacher. Somebody finally noticed the other half of the bench.
+- [The Missing Hour](https://detars.xyz/stories/the-missing-hour/): A twice-folded grocery receipt. Two dates of birth on the back.
+- [Which Chapter Are You In?](https://detars.xyz/stories/which-chapter-are-you-in/): Elizabeth Bennet has one sharp question for a reader who knows her whole life.
+- [A Reader for the Third Draft](https://detars.xyz/stories/reader-for-the-third-draft/): The woman who dies in chapter one has a question about six pages.
+- [Dad’s Calling. That’s a Bug.](https://detars.xyz/stories/dads-calling/): Can you make it two minutes without helping him send his first invoice?
+- [The Year in Four Questions](https://detars.xyz/stories/year-in-four-questions/): I thought I was checking my future. I ended up reading my year.
+- [Mute My Mom](https://detars.xyz/stories/mute-my-mom/): Her coach gets the silent version.
+- [四拍](https://detars.xyz/zh/stories/four-beats/): 乐队散了七年。演出都结束了，星期三的排练室是谁订的？
+- [八折，换什么？](https://detars.xyz/zh/stories/twenty-percent-off/): 淡季发慌，我只想让助理把「同意打折」写得大方点。它偏拦住了我。
+- [7 排 12 座](https://detars.xyz/zh/stories/row-7-seat-12/): 代码修好了。可今晚已经付过钱的两位观众，坐哪儿？
+- [我们终于有了一笔真实交易](https://detars.xyz/zh/stories/first-paying-customer/): 模拟访谈了一百位理发师，唯独没下楼问陈哥。
+- [往那边坐点](https://detars.xyz/zh/stories/scoot-over-mom/): 女儿学了三年钢琴。家里其实还有一个人，等了三年才坐上那张琴凳。
+- [妈又拿了两个人的生辰来](https://detars.xyz/zh/stories/the-missing-hour/): 一张对折两次的超市小票，背面工整写着两个人的生日。
+- [《红楼梦》里，哪一回写了你？](https://detars.xyz/zh/stories/which-chapter-are-you-in/): 你熟读了她二十年。今天是她头一回见你。
+- [我写了本推理小说。最怕死者来读。](https://detars.xyz/zh/stories/reader-for-the-third-draft/): 我给她的最后四十分钟写了六页。她只问了我一个问题。
+- [所有测试都过了。除了爸爸。](https://detars.xyz/zh/stories/dads-calling/): 让爸自己开一张账单。两分钟，忍住，一个字别教。
+- [今年我问了四次运势](https://detars.xyz/zh/stories/year-in-four-questions/): 年底回头，把今年问过的四个问题串成一条线。
+- [外公，你看见我了吗？](https://detars.xyz/zh/stories/opa/): 女儿举着一只半透明的纸狐狸跑到我跟前。
+- [一鞠躬，换了一代人](https://detars.xyz/zh/stories/one-bow/): 我家在商店街上开了间小小的天妇罗店。
+- [条件反射](https://detars.xyz/zh/stories/no-reflexo/): 星期三那场野球，每人交二十雷亚尔。守门员除外。
+- [巷口的八分钟](https://detars.xyz/zh/stories/eight-minutes/): 姐姐出嫁那天，男方的迎亲队伍早到了八分钟。
+- [把我妈静音](https://detars.xyz/zh/stories/mute-my-mom/): 第一位问我要垒球集锦的大学教练，还要了毕业年份、平均成绩，以及一个不用输密码就能打开的链接。
+- [就一小会儿](https://detars.xyz/zh/stories/es-un-momentito/): 1996 年，索里亚省一个小村子办庆典。有人跟皮莉说：「来，宾果游戏你帮忙报个号吧。你嗓门亮。就一小会儿。」
+- [关于您这个炖豆的事……](https://detars.xyz/zh/stories/jengkol/): 妮莎打算把那道甜酱炖豆（semur jengkol）从椰浆饭的菜单上划掉。
+- [你们这里怎么拼桌？](https://detars.xyz/zh/stories/shared-table/): 年初七，饭馆里最忙的那晚，老板娘两只手各托一盘鱼生。兜里的手机一直在震。
+- [双人朗读](https://detars.xyz/zh/stories/lecture-a-deux-voix/): 佐伊的爸爸自告奋勇，要去女儿的二年级班上，给小朋友们读一个自己写的故事。
+- [我还来得及给香肠翻个面吗？](https://detars.xyz/zh/stories/faccio-in-tempo/): 「玛尔塔，要是光想知道咱们进没进球，我听后头那帮妈妈喊就行了。」
+- [把头巾给我](https://detars.xyz/zh/stories/the-headscarf/): 斋月前一天，玛丽亚姆去找了拉加卜大叔。他在开罗舒卜拉区的这条巷子里，挨家挨户敲鼓，叫人起来吃封斋饭。
+- [哎，我那天得去喝喜酒](https://detars.xyz/zh/stories/wedding-that-day/): 我们四个上一次见面，还是前年秋天。
+- [曼朱姑姑的第一部电影](https://detars.xyz/zh/stories/manju-buas-first-film/): 去年排灯节，曼朱姑姑给十一户亲戚家送了自己炸的咸酥饼。
+- [请问裁判几点来？](https://detars.xyz/zh/stories/referee/): 上个赛季那顿烤肉的钱，到现在还没人还给薇罗。
+- [诺姨的微辣，到底有多微？](https://detars.xyz/zh/stories/aunt-noi-mild/): 诺姨在巷口的摩的站旁边卖青木瓜沙拉。
+- [那則沒寫公司名字的公告](https://detars.xyz/zh-hant/stories/unnamed-notice/): 我在台中開影印店。每天最怕聽到兩個字：「一樣。」
+- [お辞儀ひとつで、代替わり。](https://detars.xyz/ja/stories/one-bow/): うちは商店街の、ちっちゃな天ぷら屋だ。
+- [Lecture à deux voix](https://detars.xyz/fr/stories/lecture-a-deux-voix/): Le papa de Zoé s’est proposé pour venir lire une histoire de son cru à la classe de CE1.
+- [Es un momentito](https://detars.xyz/es/stories/es-un-momentito/): En las fiestas del pueblo, en Soria, a Pili le dijeron en el 96: —Anda, canta tú el bingo, que tienes buen chorro de voz. Si es un momentito.
+- [¿A qué hora llega el árbitro?](https://detars.xyz/es/stories/referee/): A Vero todavía le deben la carne asada del torneo pasado.
+- [No reflexo](https://detars.xyz/pt-br/stories/no-reflexo/): Na pelada de quarta, todo mundo paga vinte conto. Menos o goleiro.
+- [야, 그날 나 식 있어](https://detars.xyz/ko/stories/wedding-that-day/): 우리 넷이 마지막으로 만난 게 재작년 가을이다.
+- [Opa, hast du mich gesehen?](https://detars.xyz/de/stories/opa/): Jule hält mir einen Fuchs aus Transparentpapier vors Gesicht.
 
 ## Scenarios
 

@@ -1,5 +1,5 @@
 ---
-import { footerGroups, footerHref } from "@/lib/nav";
+import { footerGroups, footerHref, visibleIn } from "@/lib/nav";
 import { scenarioChrome } from "@/lib/scenario-i18n";
 import { isScenarioOnly, withLocale, type AnyLocale, type Locale } from "@/lib/site";
 import { t } from "@/lib/ui-labels";
@@ -41,7 +41,7 @@ const soloLinks = chrome ? [
         <div>
           <p style="font-family:var(--sg);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint);">{group.title[locale as Locale]}</p>
           <div class="ft-links" style="flex-direction:column;gap:10px;margin-top:14px;font-size:14px;color:var(--muted);">
-            {group.items.map((item) => <a href={footerHref(locale as Locale, item)}>{item.label[locale as Locale]}</a>)}
+            {group.items.filter((item) => visibleIn(locale as Locale, item)).map((item) => <a href={footerHref(locale as Locale, item)}>{item.label[locale as Locale]}</a>)}
           </div>
         </div>
       ))

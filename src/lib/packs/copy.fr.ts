@@ -476,9 +476,9 @@ export const packsFr: PacksCopy = {
     },
 
     "talking-head": {
-      name: "Montage face caméra",
+      name: "Montage vidéo",
       tagline: "Vous avez quelque chose à dire. Cela ne devrait pas coûter trois jours",
-      metaTitle: "Face caméra | Votre message, sans y passer trois jours",
+      metaTitle: "Montage vidéo | Votre message, sans y passer trois jours",
       metaDescription:
         "Il porte les étapes fastidieuses : le script et ses sources arrivent d’un seul geste, et une fois que vous avez enregistré, modifier le texte c’est monter la vidéo. Votre propre voix, du début à la fin.",
       h1: "Vous avez quelque chose à dire. <span class='o'>Cela ne devrait pas vous coûter trois jours.</span>",

@@ -129,14 +129,14 @@ export const homeDe: HomeCopy = {
     },
     {
       av: "🎙️",
-      pack: "Sprechvideo-Schnitt",
+      pack: "Videoschnitt",
       via: "Telegram",
       meta: "pack: talking-head · deine echte Stimme bleibt",
       input: "Unterwegs ein Sprechvideo gedreht — es geht um die Kostenentwicklung",
       work: "kürzt Wiederholungen · korrigiert Untertitel · baut Datenkarten",
       result: "✓ Komplette Vorschau fertig: deine Stimme bleibt, Kennzahlen als Datenkarten",
       story: "Du hast etwas zu sagen; dafür solltest du nicht drei Tage im Schnitt verlieren. <b>Es ordnet die Erzählung, korrigiert Untertitel, fügt Diagramme hinzu</b> — du zeigst nur: „Diese Pause ist zu lang“, „dieser Satz ist wichtig“.",
-      link: { href: "/de/packs/talking-head", label: "Sprechvideo-Schnitt ansehen →" }
+      link: { href: "/de/packs/talking-head", label: "Videoschnitt ansehen →" }
     }
   ],
   phoneFoot: "Ein Muster: Eingabe → Arbeit im Hintergrund → Rückmeldung",
