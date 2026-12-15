@@ -242,9 +242,9 @@ export const packsEn: PacksCopy = {
     },
 
     equity: {
-      name: "Equity",
+      name: "Equity Companion",
       tagline: "News lands. It asks which of your reasons it changes",
-      metaTitle: "Equity | News lands. Which of your reasons does it change?",
+      metaTitle: "Equity Companion | News lands. Which of your reasons does it change?",
       metaDescription:
         "A partner with a better memory and a cooler head than yours: it holds the thread for you, holds you to the rules you wrote, and on the day you're about to break one, it stops you.",
       h1: "News lands. <span class='o'>It asks which of your reasons it changes.</span>",

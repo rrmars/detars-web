@@ -231,9 +231,9 @@ export const packsFr: PacksCopy = {
     },
 
     equity: {
-      name: "Equity",
+      name: "Equity Companion",
       tagline: "Une nouvelle tombe. Il demande laquelle de vos raisons elle change",
-      metaTitle: "Equity | Une nouvelle tombe : laquelle de vos raisons change ?",
+      metaTitle: "Equity Companion | Une nouvelle tombe : laquelle de vos raisons change ?",
       metaDescription:
         "Un partenaire à la mémoire meilleure et à la tête plus froide que la vôtre : il tient le fil pour vous, il tient les règles que vous avez écrites, et le jour où vous êtes sur le point d’en briser une, il vous arrête.",
       h1: "Une nouvelle tombe. <span class='o'>Il demande laquelle de vos raisons elle change.</span>",

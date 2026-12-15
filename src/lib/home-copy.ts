@@ -100,7 +100,7 @@ const en: HomeCopy = {
       meta: "chief of staff · watching every task",
       input: "Keep an eye on these projects for me. Bundle anything that needs me.",
       work: "minding 4 tasks · syncing dependencies · checking deliverables",
-      result: "<b>Today's digest</b><br>✓ Research report delivered, sources checked<br>⟳ Short film on cut 2, due tonight<br>⚑ Equity review: 1 call needs you",
+      result: "<b>Today's digest</b><br>✓ Research report delivered, sources checked<br>⟳ Short film on cut 2, due tonight<br>⚑ Equity Companion review: 1 call needs you",
       story: "The more projects you run, the more tiring it is to keep track. <b>Your chief of staff coordinates the whole team</b>: passes on new requests, sorts out dependencies, checks what comes back — and brings you only the results and the decisions that are really yours. Other AIs wait to be asked; this one keeps the big picture for you."
     },
     {
@@ -160,14 +160,14 @@ const en: HomeCopy = {
     },
     {
       av: "◈",
-      pack: "Equity",
+      pack: "Equity Companion",
       via: "Slack",
       meta: "pack: equity · no broker, no order tool",
       input: "Someone mentioned a stock — I asked in passing",
       work: "unpacking your thesis · watching the evidence",
       result: "🔔 Came back on its own: the earnings changed your reason #2. Want to talk?",
       story: "Your reasons, the counter-arguments and the checkpoints, all in one place. <b>When news lands, it asks first: which of your reasons does this change?</b> It helps you think clearly and never touches your account.",
-      link: { href: "/packs/equity", label: "See Equity →" }
+      link: { href: "/packs/equity", label: "See Equity Companion →" }
     },
     {
       av: "▦",

@@ -164,7 +164,7 @@ Com código funciona da mesma forma. Digamos que duas pessoas tenham comprado ex
 
 **Pesquisa** · Pergunte qual é o tamanho de um mercado e descubra se dez manchetes estão todas citando a mesma previsão. Fontes, divergências e perguntas em aberto ficam mapeadas em um único grafo do projeto. Em [um relatório real](/research/anthropic-ipo-ai-bubble-2026-11-11/)<span class="ed-lang" lang="en" title="English">EN</span>, **30:09–40:36** aponta diretamente para o trecho financeiro do roadshow original.
 
-**Equity** · Leia as notícias de hoje ao lado da tese que você escreveu meses atrás. Um atraso discreto de uma concessionária pode ser o primeiro motivo concreto para rever a data de entrega de um fornecedor. [Um exemplo prático: NVIDIA](/pt-br/switch/equity-thesis-watch/)
+**Equity Companion** · Leia as notícias de hoje ao lado da tese que você escreveu meses atrás. Um atraso discreto de uma concessionária pode ser o primeiro motivo concreto para rever a data de entrega de um fornecedor. [Um exemplo prático: NVIDIA](/pt-br/switch/equity-thesis-watch/)
 
 **Data Studio** · Siga um número estranho até a caixa registradora. Antes de tirar do cardápio um acompanhamento que só vendeu nove vezes, confira o que mais havia nesses nove cupons.
 

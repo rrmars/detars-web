@@ -164,7 +164,7 @@ Code works the same way. Say two theatergoers somehow bought the exact same seat
 
 **Content Research** · Ask how big a market is, and learn whether ten headlines are all quoting the same forecast. Sources, clashes and open questions stay mapped on one project graph. In [one actual report](/research/anthropic-ipo-ai-bubble-2026-11-11/), **30:09–40:36** points straight to the financial segment in the original roadshow.
 
-**Equity** · Read today’s news beside the thesis you wrote months ago. A quiet utility delay can be the first real reason to recheck a supplier’s delivery date. [A worked example: NVIDIA](/switch/equity-thesis-watch/)
+**Equity Companion** · Read today’s news beside the thesis you wrote months ago. A quiet utility delay can be the first real reason to recheck a supplier’s delivery date. [A worked example: NVIDIA](/switch/equity-thesis-watch/)
 
 **Data Studio** · Follow a strange number all the way back to the cash register. Before you cut a side dish that only sold nine times, check what else sat on those nine receipts.
 

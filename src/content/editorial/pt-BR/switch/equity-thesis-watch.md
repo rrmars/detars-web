@@ -13,7 +13,7 @@ groupOrder: 3
 
 **Continue usando seu aplicativo de mercado** para cotações e alertas de preço.
 
-**Troque** quando não tiver horas para acompanhar documentos financeiros, audiências, reguladores e clientes — mas quiser saber quando novas evidências abalam a tese que você registrou meses atrás. O Equity do DeTars faz verificações recorrentes em registros públicos sobre seus ativos e sua lista de acompanhamento, revisita eventos importantes nas datas relevantes e coloca novas evidências ao lado da sua anotação original.
+**Troque** quando não tiver horas para acompanhar documentos financeiros, audiências, reguladores e clientes — mas quiser saber quando novas evidências abalam a tese que você registrou meses atrás. O Equity Companion do DeTars faz verificações recorrentes em registros públicos sobre seus ativos e sua lista de acompanhamento, revisita eventos importantes nas datas relevantes e coloca novas evidências ao lado da sua anotação original.
 
 **NVIDIA · Um exemplo baseado em registros públicos, dezembro de 2026**
 

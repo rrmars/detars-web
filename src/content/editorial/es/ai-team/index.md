@@ -164,7 +164,7 @@ Con el código funciona igual. Imagina que dos espectadores han comprado por alg
 
 **Investigación** · Pregunta por el tamaño de un mercado y descubre si diez titulares citan todos la misma previsión. Fuentes, discrepancias y preguntas abiertas quedan recogidas en un mismo gráfico de proyecto. En [un informe real](/research/anthropic-ipo-ai-bubble-2026-11-11/)<span class="ed-lang" lang="en" title="English">EN</span>, **30:09–40:36** apunta directamente al segmento financiero de la presentación original a inversores.
 
-**Equity** · Lee las noticias de hoy junto a la tesis que escribiste hace meses. Un discreto retraso de una compañía de servicios públicos puede ser la primera razón real para volver a comprobar la fecha de entrega de un proveedor. [Un ejemplo práctico: NVIDIA](/es/switch/equity-thesis-watch/)
+**Equity Companion** · Lee las noticias de hoy junto a la tesis que escribiste hace meses. Un discreto retraso de una compañía de servicios públicos puede ser la primera razón real para volver a comprobar la fecha de entrega de un proveedor. [Un ejemplo práctico: NVIDIA](/es/switch/equity-thesis-watch/)
 
 **Taller de datos** · Sigue un número extraño hasta la caja registradora. Antes de retirar una guarnición que solo se vendió nueve veces, comprueba qué más había en esos nueve recibos.
 

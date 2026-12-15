@@ -13,7 +13,7 @@ groupOrder: 3
 
 **Quédate** con tu app de mercado para las cotizaciones y las alertas de precio.
 
-**Cámbiate** cuando no tengas horas para seguir documentos, audiencias, reguladores y clientes, pero quieras saber si nuevas pruebas debilitan la tesis que escribiste hace meses. DeTars Equity revisa periódicamente registros públicos sobre tus posiciones y tu lista de seguimiento, vuelve a los acontecimientos clave en las fechas importantes y coloca las nuevas pruebas junto a tu nota original.
+**Cámbiate** cuando no tengas horas para seguir documentos, audiencias, reguladores y clientes, pero quieras saber si nuevas pruebas debilitan la tesis que escribiste hace meses. DeTars Equity Companion revisa periódicamente registros públicos sobre tus posiciones y tu lista de seguimiento, vuelve a los acontecimientos clave en las fechas importantes y coloca las nuevas pruebas junto a tu nota original.
 
 **NVIDIA · Un ejemplo desarrollado a partir de registros públicos, diciembre de 2026**
 

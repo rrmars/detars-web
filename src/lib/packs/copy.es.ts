@@ -231,9 +231,9 @@ export const packsEs: PacksCopy = {
     },
 
     equity: {
-      name: "Equity",
+      name: "Equity Companion",
       tagline: "Llega una noticia. Pregunta cuál de tus razones cambia",
-      metaTitle: "Equity | Llega una noticia: ¿cuál de tus razones cambia?",
+      metaTitle: "Equity Companion | Llega una noticia: ¿cuál de tus razones cambia?",
       metaDescription:
         "Un compañero con mejor memoria y más sangre fría que tú: te sostiene el hilo, sostiene las reglas que escribiste, y el día en que vas a saltarte una, te para.",
       h1: "Llega una noticia. <span class='o'>Pregunta cuál de tus razones cambia.</span>",

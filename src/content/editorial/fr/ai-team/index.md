@@ -164,7 +164,7 @@ Pour le code, c’est pareil. Imaginons que deux spectateurs aient acheté exact
 
 **Recherche** · Demandez quelle est la taille d’un marché et découvrez si dix titres citent tous la même prévision. Sources, désaccords et questions ouvertes restent cartographiés sur un même graphe de projet. Dans [un rapport réel](/research/anthropic-ipo-ai-bubble-2026-11-11/)<span class="ed-lang" lang="en" title="English">EN</span>, **30:09–40:36** pointe directement vers la partie financière de la présentation d’origine aux investisseurs.
 
-**Equity** · Lisez les actualités du jour à côté de la thèse que vous avez écrite il y a plusieurs mois. Un retard discret chez un fournisseur d’énergie peut être la première vraie raison de revérifier la date de livraison d’un fournisseur. [Un exemple concret : NVIDIA](/fr/switch/equity-thesis-watch/)
+**Equity Companion** · Lisez les actualités du jour à côté de la thèse que vous avez écrite il y a plusieurs mois. Un retard discret chez un fournisseur d’énergie peut être la première vraie raison de revérifier la date de livraison d’un fournisseur. [Un exemple concret : NVIDIA](/fr/switch/equity-thesis-watch/)
 
 **Atelier de données** · Remontez d’un chiffre étrange jusqu’à la caisse. Avant de supprimer un accompagnement vendu seulement neuf fois, vérifiez ce qui figurait d’autre sur ces neuf tickets.
 

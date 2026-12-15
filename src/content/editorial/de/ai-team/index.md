@@ -164,7 +164,7 @@ Bei Code funktioniert es genauso. Sagen wir, zwei Theaterbesucher haben irgendwi
 
 **Recherche** · Frag, wie groß ein Markt ist, und finde heraus, ob zehn Schlagzeilen alle dieselbe Prognose zitieren. Quellen, Widersprüche und offene Fragen bleiben in einem gemeinsamen Projektgraphen sichtbar. In [einem echten Bericht](/research/anthropic-ipo-ai-bubble-2026-11-11/)<span class="ed-lang" lang="en" title="English">EN</span> führt **30:09–40:36** direkt zum Finanzteil der ursprünglichen Roadshow.
 
-**Equity** · Lies die Nachrichten von heute neben der These, die du vor Monaten aufgeschrieben hast. Eine unscheinbare Verzögerung bei einem Versorger kann der erste triftige Grund sein, den Liefertermin eines Zulieferers erneut zu prüfen. [Ein konkretes Beispiel: NVIDIA](/de/switch/equity-thesis-watch/)
+**Equity Companion** · Lies die Nachrichten von heute neben der These, die du vor Monaten aufgeschrieben hast. Eine unscheinbare Verzögerung bei einem Versorger kann der erste triftige Grund sein, den Liefertermin eines Zulieferers erneut zu prüfen. [Ein konkretes Beispiel: NVIDIA](/de/switch/equity-thesis-watch/)
 
 **Data Studio** · Verfolge eine merkwürdige Zahl bis zur Kasse zurück. Bevor du eine Beilage streichst, die nur neunmal verkauft wurde, prüf, was sonst noch auf diesen neun Kassenbons stand.
 

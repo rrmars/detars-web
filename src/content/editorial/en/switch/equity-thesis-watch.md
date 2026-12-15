@@ -13,7 +13,7 @@ groupOrder: 3
 
 **Stay put** with your market app for quotes and price triggers.
 
-**Switch** when you don’t have hours to track filings, hearings, regulators and customers—but you want to know when new evidence dents the thesis you wrote down months ago. DeTars Equity runs recurring checks on public records for your holdings and watchlist, revisits key events on dates that matter and sets fresh evidence right beside your original note.
+**Switch** when you don’t have hours to track filings, hearings, regulators and customers—but you want to know when new evidence dents the thesis you wrote down months ago. DeTars Equity Companion runs recurring checks on public records for your holdings and watchlist, revisits key events on dates that matter and sets fresh evidence right beside your original note.
 
 **NVIDIA · A worked example using the public record, December 2026**
 

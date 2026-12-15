@@ -13,7 +13,7 @@ groupOrder: 3
 
 **Gardez** votre application boursière pour les cours et les alertes de prix.
 
-**Changez** quand vous n’avez pas des heures pour suivre les documents réglementaires, les auditions, les régulateurs et les clients, mais voulez savoir quand de nouveaux éléments fragilisent la thèse que vous avez consignée il y a des mois. DeTars Equity vérifie régulièrement les documents publics concernant vos positions et votre liste de suivi, revient sur les événements clés aux dates importantes et place les nouveaux éléments juste à côté de votre note d’origine.
+**Changez** quand vous n’avez pas des heures pour suivre les documents réglementaires, les auditions, les régulateurs et les clients, mais voulez savoir quand de nouveaux éléments fragilisent la thèse que vous avez consignée il y a des mois. DeTars Equity Companion vérifie régulièrement les documents publics concernant vos positions et votre liste de suivi, revient sur les événements clés aux dates importantes et place les nouveaux éléments juste à côté de votre note d’origine.
 
 **NVIDIA · Un exemple concret fondé sur les documents publics, décembre 2026**
 

@@ -13,7 +13,7 @@ groupOrder: 3
 
 **Bleib bei deiner Markt-App** für Kurse und Preisalarme.
 
-**Wechsle**, wenn du keine Stunden damit verbringen kannst, Unternehmensmeldungen, Anhörungen, Behörden und Kunden im Blick zu behalten – aber wissen willst, wann neue Belege an der These rütteln, die du vor Monaten festgehalten hast. DeTars Equity prüft regelmäßig öffentliche Unterlagen zu deinen Positionen und deiner Watchlist, greift wichtige Ereignisse zu relevanten Terminen wieder auf und legt neue Belege direkt neben deine ursprüngliche Notiz.
+**Wechsle**, wenn du keine Stunden damit verbringen kannst, Unternehmensmeldungen, Anhörungen, Behörden und Kunden im Blick zu behalten – aber wissen willst, wann neue Belege an der These rütteln, die du vor Monaten festgehalten hast. DeTars Equity Companion prüft regelmäßig öffentliche Unterlagen zu deinen Positionen und deiner Watchlist, greift wichtige Ereignisse zu relevanten Terminen wieder auf und legt neue Belege direkt neben deine ursprüngliche Notiz.
 
 **NVIDIA · Ein durchgespieltes Beispiel anhand öffentlicher Quellen, Dezember 2026**
 
