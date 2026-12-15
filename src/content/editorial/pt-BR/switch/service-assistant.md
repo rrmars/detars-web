@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "Posso atender clientes no meu computador sem dar a eles acesso ao computador inteiro?"
 seoTitle: "Posso atender clientes no meu computador sem dar a eles acesso ao computador inteiro? | DeTars"
 description: "Continue com sua plataforma de atendimento se ela já cuida de chamados, pedidos e reembolsos sem problemas. Ative o assistente de serviço quando sua pequena empresa está começando em grupos e mensagens diretas e você quer atender pelo computador que já…"
-order: 15
+order: 16
 group: "running-a-team"
 groupTitle: "Gestão de equipe"
 groupOrder: 5

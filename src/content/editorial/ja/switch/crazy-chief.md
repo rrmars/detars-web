@@ -5,7 +5,7 @@ slug: "crazy-chief"
 title: "AI のおかげで先延ばしがやたらとはかどる。Crazy Chief に何ができる？"
 seoTitle: "AI のおかげで先延ばしがやたらとはかどる。Crazy Chief に何ができる？ | DeTars"
 description: "締め切りがあれば動き出せるなら、カレンダーのままで十分。きれいな計画を見ただけで気がそれ、AI の助けで「まだ始めていない」を立派な作業の山に変えてしまうなら、Crazy Chief をオンに。"
-order: 17
+order: 18
 group: "running-a-team"
 groupTitle: "チーム運営"
 groupOrder: 5

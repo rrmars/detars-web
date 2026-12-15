@@ -5,7 +5,7 @@ slug: "crazy-chief"
 title: "L’IA m’a rendu incroyablement productif dans l’art de procrastiner. Que peut faire Crazy Chief ?"
 seoTitle: "L’IA m’a rendu incroyablement productif dans l’art de procrastiner. Que peut faire Crazy Chief ? | DeTars"
 description: "Gardez un calendrier si une échéance suffit à vous mettre en mouvement. Activez Crazy Chief si la simple vue d’un plan bien net vous fait partir ailleurs et que l’IA vous a aidé à transformer « je n’ai pas commencé » en un bureau…"
-order: 17
+order: 18
 group: "running-a-team"
 groupTitle: "Gestion d’équipe"
 groupOrder: 5

@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "Puis-je gérer les conversations clients sur mon ordinateur sans leur ouvrir tout mon ordinateur ?"
 seoTitle: "Puis-je gérer les conversations clients sur mon ordinateur sans leur ouvrir tout mon ordinateur ? | DeTars"
 description: "Restez sur votre outil de support s’il gère déjà sans difficulté les tickets, les commandes et les remboursements. Activez Service Assistant si votre petite entreprise débute dans les conversations de groupe et les messages privés et que vous souhaitez gérer le support depuis l’ordinateur que vous…"
-order: 15
+order: 16
 group: "running-a-team"
 groupTitle: "Gérer une équipe"
 groupOrder: 5

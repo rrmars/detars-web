@@ -5,7 +5,7 @@ slug: "crazy-chief"
 title: "越用 AI，我拖延得越有成果。Crazy Chief 能幫上什麼忙？"
 seoTitle: "越用 AI，我拖延得越有成果。Crazy Chief 能幫上什麼忙？ | DeTars"
 description: "行事曆就夠：只要在日程上標好截止日，你就能準時動手。打開 Crazy Chief：你是那種一看到計畫表就渾身長刺、特別擅長藉著 AI 把「還沒開始」包裝成滿桌產出的拖延高手。"
-order: 17
+order: 18
 group: "带团队"
 groupTitle: "帶團隊"
 groupOrder: 5

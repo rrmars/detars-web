@@ -5,7 +5,7 @@ slug: "chief-of-staff"
 title: "Brauche ich für drei Aufgaben einen Stabschef? Und wie sieht es bei dreihundert aus?"
 seoTitle: "Brauche ich für drei Aufgaben einen Stabschef? Und wie sieht es bei dreihundert aus? | DeTars"
 description: "Bleib bei einzelnen Directors, wenn drei Aufgaben auf deinem Tisch liegen und du alle Einzelheiten mühelos im Kopf behältst. Wechsle zu einem Stabschef, wenn es Dutzende oder Hunderte werden – und allein die Erinnerung daran, wer sich letzten Herbst damit beschäftigt hat, einen Nachmittag kostet."
-order: 16
+order: 17
 group: "running-a-team"
 groupTitle: "Ein Team führen"
 groupOrder: 5

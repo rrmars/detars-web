@@ -310,7 +310,7 @@ const en: HomeCopy = {
     h2: "Keep any AI that gets you there in one turn.<br><span class='grad'>Switch the day you become the project manager.</span>",
     cards: [
       { href: "/ai-team/", title: "Why an AI team", body: "One AI helps you finish this turn. A team remembers the promise you made a hundred tasks ago." },
-      { href: "/switch/", title: "Should I switch?", body: "Seventeen honest answers on when ChatGPT, Claude, OpenClaw, Hermes or your slide tool is enough, and when DeTars is worth it." },
+      { href: "/switch/", title: "Should I switch?", body: "Eighteen honest answers on when ChatGPT, Claude, OpenClaw, Hermes or your slide tool is enough, and when DeTars is worth it." },
       { href: "/auto-privacy/", title: "Auto Privacy", body: "Hide the names. Keep the story straight. Let AI compare two contracts without a decoder ring." },
       { href: "/stories/", title: "Stories", body: "First you ask the editor to cut all the noise from the stands. Then you ask for a second cut. Just the noise." }
     ]
@@ -564,7 +564,7 @@ const zh: HomeCopy = {
     h2: "一句话就能搞定的活，顺手的 AI 留着就行。<br><span class='grad'>哪天你成了几个 AI 之间的传话筒，再换一支团队。</span>",
     cards: [
       { href: "/zh/ai-team/", title: "为什么是一支团队", body: "单个 AI 帮你过这一关。一支团队，记得你一百个任务以前答应过谁。" },
-      { href: "/zh/switch/", title: "要不要换？", body: "17 个问题，讲清 ChatGPT、Claude、OpenClaw、Hermes、PPT 工具什么时候够用，什么时候值得换到 DeTars。" },
+      { href: "/zh/switch/", title: "要不要换？", body: "18 个问题，讲清 ChatGPT、Claude、OpenClaw、Hermes、PPT 工具什么时候够用，什么时候值得换到 DeTars。" },
       { href: "/zh/auto-privacy/", title: "自动隐私", body: "把名字遮住，把账算清。让 AI 核对合同，不用再翻自己编的密码本。" },
       { href: "/zh/stories/", title: "你想过的日子", body: "第一版，请 AI 把看台上的声音全剪掉。第二版，只要看台上的声音。" }
     ]

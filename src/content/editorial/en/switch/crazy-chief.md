@@ -5,7 +5,7 @@ slug: "crazy-chief"
 title: "AI has made me wildly productive at procrastinating. What can Crazy Chief do?"
 seoTitle: "AI has made me wildly productive at procrastinating. What can Crazy Chief do? | DeTars"
 description: "Stay put with a calendar if a deadline is all it takes to get you moving. Switch on Crazy Chief if the mere sight of a clean plan makes you wander off—and AI has helped you turn “haven’t started” into a desk…"
-order: 17
+order: 18
 group: "running-a-team"
 groupTitle: "Running a team"
 groupOrder: 5

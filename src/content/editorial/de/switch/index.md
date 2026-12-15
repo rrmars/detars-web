@@ -4,7 +4,7 @@ section: "switch"
 slug: "index"
 title: "Lohnt sich der Wechsel zu DeTars?"
 seoTitle: "Lohnt sich der Wechsel zu DeTars? Wann ChatGPT, Claude, OpenClaw oder Hermes ausreichen – und wann sich der Wechsel lohnt"
-description: "Bleib bei jeder KI, die dich in einem Schritt ans Ziel bringt. Siebzehn ehrliche Antworten darauf, wann ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian oder dein Folien-Tool ausreichen und wann sich DeTars lohnt."
+description: "Bleib bei jeder KI, die dich in einem Schritt ans Ziel bringt. Achtzehn ehrliche Antworten darauf, wann ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian oder dein Folien-Tool ausreichen und wann sich DeTars lohnt."
 order: 0
 ---
 

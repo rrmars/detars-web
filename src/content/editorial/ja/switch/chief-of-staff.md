@@ -5,7 +5,7 @@ slug: "chief-of-staff"
 title: "タスクが 3 つでも首席補佐官は必要？　300 個なら？"
 seoTitle: "タスクが 3 つでも首席補佐官は必要？　300 個なら？ | DeTars"
 description: "仕事が 3 件で、細かなこともすべて頭に入っているなら、個々のディレクターのままで十分。数十、数百件になり、去年の秋に誰が調べたかを思い出すだけで午後が終わるなら、首席補佐官へ。"
-order: 16
+order: 17
 group: "running-a-team"
 groupTitle: "チーム運営"
 groupOrder: 5

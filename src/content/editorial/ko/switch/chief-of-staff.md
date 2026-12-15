@@ -5,7 +5,7 @@ slug: "chief-of-staff"
 title: "작업이 세 개뿐인데 비서실장이 필요한가요? 삼백 개라면요?"
 seoTitle: "작업이 세 개뿐인데 비서실장이 필요한가요? 삼백 개라면요? | DeTars"
 description: "맡긴 일이 세 개이고 세부 사항을 모두 머릿속에서 충분히 관리할 수 있다면 개별 디렉터를 그대로 쓰세요. 일이 수십, 수백 개로 늘어나고 지난가을 누가 이것을 살펴봤는지 떠올리는 것만으로 오후가 지나간다면 비서실장으로 바꾸세요."
-order: 16
+order: 17
 group: "running-a-team"
 groupTitle: "팀 운영"
 groupOrder: 5

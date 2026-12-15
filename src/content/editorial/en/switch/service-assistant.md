@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "Can I handle customer chats on my own computer without opening my whole computer to them?"
 seoTitle: "Can I handle customer chats on my own computer without opening my whole computer to them? | DeTars"
 description: "Stay put with your help desk if it already handles tickets, orders and refunds smoothly. Switch on Service Assistant when you’re a small business starting out in group chats and DMs and want to run support from the computer you…"
-order: 15
+order: 16
 group: "running-a-team"
 groupTitle: "Running a team"
 groupOrder: 5

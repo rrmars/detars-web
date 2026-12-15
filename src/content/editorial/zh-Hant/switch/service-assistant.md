@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "我能在自己電腦上接待客戶，又不把整台電腦攤給他們看嗎？"
 seoTitle: "我能在自己電腦上接待客戶，又不把整台電腦攤給他們看嗎？ | DeTars"
 description: "不用換：你已經有成熟的工單、訂單和退款客服系統，跑得穩就別動它。值得換：小店剛起步，諮詢全堆在群組和私訊裡，你想先在自己電腦上把接待工作跑起來。"
-order: 15
+order: 16
 group: "带团队"
 groupTitle: "帶團隊"
 groupOrder: 5

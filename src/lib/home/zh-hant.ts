@@ -247,7 +247,7 @@ export const homeZhHant: HomeCopy = {
     h2: "一句話就能搞定的事，順手的 AI 留著就好。<br><span class='grad'>哪天你成了幾個 AI 之間的傳聲筒，再換一支團隊。</span>",
     cards: [
       { href: "/zh-hant/ai-team/", title: "為什麼是一支團隊", body: "單個 AI 幫你過這一關。一支團隊，記得你一百個任務以前答應過誰。" },
-      { href: "/zh-hant/switch/", title: "要不要換", body: "17 個問題，講清 ChatGPT、Claude、OpenClaw、Hermes、PPT 工具什麼時候夠用，什麼時候值得換到 DeTars。" },
+      { href: "/zh-hant/switch/", title: "要不要換", body: "18 個問題，講清 ChatGPT、Claude、OpenClaw、Hermes、PPT 工具什麼時候夠用，什麼時候值得換到 DeTars。" },
       { href: "/zh-hant/auto-privacy/", title: "自動隱私", body: "把名字遮住，把帳算清。讓 AI 核對合約，不用再翻自己編的密碼本。" },
       { href: "/zh-hant/stories/", title: "你想過的日子", body: "第一版，請 AI 把看台上的聲音全剪掉。第二版，只要看台上的聲音。" }
     ]

@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "Kann ich Kundenchats auf meinem eigenen Rechner betreuen, ohne ihnen den ganzen Rechner zu öffnen?"
 seoTitle: "Kann ich Kundenchats auf meinem eigenen Rechner betreuen, ohne ihnen den ganzen Rechner zu öffnen? | DeTars"
 description: "Bleib bei deinem Helpdesk, wenn er Tickets, Bestellungen und Rückerstattungen schon reibungslos bearbeitet. Schalte den Service-Assistenten ein, wenn du als kleines Unternehmen in Gruppenchats und Direktnachrichten anfängst und den Support von deinem vorhandenen Rechner aus betreiben möchtest."
-order: 15
+order: 16
 group: "running-a-team"
 groupTitle: "Ein Team führen"
 groupOrder: 5

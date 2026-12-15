@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "自分のパソコンで顧客とチャットしながら、パソコン全体を見せずに済みますか？"
 seoTitle: "自分のパソコンで顧客とチャットしながら、パソコン全体を見せずに済みますか？ | DeTars"
 description: "チケット、注文、返金が今のヘルプデスクでスムーズに回っているなら、そのままで。グループチャットや DM で商売を始め、手持ちのパソコンで顧客対応をしたいなら、Service Assistant を使えます。"
-order: 15
+order: 16
 group: "running-a-team"
 groupTitle: "チーム運営"
 groupOrder: 5

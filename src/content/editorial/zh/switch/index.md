@@ -4,7 +4,7 @@ section: "switch"
 slug: "index"
 title: "什么时候值得换到 DeTars？"
 seoTitle: "什么时候值得换到 DeTars？ChatGPT、Claude、OpenClaw、Hermes 用户的选型指南"
-description: "一句话就能出满意结果的活，手头顺手的 AI 留着就行。17 个问题，讲清 ChatGPT、Claude、OpenClaw、Hermes、OpenCode、Obsidian、PPT 工具什么时候够用，什么时候值得换到 DeTars。"
+description: "一句话就能出满意结果的活，手头顺手的 AI 留着就行。18 个问题，讲清 ChatGPT、Claude、OpenClaw、Hermes、OpenCode、Obsidian、PPT 工具什么时候够用，什么时候值得换到 DeTars。"
 order: 0
 ---
 

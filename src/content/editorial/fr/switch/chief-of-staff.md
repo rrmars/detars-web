@@ -5,7 +5,7 @@ slug: "chief-of-staff"
 title: "Ai-je besoin d’un chef de cabinet pour trois tâches ? Et pour trois cents ?"
 seoTitle: "Ai-je besoin d’un chef de cabinet pour trois tâches ? Et pour trois cents ? | DeTars"
 description: "Gardez des directeurs distincts si vous avez trois tâches sur votre bureau et que vous retenez facilement tous les détails. Passez à un chef de cabinet quand elles se comptent par dizaines ou par centaines, et que retrouver qui s’est penché sur le sujet l’automne dernier vous prend un après-midi."
-order: 16
+order: 17
 group: "running-a-team"
 groupTitle: "Gestion d’équipe"
 groupOrder: 5

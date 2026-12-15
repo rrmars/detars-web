@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "¿Puedo atender conversaciones de clientes en mi propio ordenador sin darles acceso a todo él?"
 seoTitle: "¿Puedo atender conversaciones de clientes en mi propio ordenador sin darles acceso a todo él? | DeTars"
 description: "Quédate con tu servicio de atención si ya gestiona sin problemas consultas, pedidos y reembolsos. Activa el asistente de servicio si tu pequeño negocio empieza en grupos y mensajes privados y quieres atender desde el ordenador que ya…"
-order: 15
+order: 16
 group: "running-a-team"
 groupTitle: "Dirigir un equipo"
 groupOrder: 5

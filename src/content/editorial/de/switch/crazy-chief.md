@@ -5,7 +5,7 @@ slug: "crazy-chief"
 title: "Dank KI bin ich beim Aufschieben wahnsinnig produktiv. Was kann Crazy Chief dagegen tun?"
 seoTitle: "Dank KI bin ich beim Aufschieben wahnsinnig produktiv. Was kann Crazy Chief dagegen tun? | DeTars"
 description: "Bleib beim Kalender, wenn eine Deadline genügt, um dich in Bewegung zu bringen. Schalte Crazy Chief ein, wenn du schon beim Anblick eines sauberen Plans abschweifst – und KI dir geholfen hat, aus „noch nicht angefangen“ einen Schreibtisch voller glänzender Beschäftigungsarbeiten zu machen …"
-order: 17
+order: 18
 group: "running-a-team"
 groupTitle: "Ein Team führen"
 groupOrder: 5

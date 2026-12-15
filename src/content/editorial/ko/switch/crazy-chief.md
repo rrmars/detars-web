@@ -5,7 +5,7 @@ slug: "crazy-chief"
 title: "AI 덕분에 미루는 일만 엄청나게 효율적이 됐어요. Crazy Chief는 뭘 해 주나요?"
 seoTitle: "AI 덕분에 미루는 일만 엄청나게 효율적이 됐어요. Crazy Chief는 뭘 해 주나요? | DeTars"
 description: "마감일만 있으면 움직이게 된다면 캘린더를 그대로 쓰세요. 깔끔한 계획만 보면 딴 길로 새고, AI 덕분에 “아직 시작도 안 함”이 그럴듯한 잡무로 가득한 책상으로 바뀌었다면 Crazy Chief를 켜 보세요…"
-order: 17
+order: 18
 group: "running-a-team"
 groupTitle: "팀 운영"
 groupOrder: 5

@@ -5,7 +5,7 @@ slug: "chief-of-staff"
 title: "只有三個任務，用得著幕僚長嗎？那三百個呢？"
 seoTitle: "只有三個任務，用得著幕僚長嗎？那三百個呢？ | DeTars"
 description: "直接找總監：手邊就兩三件事，細節全裝在你腦子裡，直接找各自的總監最痛快。交給幕僚長：累積到幾十、幾百個任務的時候——光回想「去年到底是誰查過這事」，就足夠翻掉一下午。"
-order: 16
+order: 17
 group: "带团队"
 groupTitle: "帶團隊"
 groupOrder: 5

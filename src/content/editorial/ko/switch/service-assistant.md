@@ -5,7 +5,7 @@ slug: "service-assistant"
 title: "내 컴퓨터 전체를 열어 주지 않고 고객 채팅을 내 컴퓨터에서 처리할 수 있나요?"
 seoTitle: "내 컴퓨터 전체를 열어 주지 않고 고객 채팅을 내 컴퓨터에서 처리할 수 있나요? | DeTars"
 description: "문의, 주문, 환불을 기존 고객 지원 도구가 이미 매끄럽게 처리한다면 그대로 쓰세요. 단체 채팅과 DM에서 막 사업을 시작한 소규모 사업자로서 이미 가진 컴퓨터로 고객 지원을 운영하고 싶다면 서비스 어시스턴트를 켜 보세요…"
-order: 15
+order: 16
 group: "running-a-team"
 groupTitle: "팀 운영"
 groupOrder: 5

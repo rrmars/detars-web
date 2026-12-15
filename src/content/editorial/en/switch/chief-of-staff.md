@@ -5,7 +5,7 @@ slug: "chief-of-staff"
 title: "Do I need a Chief of Staff for three tasks? What about three hundred?"
 seoTitle: "Do I need a Chief of Staff for three tasks? What about three hundred? | DeTars"
 description: "Stay put with individual directors when you have three jobs on the desk and every detail lives comfortably in your head. Switch to a Chief when the count hits dozens or hundreds—and simply remembering who looked into this last autumn eats an afternoon."
-order: 16
+order: 17
 group: "running-a-team"
 groupTitle: "Running a team"
 groupOrder: 5

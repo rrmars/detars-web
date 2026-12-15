@@ -5,7 +5,7 @@ slug: "chief-of-staff"
 title: "¿Necesito un jefe de gabinete para tres tareas? ¿Y para trescientas?"
 seoTitle: "¿Necesito un jefe de gabinete para tres tareas? ¿Y para trescientas? | DeTars"
 description: "Quédate con directores individuales cuando tengas tres encargos sobre la mesa y todos los detalles te quepan cómodamente en la cabeza. Pasa a un jefe de gabinete cuando sean decenas o cientos y solo recordar quién investigó esto el otoño pasado te consuma una tarde."
-order: 16
+order: 17
 group: "running-a-team"
 groupTitle: "Dirigir un equipo"
 groupOrder: 5
