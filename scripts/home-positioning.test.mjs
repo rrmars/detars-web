@@ -82,7 +82,7 @@ test('home scenarios cover the packs, chief of staff and chat in every locale; p
     assert.ok(!/Hours|几小时|幾小時/.test(source.split('proof:')[1].split('],')[0]), `${file}: proof says days`);
   }
   const catalog = read('src/lib/packs/catalog.ts');
-  assert.ok(catalog.includes('slug: "pet-care", glyph: "❥", hue: 95, status: "coming"'));
+  assert.ok(catalog.includes('slug: "pet-care", hue: 95, status: "coming"'));
 });
 
 test('privacy model links to the tracked comparison beside the Hugging Face model card in every locale', () => {

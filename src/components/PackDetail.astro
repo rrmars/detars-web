@@ -1,4 +1,5 @@
 ---
+import PackIcon from "@/components/PackIcon.astro";
 import { nextPack, packRoute, packsRoute, type PackMeta } from "@/lib/packs/catalog";
 import { getPacksCopy } from "@/lib/packs/copy";
 import { withLocale, type Locale } from "@/lib/site";
@@ -17,7 +18,7 @@ const nextName = copy.packs[next.key].name;
     <div class="reveal">
       <a class="back" href={withLocale(locale, packsRoute)}>← {ui.backLabel}</a>
       <div class="ident">
-        <span class="glyph" aria-hidden="true">{meta.glyph}</span>
+        <span class="pack-badge glyph" aria-hidden="true"><PackIcon pack={meta.key} /></span>
         <div>
           <div class="row">
             <span class="nm">{c.name}</span>
@@ -76,7 +77,7 @@ const nextName = copy.packs[next.key].name;
       <a class="btn-primary" href={withLocale(locale, "/download")} set:html={ui.ctaLabel} />
       <a class="next" href={withLocale(locale, packRoute(next.slug))} style={`--h:${next.hue}`}>
         <span class="nx-lab">{ui.nextLabel}</span>
-        <span class="nx-nm"><span class="nx-glyph" aria-hidden="true">{next.glyph}</span>{nextName} →</span>
+        <span class="nx-nm"><span class="nx-glyph" aria-hidden="true"><PackIcon pack={next.key} /></span>{nextName} →</span>
       </a>
     </div>
   </section>
@@ -87,11 +88,8 @@ const nextName = copy.packs[next.key].name;
   .back:hover { color: var(--accent2); }
 
   .ident { display: flex; align-items: center; gap: 16px; margin-top: 26px; }
-  .glyph {
-    width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; flex-shrink: 0;
-    font-size: 25px; line-height: 1; color: hsl(var(--h) 78% 74%);
-    background: hsl(var(--h) 62% 52% / 0.14); border: 1px solid hsl(var(--h) 62% 62% / 0.28);
-  }
+  .glyph { width: 60px; height: 60px; border-radius: 18px; }
+  .glyph :global(svg) { width: 30px; height: 30px; }
   .ident .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
   .ident .nm { font-family: var(--sg); font-size: 19px; font-weight: 700; }
   .ident .tag { margin-top: 5px; font-size: 14.5px; color: var(--muted); line-height: 1.55; max-width: 52ch; }
@@ -153,7 +151,8 @@ const nextName = copy.packs[next.key].name;
   .next:hover { transform: translateX(3px); }
   .nx-lab { font-family: var(--sg); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); }
   .nx-nm { font-size: 17px; font-weight: 500; color: var(--text); display: inline-flex; align-items: center; gap: 8px; }
-  .nx-glyph { color: hsl(var(--h) 78% 74%); }
+  .nx-glyph { color: hsl(var(--h) 78% 74%); width: 18px; height: 18px; }
+  .nx-glyph :global(svg) { width: 100%; height: 100%; }
 
   @media (max-width: 860px) {
     .io { grid-template-columns: 1fr; gap: 12px; }

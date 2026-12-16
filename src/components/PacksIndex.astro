@@ -1,4 +1,5 @@
 ---
+import PackIcon from "@/components/PackIcon.astro";
 import { packRoute, packs } from "@/lib/packs/catalog";
 import { getPacksCopy } from "@/lib/packs/copy";
 import { withLocale, type Locale } from "@/lib/site";
@@ -34,8 +35,9 @@ const answerLabel = t("answerShort", locale);
         const c = copy.packs[p.key];
         return (
           <a class="pcard" href={withLocale(locale, packRoute(p.slug))} style={`--h:${p.hue}`}>
-            <div class="pcard-top">
-              <span class="glyph" aria-hidden="true">{p.glyph}</span>
+            <div class="pcard-art">
+              <span class="pcard-wm" aria-hidden="true"><PackIcon pack={p.key} thin /></span>
+              <span class="pack-badge pcard-badge" aria-hidden="true"><PackIcon pack={p.key} /></span>
               <span class={`st st--${p.status}`}>{ui.statusLabels[p.status]}</span>
             </div>
             <h3>{c.name}</h3>
@@ -87,24 +89,30 @@ const answerLabel = t("answerShort", locale);
 
   .pack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); gap: 16px; margin-top: 30px; }
   .pcard {
-    position: relative; display: flex; flex-direction: column; padding: 24px 24px 22px;
+    position: relative; display: flex; flex-direction: column; padding: 0 24px 22px; overflow: hidden;
     border: 1px solid var(--line); border-radius: 18px;
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012));
     transition: border-color 0.24s var(--ease), transform 0.24s var(--ease), background 0.24s var(--ease);
   }
   .pcard:hover { border-color: hsl(var(--h) 70% 62% / 0.45); transform: translateY(-3px); background: linear-gradient(180deg, hsl(var(--h) 70% 60% / 0.08), rgba(255, 255, 255, 0.012)); }
-  .pcard-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .glyph {
-    width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center;
-    font-size: 19px; line-height: 1; color: hsl(var(--h) 78% 74%);
-    background: hsl(var(--h) 62% 52% / 0.14); border: 1px solid hsl(var(--h) 62% 62% / 0.26);
+  /* Same colour band + badge + watermark as the home rail, sized up for the store. */
+  .pcard-art {
+    position: relative; height: 112px; margin: 0 -24px; padding: 0 24px; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px;
+    background: radial-gradient(90% 140% at 20% 0%, hsl(var(--h) 85% 58% / 0.3), transparent 70%), linear-gradient(180deg, hsl(var(--h) 60% 40% / 0.14), transparent);
+    border-bottom: 1px solid hsl(var(--h) 60% 60% / 0.1);
   }
+  .pcard-wm { position: absolute; right: -20px; top: -26px; width: 140px; height: 140px; color: hsl(var(--h) 80% 70% / 0.1); transform: rotate(-8deg); }
+  .pcard-wm :global(svg) { width: 100%; height: 100%; }
+  .pcard-badge { width: 64px; height: 64px; border-radius: 19px; transform: translateY(24px); transition: transform 0.3s var(--ease); }
+  .pcard-badge :global(svg) { width: 32px; height: 32px; }
+  .pcard:hover .pcard-badge { transform: translateY(22px) scale(1.04); }
+  .pcard-art .st { position: relative; margin-bottom: 12px; }
   .st { font-family: var(--sg); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 9px; border-radius: 999px; white-space: nowrap; }
   .st--live { color: var(--green); background: rgba(70, 211, 154, 0.1); border: 1px solid rgba(70, 211, 154, 0.28); }
   .st--polishing { color: var(--accent2); background: rgba(255, 106, 61, 0.1); border: 1px solid rgba(255, 106, 61, 0.3); }
   .st--new { color: #d3c2ff; background: rgba(160, 130, 255, 0.11); border: 1px solid rgba(160, 130, 255, 0.32); }
   .st--coming { color: var(--muted); background: rgba(255, 255, 255, 0.04); border: 1px dashed rgba(255, 255, 255, 0.22); }
-  .pcard h3 { margin-top: 18px; font-family: var(--sg); font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+  .pcard h3 { margin-top: 38px; font-family: var(--sg); font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
   .pcard .tag { margin-top: 9px; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
   .chips { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
   .chips li { font-size: 11.5px; line-height: 1.5; color: var(--faint); border: 1px solid var(--line); border-radius: 7px; padding: 4px 8px; }

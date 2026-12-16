@@ -2,6 +2,7 @@
 // Home-page rail for the pack store. Deliberately shows every pack rather than a
 // curated three: the point of the section is that there are a lot of them and
 // they share one engine.
+import PackIcon from "@/components/PackIcon.astro";
 import { packRoute, packs, packsRoute } from "@/lib/packs/catalog";
 import { getPacksCopy } from "@/lib/packs/copy";
 import { withLocale, type Locale } from "@/lib/site";
@@ -25,7 +26,10 @@ const ui = copy.ui;
         const c = copy.packs[p.key];
         return (
           <a class="hp" href={withLocale(locale, packRoute(p.slug))} style={`--h:${p.hue}`}>
-            <span class="hp-glyph" aria-hidden="true">{p.glyph}</span>
+            <span class="hp-art" aria-hidden="true">
+              <span class="hp-wm"><PackIcon pack={p.key} thin /></span>
+              <span class="pack-badge hp-badge"><PackIcon pack={p.key} /></span>
+            </span>
             <span class="hp-nm">{c.name}</span>
             <span class="hp-tag">{c.tagline}</span>
             <span class={`hp-st hp-st--${p.status}`}>{ui.statusLabels[p.status]}</span>
@@ -48,18 +52,26 @@ const ui = copy.ui;
 
   .hp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(222px, 1fr)); gap: 12px; margin-top: 40px; }
   .hp {
-    position: relative; display: flex; flex-direction: column; gap: 8px; padding: 18px 18px 16px;
+    position: relative; display: flex; flex-direction: column; gap: 8px; padding: 0 0 16px; overflow: hidden;
     border: 1px solid var(--line); border-radius: 15px; background: rgba(255, 255, 255, 0.022);
     transition: border-color 0.24s var(--ease), transform 0.24s var(--ease), background 0.24s var(--ease);
   }
   .hp:hover { border-color: hsl(var(--h) 70% 62% / 0.45); background: hsl(var(--h) 70% 60% / 0.07); transform: translateY(-2px); }
-  .hp-glyph {
-    width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; font-size: 15px; line-height: 1;
-    color: hsl(var(--h) 78% 74%); background: hsl(var(--h) 62% 52% / 0.14); border: 1px solid hsl(var(--h) 62% 62% / 0.26);
+  /* Colour band with the pack's badge sitting on its lower edge and a large faint
+     copy of the same icon as a watermark — every card reads as its own app. */
+  .hp-art {
+    position: relative; height: 104px; display: flex; align-items: flex-end; padding: 0 18px; margin-bottom: 8px;
+    background: radial-gradient(90% 140% at 20% 0%, hsl(var(--h) 85% 58% / 0.3), transparent 70%), linear-gradient(180deg, hsl(var(--h) 60% 40% / 0.14), transparent);
+    border-bottom: 1px solid hsl(var(--h) 60% 60% / 0.1);
   }
-  .hp-nm { font-family: var(--sg); font-size: 16px; font-weight: 600; }
-  .hp-tag { font-size: 12.5px; line-height: 1.55; color: var(--muted); }
-  .hp-st { margin-top: 4px; font-family: var(--sg); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
+  .hp-wm { position: absolute; right: -18px; top: -22px; width: 128px; height: 128px; color: hsl(var(--h) 80% 70% / 0.1); transform: rotate(-8deg); }
+  .hp-wm :global(svg) { width: 100%; height: 100%; }
+  .hp-badge { width: 60px; height: 60px; border-radius: 18px; transform: translateY(22px); transition: transform 0.3s var(--ease); }
+  .hp-badge :global(svg) { width: 30px; height: 30px; }
+  .hp:hover .hp-badge { transform: translateY(20px) scale(1.04); }
+  .hp-nm { margin-top: 18px; padding: 0 18px; font-family: var(--sg); font-size: 16.5px; font-weight: 600; }
+  .hp-tag { padding: 0 18px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+  .hp-st { margin-top: 4px; padding: 0 18px; font-family: var(--sg); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
   .hp-st--live { color: rgba(70, 211, 154, 0.85); }
   .hp-st--polishing { color: rgba(255, 178, 122, 0.85); }
   .hp-st--new { color: rgba(211, 194, 255, 0.85); }

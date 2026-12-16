@@ -32,9 +32,8 @@ export type PackKey =
 export type PackMeta = {
   key: PackKey;
   slug: string;
-  /** Card glyph. Deliberately one character so the cards stay a family. */
-  glyph: string;
-  /** Hue in degrees, used only to tint the glyph tile — the page stays brand-orange. */
+  /** Hue in degrees, used only to tint the pack's badge and colour band — the page stays brand-orange.
+   *  The icon itself is drawn per key in ./icons.ts. */
   hue: number;
   status: PackStatus;
 };
@@ -43,16 +42,16 @@ export type PackMeta = {
 // The playful ones lead and the companionable ones close, because the store
 // headline promises "好用、好玩" and the first card has to earn the second word.
 export const packs: PackMeta[] = [
-  { key: "summon", slug: "summon", glyph: "☾", hue: 250, status: "new" },
-  { key: "metaphysics", slug: "destiny", glyph: "✷", hue: 275, status: "live" },
-  { key: "aivideo", slug: "ai-video", glyph: "▶", hue: 45, status: "live" },
-  { key: "equity", slug: "equity", glyph: "◈", hue: 150, status: "live" },
-  { key: "content-research", slug: "research", glyph: "◎", hue: 205, status: "live" },
-  { key: "programming", slug: "coding", glyph: "⌘", hue: 22, status: "live" },
-  { key: "data-studio", slug: "data-studio", glyph: "▦", hue: 190, status: "live" },
-  { key: "talking-head", slug: "talking-head", glyph: "▤", hue: 340, status: "polishing" },
-  { key: "creative-writing", slug: "creative-writing", glyph: "✎", hue: 280, status: "live" },
-  { key: "pet-care", slug: "pet-care", glyph: "❥", hue: 95, status: "coming" }
+  { key: "summon", slug: "summon", hue: 250, status: "new" },
+  { key: "metaphysics", slug: "destiny", hue: 275, status: "live" },
+  { key: "aivideo", slug: "ai-video", hue: 45, status: "live" },
+  { key: "equity", slug: "equity", hue: 150, status: "live" },
+  { key: "content-research", slug: "research", hue: 205, status: "live" },
+  { key: "programming", slug: "coding", hue: 22, status: "live" },
+  { key: "data-studio", slug: "data-studio", hue: 190, status: "live" },
+  { key: "talking-head", slug: "talking-head", hue: 340, status: "live" },
+  { key: "creative-writing", slug: "creative-writing", hue: 280, status: "live" },
+  { key: "pet-care", slug: "pet-care", hue: 95, status: "coming" }
 ];
 
 export const packBySlug = new Map(packs.map((p) => [p.slug, p]));

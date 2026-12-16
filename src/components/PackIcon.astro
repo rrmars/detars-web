@@ -1,0 +1,18 @@
+---
+// One pack icon as inline SVG. Size and colour come from the parent (width/height
+// and `color`); the stroke follows currentColor so every tile tints it freely.
+import type { PackKey } from "@/lib/packs/catalog";
+import { packIcons } from "@/lib/packs/icons";
+
+type Props = { pack: PackKey; class?: string; thin?: boolean };
+const { pack, class: cls, thin = false } = Astro.props;
+---
+
+<svg class:list={["pi", cls, { "pi--thin": thin }]} viewBox="0 0 24 24" aria-hidden="true" focusable="false"><Fragment set:html={packIcons[pack]} /></svg>
+
+<style>
+  .pi { display: block; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .pi--thin { stroke-width: 1.2; }
+  .pi :global(.f) { fill: currentColor; fill-opacity: 0.3; }
+  .pi :global(.s) { fill: currentColor; stroke: none; }
+</style>
