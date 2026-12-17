@@ -241,7 +241,7 @@ export const homeDe: HomeCopy = {
     h2: "Bleib bei jeder KI, die dich in einem Schritt ans Ziel bringt.<br><span class='grad'>Wechsle an dem Tag, an dem du zum Projektmanager wirst.</span>",
     cards: [
       { href: "/de/ai-team/", title: "Warum ein KI-Team", body: "Eine KI hilft dir beim nächsten Schritt. Ein Team erinnert sich an das Versprechen, das du vor hundert Aufgaben gegeben hast." },
-      { href: "/de/switch/", title: "Lohnt sich der Wechsel?", body: "Achtzehn ehrliche Antworten darauf, wann ChatGPT, Claude, OpenClaw, Hermes oder dein Folien-Tool ausreichen und wann sich DeTars lohnt." },
+      { href: "/de/switch/", title: "Lohnt sich der Wechsel?", body: "Neunzehn ehrliche Antworten darauf, wann ChatGPT, Claude, OpenClaw, Hermes oder dein Folien-Tool ausreichen und wann sich DeTars lohnt." },
       { href: "/de/auto-privacy/", title: "Auto-Datenschutz", body: "Namen verbergen. Zusammenhänge bewahren. Lass KI zwei Verträge vergleichen, ohne einen Geheimcode entschlüsseln zu müssen." },
       { href: "/de/stories/", title: "Geschichten", body: "Erst bittest du den Editor, den ganzen Lärm von den Rängen herauszuschneiden. Dann bittest du um einen zweiten Schnitt. Nur den Lärm." }
     ]

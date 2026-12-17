@@ -4,7 +4,7 @@ section: "switch"
 slug: "index"
 title: "DeTars に乗り換えるべき？"
 seoTitle: "DeTars に乗り換えるべき？ ChatGPT、Claude、OpenClaw、Hermes を使い続けるときと乗り換えるとき"
-description: "一往復で用が済むなら、今の AI をそのままどうぞ。ChatGPT、Claude、OpenClaw、Hermes、OpenCode、Obsidian やスライドツールで十分なときと、DeTars を使う価値があるとき。18 の問いに正直に答えます。"
+description: "一往復で用が済むなら、今の AI をそのままどうぞ。ChatGPT、Claude、OpenClaw、Hermes、OpenCode、Obsidian やスライドツールで十分なときと、DeTars を使う価値があるとき。19 の問いに正直に答えます。"
 order: 0
 ---
 

@@ -13,7 +13,7 @@ export const scenariosMarker = '\n## Scenarios\n';
 export const mainSections = [
   ['/', 'DeTars — An AI team for the work you do. And the life you do it for.'],
   ['/ai-team/', 'Why DeTars? Meet your personal AI team'],
-  ['/switch/', 'Should I switch to DeTars? Eighteen honest answers'],
+  ['/switch/', 'Should I switch to DeTars? Nineteen honest answers'],
   ['/auto-privacy/', 'Auto Privacy: sensitive text becomes aliases on your computer before it reaches the model'],
   ['/stories/', 'Stories: a personal AI team at work and at home'],
   ['/how-it-works/', 'How DeTars works'],
@@ -25,7 +25,7 @@ export const mainSections = [
   ['/faq/', 'Frequently asked questions'],
   ['/zh/', 'DeTars 中文首页'],
   ['/zh/ai-team/', '为什么是 DeTars：你的私人 AI 团队'],
-  ['/zh/switch/', '什么时候值得换到 DeTars？18 个问题'],
+  ['/zh/switch/', '什么时候值得换到 DeTars？19 个问题'],
   ['/zh/auto-privacy/', '自动隐私：敏感文字在本机换成代称再送给模型'],
   ['/zh/stories/', '故事：一支私人 AI 团队陪你工作，也陪你过日子']
 ];

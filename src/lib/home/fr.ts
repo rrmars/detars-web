@@ -247,7 +247,7 @@ export const homeFr: HomeCopy = {
     h2: "Gardez toute IA qui vous donne le résultat en un échange.<br><span class='grad'>Changez le jour où vous devenez chef de projet.</span>",
     cards: [
       { href: "/fr/ai-team/", title: "Pourquoi une équipe IA", body: "Une IA vous aide à terminer cet échange. Une équipe se souvient de la promesse que vous avez faite cent tâches plus tôt." },
-      { href: "/fr/switch/", title: "Faut-il changer ?", body: "Dix-huit réponses franches pour savoir quand ChatGPT, Claude, OpenClaw, Hermes ou votre outil de présentation suffisent, et quand DeTars vaut le coup." },
+      { href: "/fr/switch/", title: "Faut-il changer ?", body: "Dix-neuf réponses franches pour savoir quand ChatGPT, Claude, OpenClaw, Hermes ou votre outil de présentation suffisent, et quand DeTars vaut le coup." },
       { href: "/fr/auto-privacy/", title: "Confidentialité auto", body: "Masquez les noms. Gardez une histoire cohérente. Laissez l’IA comparer deux contrats sans carnet de décodage." },
       { href: "/fr/stories/", title: "Histoires", body: "D’abord, vous demandez au monteur de couper tout le bruit des tribunes. Puis vous demandez une deuxième version. Avec seulement le bruit." }
     ]

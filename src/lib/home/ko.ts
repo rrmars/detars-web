@@ -229,7 +229,7 @@ export const homeKo: HomeCopy = {
     h2: "한 번에 해내는 AI는 그대로 쓰세요.<br><span class='grad'>당신이 프로젝트 관리자가 되는 날, 바꿔 보세요.</span>",
     cards: [
       { href: "/ko/ai-team/", title: "왜 AI 팀인가요?", body: "AI 하나는 눈앞의 일을 끝내도록 돕습니다. 팀은 백 개의 작업 전에 당신이 한 약속을 기억합니다." },
-      { href: "/ko/switch/", title: "바꿔야 할까?", body: "ChatGPT, Claude, OpenClaw, Hermes 또는 프레젠테이션 도구로 충분한 때와 DeTars가 제값을 하는 때에 관한 솔직한 답변 18개." },
+      { href: "/ko/switch/", title: "바꿔야 할까?", body: "ChatGPT, Claude, OpenClaw, Hermes 또는 프레젠테이션 도구로 충분한 때와 DeTars가 제값을 하는 때에 관한 솔직한 답변 19개." },
       { href: "/ko/auto-privacy/", title: "자동 개인정보 보호", body: "이름은 감추고 맥락은 그대로. 대응표를 뒤적이지 않고 AI에게 두 계약을 비교하게 하세요." },
       { href: "/ko/stories/", title: "이야기", body: "처음에는 편집자에게 관중석의 소음을 전부 지워 달라고 합니다. 그러고는 두 번째 편집본을 부탁합니다. 소리만 남겨 달라고요." }
     ]

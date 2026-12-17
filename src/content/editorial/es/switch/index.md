@@ -4,7 +4,7 @@ section: "switch"
 slug: "index"
 title: "¿Me cambio a DeTars?"
 seoTitle: "¿Me cambio a DeTars? Cuándo seguir con ChatGPT, Claude, OpenClaw o Hermes y cuándo cambiar"
-description: "Quédate con cualquier IA que te resuelva las cosas en una sola interacción. Dieciocho respuestas honestas sobre cuándo bastan ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian o tu herramienta de presentaciones y cuándo merece la pena DeTars."
+description: "Quédate con cualquier IA que te resuelva las cosas en una sola interacción. Diecinueve respuestas honestas sobre cuándo bastan ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian o tu herramienta de presentaciones y cuándo merece la pena DeTars."
 order: 0
 ---
 

@@ -4,7 +4,7 @@ section: "switch"
 slug: "index"
 title: "DeTars로 바꿔야 할까요?"
 seoTitle: "DeTars로 바꿔야 할까요? ChatGPT, Claude, OpenClaw, Hermes를 계속 쓸 때와 바꿀 때"
-description: "한 번의 요청으로 원하는 결과에 도달하게 해 주는 AI라면 계속 쓰세요. ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian이나 프레젠테이션 도구로 충분할 때와 DeTars를 쓸 만할 때에 관한 열여덟 가지 솔직한 답변입니다."
+description: "한 번의 요청으로 원하는 결과에 도달하게 해 주는 AI라면 계속 쓰세요. ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian이나 프레젠테이션 도구로 충분할 때와 DeTars를 쓸 만할 때에 관한 열아홉 가지 솔직한 답변입니다."
 order: 0
 ---
 

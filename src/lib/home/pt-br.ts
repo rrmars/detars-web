@@ -197,7 +197,7 @@ export const homePtBr: HomeCopy = {
     h2: "Fique com a IA que resolve tudo em uma única interação.<br><span class='grad'>Troque no dia em que você virar gerente de projeto.</span>",
     cards: [
       { href: "/pt-br/ai-team/", title: "Por que uma equipe de IA", body: "Uma IA ajuda você a concluir esta interação. Uma equipe se lembra da promessa que você fez cem tarefas atrás." },
-      { href: "/pt-br/switch/", title: "Devo trocar?", body: "Dezoito respostas honestas sobre quando ChatGPT, Claude, OpenClaw, Hermes ou sua ferramenta de apresentações bastam — e quando vale a pena usar o DeTars." },
+      { href: "/pt-br/switch/", title: "Devo trocar?", body: "Dezenove respostas honestas sobre quando ChatGPT, Claude, OpenClaw, Hermes ou sua ferramenta de apresentações bastam — e quando vale a pena usar o DeTars." },
       { href: "/pt-br/auto-privacy/", title: "Privacidade automática", body: "Oculte os nomes. Mantenha a história coerente. Deixe a IA comparar dois contratos sem precisar decifrar códigos." },
       { href: "/pt-br/stories/", title: "Histórias", body: "Primeiro, você pede ao editor que corte todo o barulho da torcida. Depois, pede uma segunda versão. Só com o barulho." }
     ]

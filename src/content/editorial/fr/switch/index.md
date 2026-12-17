@@ -4,7 +4,7 @@ section: "switch"
 slug: "index"
 title: "Faut-il passer à DeTars ?"
 seoTitle: "Faut-il passer à DeTars ? Quand garder ChatGPT, Claude, OpenClaw ou Hermes, et quand changer"
-description: "Gardez toute IA qui vous mène au résultat en un échange. Dix-huit réponses honnêtes sur les cas où ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian ou votre outil de présentation suffisent, et ceux où DeTars vaut le détour."
+description: "Gardez toute IA qui vous mène au résultat en un échange. Dix-neuf réponses honnêtes sur les cas où ChatGPT, Claude, OpenClaw, Hermes, OpenCode, Obsidian ou votre outil de présentation suffisent, et ceux où DeTars vaut le détour."
 order: 0
 ---
 

@@ -247,7 +247,7 @@ export const homeEs: HomeCopy = {
     h2: "Quédate con la IA que te resuelve las cosas en un solo turno.<br><span class='grad'>Cambia el día en que te conviertas en jefe de proyecto.</span>",
     cards: [
       { href: "/es/ai-team/", title: "Por qué un equipo de IA", body: "Una IA te ayuda a terminar este turno. Un equipo recuerda la promesa que hiciste hace cien tareas." },
-      { href: "/es/switch/", title: "¿Me cambio?", body: "Dieciocho respuestas sinceras sobre cuándo bastan ChatGPT, Claude, OpenClaw, Hermes o tu herramienta de presentaciones, y cuándo merece la pena DeTars." },
+      { href: "/es/switch/", title: "¿Me cambio?", body: "Diecinueve respuestas sinceras sobre cuándo bastan ChatGPT, Claude, OpenClaw, Hermes o tu herramienta de presentaciones, y cuándo merece la pena DeTars." },
       { href: "/es/auto-privacy/", title: "Privacidad automática", body: "Oculta los nombres. Mantén intacta la historia. Deja que la IA compare dos contratos sin necesitar una clave para descifrarlos." },
       { href: "/es/stories/", title: "Historias", body: "Primero le pides al editor que quite todo el ruido de las gradas. Luego le pides un segundo montaje. Solo el ruido." }
     ]

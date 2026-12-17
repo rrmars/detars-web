@@ -247,7 +247,7 @@ export const homeJa: HomeCopy = {
     h2: "一往復で用が済むなら、今の AI をそのままどうぞ。<br><span class='grad'>あなたがプロジェクトマネージャーになったら、乗り換えどき。</span>",
     cards: [
       { href: "/ja/ai-team/", title: "なぜ AI チームなのか", body: "一つの AI は目の前の一往復を手伝う。チームは 100 のタスクをさかのぼった先の約束を覚えている。" },
-      { href: "/ja/switch/", title: "乗り換えるべき?", body: "ChatGPT、Claude、OpenClaw、Hermes やスライドツールで十分なときと、DeTars を使う価値があるとき。18 の問いに正直に答えます。" },
+      { href: "/ja/switch/", title: "乗り換えるべき?", body: "ChatGPT、Claude、OpenClaw、Hermes やスライドツールで十分なときと、DeTars を使う価値があるとき。19 の問いに正直に答えます。" },
       { href: "/ja/auto-privacy/", title: "自動プライバシー", body: "名前は隠す。話のつじつまは合わせる。暗号解読なしで、AI に二つの契約書を比較してもらう。" },
       { href: "/ja/stories/", title: "ストーリー", body: "最初に編集者に頼むのは、観客席の声をすべて消すこと。それから、もう一本作ってと頼みます。声だけを残したものを。" }
     ]
