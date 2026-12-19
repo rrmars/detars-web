@@ -30,6 +30,12 @@
 }
 .sw-lane-n { margin-top: 6px; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
 .sw-cards { display: grid; grid-auto-rows: 1fr; gap: 14px; margin-top: 20px; }
+/* Side by side, the three lanes share their rows, so a lane title that wraps to two lines
+   (longer in most languages than in Chinese) does not push that lane's cards below its neighbours'. */
+@media (min-width: 1181px) {
+  .sw-lanes { grid-template-rows: auto auto 1fr; row-gap: 0; }
+  .sw-lane { grid-row: span 3; grid-template-rows: subgrid; }
+}
 
 .sw-qhead { margin-top: 88px; padding-top: 36px; border-top: 1px solid var(--line); font-weight: 800; font-size: clamp(24px, 2.8vw, 34px); letter-spacing: -0.02em; }
 .editorial .sw-column + .ed-body { margin-top: 14px; }

@@ -165,12 +165,17 @@ export type SwitchColumnCopy = {
 
 export const switchLanes: readonly SwitchLane[] = ["already", "goal", "why"];
 
-/** Reading time from the article text: CJK characters at about 400 a minute, other words at about 220. */
+/** Reading time from the article text: Han characters at about 400 a minute; kana, which are phonetic and
+ * short, at about 800 (so mixed Japanese lands near the usual 600 characters a minute); words of every other
+ * script (Latin with accents, Hangul, digits) at about 220. */
 export function readingMinutes(markdown: string): number {
   const text = markdown.replace(/<[^>]+>/g, " ").replace(/\]\([^)]*\)/g, "]");
-  const cjk = (text.match(/[\u3400-\u9fff\uf900-\ufaff]/g) ?? []).length;
-  const words = (text.replace(/[\u3400-\u9fff\uf900-\ufaff]/g, " ").match(/[A-Za-z0-9]+/g) ?? []).length;
-  return Math.max(1, Math.round(cjk / 400 + words / 220));
+  const han = /\p{Script=Han}/gu;
+  const kana = /[\p{Script=Hiragana}\p{Script=Katakana}ー]/gu;
+  const hanCount = (text.match(han) ?? []).length;
+  const kanaCount = (text.match(kana) ?? []).length;
+  const words = (text.replace(han, " ").replace(kana, " ").match(/[\p{L}\p{N}][\p{L}\p{M}\p{N}'’-]*/gu) ?? []).length;
+  return Math.max(1, Math.round(hanCount / 400 + kanaCount / 800 + words / 220));
 }
 
 export const switchColumnCopy: Partial<Record<Locale, SwitchColumnCopy>> = {
@@ -187,5 +192,117 @@ export const switchColumnCopy: Partial<Record<Locale, SwitchColumnCopy>> = {
     readNext: "接着读",
     home: "回到 Switch 首页",
     minutes: "约 {n} 分钟"
+  },
+  "en": {
+    name: "The Switch Column",
+    tagline: "When your AI becomes a team, what changes?",
+    ask: "What brings you here?",
+    lanes: {
+      already: { title: "I already use other AIs.", note: "I want to know what DeTars actually adds." },
+      goal: { title: "There’s something I really want to get done.", note: "I want to see how this team could help me." },
+      why: { title: "I want to know why you design AI this way.", note: "I’m curious about the thinking behind it." }
+    },
+    questions: "{n} specific questions",
+    readNext: "Read next",
+    home: "Back to Switch home",
+    minutes: "About {n} min read"
+  },
+  "zh-Hant": {
+    name: "Switch 專欄",
+    tagline: "當你的 AI 成為一支團隊，什麼會發生改變？",
+    ask: "你為什麼來到這裡？",
+    lanes: {
+      already: { title: "我已經在用其他 AI。", note: "我想知道，DeTars 到底多了什麼。" },
+      goal: { title: "我有一件很想做成的事。", note: "我想看看，這支團隊能怎樣幫助我。" },
+      why: { title: "我想了解你們為什麼這樣設計 AI。", note: "我對這背後的想法感興趣。" }
+    },
+    questions: "{n} 個具體問題",
+    readNext: "接著讀",
+    home: "回到 Switch 首頁",
+    minutes: "約 {n} 分鐘"
+  },
+  "ja": {
+    name: "Switch コラム",
+    tagline: "AI がチームになったら、何が変わるのか？",
+    ask: "あなたがここに来た理由は？",
+    lanes: {
+      already: { title: "もうほかの AI を使っています。", note: "DeTars で何が増えるのか、知りたい。" },
+      goal: { title: "どうしても形にしたいことがあります。", note: "このチームがどう力になってくれるのか、見てみたい。" },
+      why: { title: "なぜこういう AI の作り方をするのか、知りたい。", note: "その背景にある考え方に興味があります。" }
+    },
+    questions: "{n} の具体的な問い",
+    readNext: "続けて読む",
+    home: "Switch のトップに戻る",
+    minutes: "約 {n} 分"
+  },
+  "fr": {
+    name: "La chronique Switch",
+    tagline: "Quand votre IA devient une équipe, qu’est-ce qui change ?",
+    ask: "Qu’est-ce qui vous amène ici ?",
+    lanes: {
+      already: { title: "J’utilise déjà d’autres IA.", note: "Je veux savoir ce que DeTars apporte de plus." },
+      goal: { title: "J’ai quelque chose que je tiens vraiment à réussir.", note: "Je veux voir comment cette équipe peut m’aider." },
+      why: { title: "Je veux comprendre pourquoi vous concevez l’IA ainsi.", note: "Les idées derrière tout ça m’intéressent." }
+    },
+    questions: "{n} questions concrètes",
+    readNext: "À lire ensuite",
+    home: "Retour à l’accueil de Switch",
+    minutes: "Environ {n} min"
+  },
+  "es": {
+    name: "Columna Switch",
+    tagline: "Cuando tu IA se convierte en un equipo, ¿qué cambia?",
+    ask: "¿Qué te trae por aquí?",
+    lanes: {
+      already: { title: "Ya uso otras IA.", note: "Quiero saber qué aporta DeTars que no tenga ya." },
+      goal: { title: "Hay algo que quiero sacar adelante.", note: "Quiero ver cómo puede ayudarme este equipo." },
+      why: { title: "Quiero entender por qué diseñáis así la IA.", note: "Me interesan las ideas que hay detrás." }
+    },
+    questions: "{n} preguntas concretas",
+    readNext: "Sigue leyendo",
+    home: "Volver a la portada de Switch",
+    minutes: "Unos {n} minutos"
+  },
+  "ko": {
+    name: "Switch 칼럼",
+    tagline: "AI가 하나의 팀이 되면, 무엇이 달라질까요?",
+    ask: "어떤 이유로 오셨나요?",
+    lanes: {
+      already: { title: "이미 다른 AI를 쓰고 있어요.", note: "DeTars에 정확히 뭐가 더 있는지 궁금해요." },
+      goal: { title: "꼭 이루고 싶은 일이 있어요.", note: "이 팀이 저를 어떻게 도울 수 있는지 보고 싶어요." },
+      why: { title: "왜 AI를 이렇게 설계했는지 알고 싶어요.", note: "그 뒤에 있는 생각이 궁금해요." }
+    },
+    questions: "구체적인 질문 {n}가지",
+    readNext: "이어서 읽기",
+    home: "Switch 칼럼 홈으로 돌아가기",
+    minutes: "약 {n}분"
+  },
+  "pt-BR": {
+    name: "Coluna Switch",
+    tagline: "Quando a sua IA vira uma equipe, o que muda?",
+    ask: "O que trouxe você até aqui?",
+    lanes: {
+      already: { title: "Já uso outras IAs.", note: "Quero saber o que o DeTars tem a mais." },
+      goal: { title: "Tenho uma coisa que quero muito tirar do papel.", note: "Quero ver como essa equipe pode me ajudar." },
+      why: { title: "Quero entender por que vocês projetam a IA desse jeito.", note: "Tenho curiosidade pelas ideias por trás disso." }
+    },
+    questions: "{n} perguntas concretas",
+    readNext: "Continue lendo",
+    home: "Voltar ao início da coluna Switch",
+    minutes: "Cerca de {n} min de leitura"
+  },
+  "de": {
+    name: "Switch-Kolumne",
+    tagline: "Was ändert sich, wenn deine KI zu einem Team wird?",
+    ask: "Warum bist du hier?",
+    lanes: {
+      already: { title: "Ich nutze schon andere KIs.", note: "Ich will wissen, was DeTars eigentlich mehr kann." },
+      goal: { title: "Ich habe etwas, das ich unbedingt schaffen will.", note: "Ich will sehen, wie mir dieses Team dabei helfen kann." },
+      why: { title: "Ich will verstehen, warum ihr KI so gestaltet.", note: "Mich interessieren die Gedanken dahinter." }
+    },
+    questions: "{n} konkrete Fragen",
+    readNext: "Weiterlesen",
+    home: "Zurück zur Switch-Startseite",
+    minutes: "ca. {n} Minuten"
   }
 };
