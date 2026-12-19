@@ -1,0 +1,91 @@
+/* Switch column: the wide /switch index with its three entry lanes, and the body of a column article.
+   Pages without column articles (other locales, the questions) keep the plain editorial layout. */
+
+/* ---- /switch index ---- */
+.editorial.shell.is-wide { max-width: none; }
+.editorial.is-wide .ed-head { max-width: 900px; }
+.editorial.is-wide .ed-body { max-width: 780px; }
+.editorial .ed-dek { margin-top: 20px; font-size: clamp(19px, 2.1vw, 24px); line-height: 1.5; color: var(--muted); text-wrap: balance; }
+
+/* Chinese display lines wrap at spaces and punctuation, so a balanced two-line title never splits a word
+   such as 团|队. A run with no break point still wraps rather than overflowing. Pull quotes keep ordinary
+   wrapping on phones: there a whole quote like 「…删了？」 can be wider than the line, and the fallback
+   break would land before the question mark. */
+:lang(zh) .ed-dek, :lang(zh) .sw-lane-t, :lang(zh) .sw-t, :lang(zh) .sw-d,
+:lang(zh) .editorial[data-column] .ed-body > h2:first-child { word-break: keep-all; overflow-wrap: anywhere; }
+@media (min-width: 561px) { :lang(zh) .editorial[data-column] .ed-body p.pull { word-break: keep-all; overflow-wrap: anywhere; } }
+
+.sw-column { margin-top: 64px; }
+.sw-ask { font-weight: 800; font-size: clamp(24px, 2.8vw, 34px); letter-spacing: -0.02em; }
+.sw-lanes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; margin-top: 30px; }
+
+/* A lane names what the reader might say; it is not a link, the cards under it are. */
+.sw-lane { --lane: var(--accent); display: grid; grid-template-rows: auto auto 1fr; }
+.sw-lane[data-lane="goal"] { --lane: #ffc46b; }
+.sw-lane[data-lane="why"] { --lane: #ff8f8a; }
+.sw-lane-t { position: relative; padding-top: 40px; font-weight: 600; font-size: 19px; line-height: 1.45; color: var(--text); }
+.sw-lane-t::before {
+  content: "\201C"; position: absolute; left: -3px; top: -10px;
+  font-family: Georgia, "Times New Roman", serif; font-size: 72px; line-height: 1; color: var(--lane);
+}
+.sw-lane-n { margin-top: 6px; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+.sw-cards { display: grid; grid-auto-rows: 1fr; gap: 14px; margin-top: 20px; }
+
+.sw-qhead { margin-top: 88px; padding-top: 36px; border-top: 1px solid var(--line); font-weight: 800; font-size: clamp(24px, 2.8vw, 34px); letter-spacing: -0.02em; }
+.editorial .sw-column + .ed-body { margin-top: 14px; }
+
+/* The questions under the column read as a reference index: three columns of short lists. */
+.editorial.shell.is-wide .ed-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 44px; margin-top: 14px; }
+.editorial.shell.is-wide .ed-groups h2 { margin-top: 38px; font-family: var(--sg); font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent2); }
+.editorial.shell.is-wide .ed-groups ul { margin-top: 10px; }
+.editorial.shell.is-wide nav.ed-groups li a { padding: 12px 2px; font-size: 15.5px; color: var(--muted); }
+.editorial.shell.is-wide nav.ed-groups li a:hover { color: var(--text); }
+
+/* Below three comfortable columns the lanes stack, and each lane's cards sit side by side until phone width. */
+@media (max-width: 1180px) {
+  .sw-lanes { grid-template-columns: 1fr; gap: 48px; }
+  .sw-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) { .editorial.shell.is-wide .ed-groups { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .sw-cards { grid-template-columns: 1fr; grid-auto-rows: auto; } }
+
+/* ---- "read next" under a column article ---- */
+.sw-next .sw-next-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+@media (max-width: 640px) { .sw-next .sw-next-grid { grid-template-columns: 1fr; } }
+
+/* ---- column article body ---- */
+/* The line right under the title is the article's own subtitle. */
+.editorial[data-column] .ed-body > h2:first-child { margin-top: 0; font-weight: 500; font-size: clamp(20px, 2.3vw, 26px); line-height: 1.5; letter-spacing: -0.01em; color: var(--muted); text-wrap: balance; }
+.editorial[data-column] .ed-body h3 { margin-top: 52px; font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+
+/* A line the writer set on its own in bold becomes a pull quote. */
+.editorial[data-column] .ed-body p.pull { margin: 44px 0 10px; padding: 2px 0 2px 22px; border-left: 3px solid var(--accent); font-size: clamp(21px, 2.3vw, 27px); line-height: 1.5; text-wrap: balance; }
+.editorial[data-column] .ed-body p.pull strong {
+  font-weight: 700; color: transparent;
+  background: linear-gradient(100deg, #fff 0%, #fff 55%, var(--accent2) 100%); -webkit-background-clip: text; background-clip: text;
+}
+
+/* A dialogue sits in one chat window: time stamps in the middle, the chief on the left, you on the right. */
+.editorial[data-column] .ed-body .chat-window {
+  margin-top: 30px; padding: 18px 22px 26px; border: 1px solid var(--line2); border-radius: 24px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012));
+  box-shadow: 0 36px 80px rgba(0, 0, 0, 0.5);
+}
+.editorial[data-column] .ed-body .chat-window::before {
+  content: ""; display: block; width: 10px; height: 10px; border-radius: 50%; margin-bottom: 4px;
+  background: #ff5f57; box-shadow: 16px 0 #febc2e, 32px 0 #28c840; opacity: 0.85;
+}
+.editorial[data-column] .ed-body .chat-time {
+  display: table; margin: 24px auto 2px; padding: 4px 12px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06); font-size: 12.5px; line-height: 1.6; letter-spacing: 0.04em; color: var(--faint);
+}
+.editorial[data-column] .ed-body .chat-turn { display: flex; flex-direction: column; align-items: flex-start; margin-top: 12px; }
+.editorial[data-column] .ed-body .chat-you { align-items: flex-end; }
+.editorial[data-column] .ed-body .chat-turn .chat-who { margin: 0 6px; font-size: 12.5px; line-height: 1.5; letter-spacing: 0.04em; color: var(--faint); }
+.editorial[data-column] .ed-body .chat-turn p:not(.chat-who) { max-width: 80%; margin: 4px 0 0; padding: 11px 16px; border-radius: 18px; font-size: 16.5px; line-height: 1.65; color: var(--text); }
+.editorial[data-column] .ed-body .chat-chief p:not(.chat-who) { border: 1px solid rgba(255, 140, 80, 0.32); border-top-left-radius: 6px; background: linear-gradient(160deg, rgba(255, 120, 60, 0.16), rgba(255, 120, 60, 0.06)); }
+.editorial[data-column] .ed-body .chat-you p:not(.chat-who) { border: 1px solid var(--line2); border-top-right-radius: 6px; background: rgba(255, 255, 255, 0.06); }
+@media (max-width: 560px) {
+  .editorial[data-column] .ed-body .chat-window { margin-left: -8px; margin-right: -8px; padding: 14px 12px 20px; border-radius: 20px; }
+  .editorial[data-column] .ed-body .chat-turn p:not(.chat-who) { max-width: 88%; }
+}

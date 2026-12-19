@@ -10,6 +10,9 @@ import {
   getEditorial,
   type EditorialEntry
 } from "@/lib/editorial";
+import SwitchCard from "@/components/SwitchCard.astro";
+import { readingMinutes, switchColumnCopy, switchLanes } from "@/lib/editorial-copy";
+import "@/styles/switch-column.css";
 import { localeLabels, toAbsoluteUrl, withLocale, type Locale } from "@/lib/site";
 import { render } from "astro:content";
 
@@ -32,13 +35,31 @@ const plain = (md: string) =>
     .trim();
 
 // Should I switch: grouped question list on the index, sibling questions on a detail page.
-const questions = d.section === "switch" ? (await getEditorial("switch", locale)).filter((e) => e.data.slug !== "index") : [];
+// Column articles (with a lane) are not questions: the index leads to them through three entry cards.
+const switchPages = d.section === "switch" ? (await getEditorial("switch", locale)).filter((e) => e.data.slug !== "index") : [];
+const questions = switchPages.filter((e) => !e.data.lane);
+const C = switchColumnCopy[locale];
+const column = C ? switchPages.filter((e) => e.data.lane) : [];
+const isColumnArticle = !isIndex && !!d.lane && column.length > 0;
+const lanes = C
+  ? switchLanes.map((id) => ({ id, ...C.lanes[id], items: column.filter((e) => e.data.lane === id) })).filter((l) => l.items.length > 0)
+  : [];
+// Read next: the column in its own order, starting with the article after this one.
+const at = column.findIndex((e) => e.data.slug === d.slug);
+const readNext = isColumnArticle ? [...column.slice(at + 1), ...column.slice(0, at)] : [];
+const wideIndex = d.section === "switch" && isIndex && lanes.length > 0;
 const groups = [...new Map(questions.map((q) => [q.data.group!, { id: q.data.group!, title: q.data.groupTitle!, items: [] as EditorialEntry[] }])).values()];
 for (const q of questions) groups.find((g) => g.id === q.data.group)!.items.push(q);
-const siblings = !isIndex ? questions.filter((q) => q.data.group === d.group && q.data.slug !== d.slug) : [];
+const siblings = !isIndex && !isColumnArticle ? questions.filter((q) => q.data.group === d.group && q.data.slug !== d.slug) : [];
 
 const kicker =
-  d.section === "stories" ? L.storyKicker : d.section === "switch" && !isIndex ? (d.groupTitle ?? L.guideKicker) : undefined;
+  d.section === "stories"
+    ? L.storyKicker
+    : isColumnArticle || wideIndex
+      ? C!.name
+      : d.section === "switch" && !isIndex
+        ? (d.groupTitle ?? L.guideKicker)
+        : undefined;
 const otherLanguages = d.section === "stories" && !isIndex ? pageLocales.filter((l) => l !== locale) : [];
 
 const jsonLd: Record<string, unknown>[] = [];
@@ -48,7 +69,7 @@ if (d.section === "switch" && isIndex) {
     "@type": "FAQPage",
     mainEntity: questions.map((q) => ({ "@type": "Question", name: q.data.title, acceptedAnswer: { "@type": "Answer", text: q.data.description } }))
   });
-} else if (d.section === "switch") {
+} else if (d.section === "switch" && !isColumnArticle) {
   jsonLd.push({
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -78,12 +99,32 @@ if (d.section === "switch" && isIndex) {
   languageLocales={pageLocales}
   ogType="article"
 >
-  <article class="editorial shell" data-section={d.section}>
+  <article class:list={["editorial", "shell", { "is-wide": wideIndex }]} data-section={d.section} data-column={isColumnArticle ? "" : undefined}>
     <header class="ed-head">
       {kicker && <span class="kicker">{kicker}</span>}
       <h1>{d.title}</h1>
+      {wideIndex && <p class="ed-dek">{C!.tagline}</p>}
+      {isColumnArticle && <p class="ed-meta">{C!.minutes.replace("{n}", String(readingMinutes(entry.body ?? "")))}</p>}
       {d.meta && <p class="ed-meta">{d.meta}</p>}
     </header>
+
+    {wideIndex && (
+      <section class="sw-column" aria-labelledby="sw-ask">
+        <h2 id="sw-ask" class="sw-ask">{C!.ask}</h2>
+        <div class="sw-lanes">
+          {lanes.map((l) => (
+            <section class="sw-lane" data-lane={l.id} id={`lane-${l.id}`}>
+              <h3 class="sw-lane-t">{l.title}</h3>
+              <p class="sw-lane-n">{l.note}</p>
+              <div class="sw-cards">
+                {l.items.map((a) => <SwitchCard entry={a} locale={locale} />)}
+              </div>
+            </section>
+          ))}
+        </div>
+        <h2 class="sw-qhead">{C!.questions.replace("{n}", String(questions.length))}</h2>
+      </section>
+    )}
 
     <div class="prose ed-body">
       <Content />
@@ -111,6 +152,16 @@ if (d.section === "switch" && isIndex) {
           {siblings.map((q) => (<li><a href={editorialHref(locale, "switch", q.data.slug)}>{q.data.title}</a></li>))}
         </ul>
         <a class="more" href={editorialHref(locale, "switch")}>{L.allQuestions} →</a>
+      </nav>
+    )}
+
+    {readNext.length > 0 && (
+      <nav class="ed-related sw-next" aria-label={C!.readNext}>
+        <p class="lab">{C!.readNext}</p>
+        <div class="sw-next-grid">
+          {readNext.map((a) => <SwitchCard entry={a} locale={locale} />)}
+        </div>
+        <a class="more" href={editorialHref(locale, "switch")}>{C!.home} →</a>
       </nav>
     )}
 
@@ -145,6 +196,7 @@ if (d.section === "switch" && isIndex) {
   .ed-head { padding: 84px 0 4px; }
   .ed-head h1 { font-weight: 900; font-size: clamp(32px, 4.6vw, 58px); line-height: 1.1; letter-spacing: -0.03em; margin-top: 20px; text-wrap: balance; }
   .ed-meta { margin-top: 16px; font-family: var(--sg); font-size: 13.5px; letter-spacing: 0.04em; color: var(--faint); }
+  .ed-body :global(a strong) { color: inherit; }
   .ed-body { max-width: none; margin-top: 34px; }
   .ed-body :global(h2) { scroll-margin-top: 90px; }
   .ed-body :global(h3) { scroll-margin-top: 90px; }

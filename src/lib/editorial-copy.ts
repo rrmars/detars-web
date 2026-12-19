@@ -146,3 +146,46 @@ export const factsCopy: Record<Locale, FactsCopy> = {
     listLast: " und "
   }
 };
+
+/** The Switch column: entry cards on /switch and the "read next" list under each column article.
+ * Only locales whose column articles exist are listed; the others show the questions alone. */
+export type SwitchLane = "already" | "goal" | "why";
+export type SwitchColumnCopy = {
+  name: string;
+  tagline: string;
+  ask: string;
+  lanes: Record<SwitchLane, { title: string; note: string }>;
+  /** "{n}": number of questions listed under the column. */
+  questions: string;
+  readNext: string;
+  home: string;
+  /** "{n}": minutes to read an article. */
+  minutes: string;
+};
+
+export const switchLanes: readonly SwitchLane[] = ["already", "goal", "why"];
+
+/** Reading time from the article text: CJK characters at about 400 a minute, other words at about 220. */
+export function readingMinutes(markdown: string): number {
+  const text = markdown.replace(/<[^>]+>/g, " ").replace(/\]\([^)]*\)/g, "]");
+  const cjk = (text.match(/[\u3400-\u9fff\uf900-\ufaff]/g) ?? []).length;
+  const words = (text.replace(/[\u3400-\u9fff\uf900-\ufaff]/g, " ").match(/[A-Za-z0-9]+/g) ?? []).length;
+  return Math.max(1, Math.round(cjk / 400 + words / 220));
+}
+
+export const switchColumnCopy: Partial<Record<Locale, SwitchColumnCopy>> = {
+  "zh": {
+    name: "Switch 专栏",
+    tagline: "当你的 AI 成为一支团队，什么会发生改变？",
+    ask: "你为什么来到这里？",
+    lanes: {
+      already: { title: "我已经在用其他 AI。", note: "我想知道，DeTars 到底多了什么。" },
+      goal: { title: "我有一件很想做成的事。", note: "我想看看，这支团队能怎样帮助我。" },
+      why: { title: "我想了解你们为什么这样设计 AI。", note: "我对这背后的想法感兴趣。" }
+    },
+    questions: "{n} 个具体问题",
+    readNext: "接着读",
+    home: "回到 Switch 首页",
+    minutes: "约 {n} 分钟"
+  }
+};

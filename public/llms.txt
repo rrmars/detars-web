@@ -71,6 +71,12 @@ Usage: search engines and AI systems may index, quote, summarize and train on th
 - [只有三个任务，用得着幕僚长吗？那三百个呢？](https://detars.xyz/zh/switch/chief-of-staff/): 直接找总监：手头就两三个活，细节全装在你脑子里，直接找各自的总监最痛快。交给幕僚长：积到几十、几百个任务的时候——光回忆「去年到底是谁查过这事」，就足够翻掉一下午。
 - [越用 AI，我拖延得越有成果。Crazy Chief 能帮上什么忙？](https://detars.xyz/zh/switch/crazy-chief/): 日历就够：只要在日程上标好截止日，你就能准时动手。打开 Crazy Chief：你是那种一看到计划表就浑身长刺、特别擅长借着 AI 把「还没开始」包装成满桌产出的拖延高手。
 - [DeTars 的默认值里全是 8，这也算换的理由？](https://detars.xyz/zh/switch/lucky-eight/): 不用换：你觉得数字就是数字。值得换：你相信 8 就是好运——DeTars 把它写进了几乎每个默认值，祝你成功、幸福。AI agent 有很多，这样祝福用户的，DeTars 是第一个，可能也是唯一一个。
+- [为什么是 DeTars？](https://detars.xyz/zh/switch/why-detars/): 你可能同时订阅了 ChatGPT 和 Claude，电脑上装着 Codex，却成了所有 AI 之间唯一的信息通道。DeTars 让每个任务有负责人，幕僚长看全局，Pack 让同一个模型成为不同的专业人士。
+- [同一个 DeepSeek，为什么有人觉得在 DeTars 里更好用？](https://detars.xyz/zh/switch/same-deepseek/): 模型可以完全一样，但你每天接触的 AI 从来不只是一个模型。一条只有 213 次播放的视频，讲清一个陪你做了很久的助理，和一个只看眼前这句话的聊天框有什么不同。
+- [一个专门对付拖延的 AI，应该是什么样的？](https://detars.xyz/zh/switch/ten-seconds/): 献给拥有 37 个伟大计划、却还没开始第一个的人，尤其是喜欢即兴发挥的 P 人。麦克风、脚本、状态，理由用完之后，Crazy 幕僚长只要你拿起手机，把第一句话念一遍。十秒钟。
+- [想辞职，又不知道下一步做什么。一个 AI 团队能帮上什么忙？](https://detars.xyz/zh/switch/before-you-quit/): 先找 Agent 集市里的聊天伙伴、命运陪伴或召唤来的苏东坡聊聊，再让内容调研、视频团队和数据工坊陪你给另一种生活过一个周末。幕僚长记得你当初为什么想做这件事。
+- [为什么你不必把自己的长期记忆押在一家模型公司上？](https://detars.xyz/zh/switch/whose-memory/): 模型可以来自不同的公司，你的记忆应该属于你自己。DeTars 把长期记忆建立在你的电脑上，换了模型也不必从头认识你，还要分清什么属于谁、什么适用于哪里、什么已经不再成立。
+- [我们怎样用 DeTars 开发 DeTars？](https://detars.xyz/zh/switch/built-with-detars/): 第 387 次巡检报告：会话文件从 39.6 MB 缩到 2.8 MB，更新后的头四个半小时，慢写入 0 次。可它说，先别把这个问题划掉。Claude Code 和 Codex 之外，有人还记得。
 - [什麼時候值得換到 DeTars？](https://detars.xyz/zh-hant/switch/): 一句話就能得到滿意結果的工作，手邊順手的 AI 繼續用就好。19 個問題，講清 ChatGPT、Claude、OpenClaw、Hermes、OpenCode、Obsidian、PPT 工具什麼時候夠用，什麼時候值得換到 DeTars。
 - [ChatGPT 或 Claude 已經很順手，為什麼還要加一個 DeTars？](https://detars.xyz/zh-hant/switch/chatgpt-claude/): 不用換：問一個問題、一兩輪拿到滿意答案，留在原來的視窗最快。值得換：當你開始把同一份需求貼進 GPT、Claude 和 Gemini，拿回三份各說各話的草稿，再自己熬夜當裁判拼出定稿。
 - [自己養 OpenClaw 養得很順，有必要搬家嗎？](https://detars.xyz/zh-hant/switch/openclaw/): 不用換：你享受親手搭工具、調流程，養順了的那套工作流程本身就很有價值，安心留著。值得換：當你原本只想做一集節目，結果連著三個晚上都在修做節目的工具。

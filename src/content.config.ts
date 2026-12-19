@@ -81,6 +81,10 @@ const editorial = defineCollection({
     group: z.string().optional(),
     groupTitle: z.string().optional(),
     groupOrder: z.number().optional(),
+    // Switch column articles (not questions): which of the three entries on /switch leads to them.
+    lane: z.enum(["already", "goal", "why"]).optional(),
+    // The line a Switch column card shows under the title: one sentence taken verbatim from the article.
+    teaser: z.string().optional(),
     kind: z.enum(["brand", "world"]).optional(),
     meta: z.string().optional(),
     originalLang: z.string().optional()
