@@ -111,7 +111,7 @@ if (d.section === "switch" && isIndex) {
     {wideIndex && (
       <section class="sw-column" aria-labelledby="sw-ask">
         <h2 id="sw-ask" class="sw-ask">{C!.ask}</h2>
-        <div class="sw-lanes">
+        <div class="sw-lanes" style={`--sw-rows: ${Math.max(1, ...lanes.map((l) => l.items.length))}`}>
           {lanes.map((l) => (
             <section class="sw-lane" data-lane={l.id} id={`lane-${l.id}`}>
               <h3 class="sw-lane-t">{l.title}</h3>
