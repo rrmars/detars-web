@@ -1,11 +1,11 @@
 {
-  // get.detars.xyz — download redirects, manifest passthrough and install.sh.
+  // get.detars.xyz — download redirects, manifest passthrough and the install scripts.
   // Deploy: npx wrangler deploy --config workers/get/wrangler.jsonc
   "name": "detars-get",
   "main": "src/index.js",
   "compatibility_date": "2026-05-01",
   "workers_dev": false,
-  "rules": [{ "type": "Text", "globs": ["**/*.sh"], "fallthrough": false }],
+  "rules": [{ "type": "Text", "globs": ["**/*.sh", "**/*.ps1"], "fallthrough": false }],
   // Custom domain get.detars.xyz is bound in the dashboard (Workers & Pages >
   // detars-get > Domains); the deploy token has no zone route permission.
   // Download counts: Workers Analytics Engine dataset detars_downloads.

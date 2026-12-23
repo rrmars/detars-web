@@ -99,9 +99,10 @@ export const pagesDe: Record<PageKey, PageContent> = {
         { title: "macOS", sub: "Intel.", note: availability.macIntel ? ".dmg herunterladen" : "demnächst verfügbar", href: availability.macIntel ? dl(assets.macIntel) : undefined },
         { title: "Windows", sub: "Windows 10/11 (x64).", note: availability.win ? ".exe herunterladen" : "demnächst verfügbar", href: availability.win ? dl(assets.win) : undefined }
       ] }, { type: "p", html: "<b>Installation unter Windows:</b> Diese Version ist noch nicht codesigniert. Windows zeigt eventuell „Der Computer wurde durch Windows geschützt“ an. Wähle <b>Weitere Informationen → Trotzdem ausführen</b>." }] },
-      { h2: "Weitere Installationswege für den Mac", intro: "Lieber im Terminal? Beide Wege installieren dieselbe notarisierte App wie der Mac-Button oben und prüfen vorher ihren SHA-256.", blocks: [{ type: "commands", items: [
-        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
-        { label: "Einzeiler (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      { h2: "Weitere Installationswege", intro: "Lieber im Terminal? Alle Wege installieren dieselbe App wie die Buttons oben und prüfen vorher den SHA-256 des Downloads.", blocks: [{ type: "commands", items: [
+        { label: "Mac · Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "Mac · Terminal", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" },
+        { label: "Windows · PowerShell", code: "irm https://get.detars.xyz/install.ps1 | iex" }
       ], note: "Homebrew verlangt, einem Drittanbieter-Tap einmal zu vertrauen. Egal wie du installierst: DeTars aktualisiert sich danach selbst." }] },
       { h2: "Was du bekommst", blocks: [{ type: "list", items: [
         "Ein privates KI-Team, das lokal läuft und sich an dich erinnert.",

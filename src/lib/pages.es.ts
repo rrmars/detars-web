@@ -151,9 +151,10 @@ export const pagesEs: Record<PageKey, PageContent> = {
           { type: "p", html: "<b>Instalar en Windows:</b> esta versión todavía no tiene firma de código, así que Windows puede mostrar «Windows protegió su PC». Elige <b>Más información → Ejecutar de todas formas</b>." }
         ]
       },
-      { h2: "Otras formas de instalar en Mac", intro: "¿Prefieres la terminal? Estas opciones instalan la misma app notarizada que el botón de Mac de arriba y verifican su SHA-256 antes de instalar.", blocks: [{ type: "commands", items: [
-        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
-        { label: "Instalación en una línea (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      { h2: "Otras formas de instalar", intro: "¿Prefieres la terminal? Estas opciones instalan la misma app que los botones de arriba y verifican el SHA-256 de la descarga antes de instalar.", blocks: [{ type: "commands", items: [
+        { label: "Mac · Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "Mac · Terminal", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" },
+        { label: "Windows · PowerShell", code: "irm https://get.detars.xyz/install.ps1 | iex" }
       ], note: "Homebrew pide confiar una vez en un tap de terceros. Instales como instales, DeTars se actualiza solo después." }] },
       {
         h2: "Qué obtienes",

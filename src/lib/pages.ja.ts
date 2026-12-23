@@ -151,9 +151,10 @@ export const pagesJa: Record<PageKey, PageContent> = {
           { type: "p", html: "<b>Windows へのインストール：</b>このバージョンはまだコード署名されていないため、「Windows によって PC が保護されました」と表示されることがあります。<b>「詳細情報」→「実行」</b>を選んでください。" }
         ]
       },
-      { h2: "Mac のその他のインストール方法", intro: "ターミナル派の方へ。どちらも上の Mac 用ボタンと同じ公証済みアプリを入れ、インストール前に SHA-256 を検証します。", blocks: [{ type: "commands", items: [
-        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
-        { label: "ワンライナー（ターミナル）", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      { h2: "その他のインストール方法", intro: "コマンド派の方へ。いずれも上のボタンと同じアプリを入れ、インストール前に SHA-256 を検証します。", blocks: [{ type: "commands", items: [
+        { label: "Mac · Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "Mac · ターミナル", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" },
+        { label: "Windows · PowerShell", code: "irm https://get.detars.xyz/install.ps1 | iex" }
       ], note: "Homebrew ではサードパーティ tap を最初に一度だけ信頼する必要があります。どの方法でも、インストール後は DeTars が自動で更新します。" }] },
       {
         h2: "手に入るもの",

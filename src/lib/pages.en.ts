@@ -151,10 +151,11 @@ export const pagesEn: Record<PageKey, PageContent> = {
           { type: "p", html: "<b>Installing on Windows:</b> this version is not code-signed yet, so Windows may say “Windows protected your PC”. Choose <b>More info → Run anyway</b>." }
         ]
       },
-      { h2: "Other ways to install on Mac", intro: "Prefer the terminal? These install the same notarized app as the Mac button above, and check its SHA-256 before installing.", blocks: [{ type: "commands", items: [
-        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
-        { label: "One-line install (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
-      ], note: "Homebrew asks you to trust a third-party tap once. DeTars updates itself after installing either way." }] },
+      { h2: "Other ways to install", intro: "Prefer the terminal? These install the same app as the buttons above, and check the download’s SHA-256 before installing.", blocks: [{ type: "commands", items: [
+        { label: "Mac · Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "Mac · Terminal", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" },
+        { label: "Windows · PowerShell", code: "irm https://get.detars.xyz/install.ps1 | iex" }
+      ], note: "Homebrew asks you to trust a third-party tap once. However you install, DeTars updates itself afterwards." }] },
       {
         h2: "What you get",
         blocks: [

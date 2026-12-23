@@ -148,9 +148,10 @@ export const pagesZhHant: Record<PageKey, PageContent> = {
           { type: "p", html: "<b>在 Windows 上安裝：</b>這個版本還沒有程式碼簽章，Windows 可能提示「Windows 已保護您的電腦」。點<b>「其他資訊」→「仍要執行」</b>即可。" }
         ]
       },
-      { h2: "Mac 的其他安裝方式", intro: "習慣用終端機？下面兩種方式裝的是和上方 Mac 按鈕同一個經過 Apple 公證的安裝包，安裝前都會校驗 SHA-256。", blocks: [{ type: "commands", items: [
-        { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
-        { label: "終端機一行安裝", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
+      { h2: "其他安裝方式", intro: "習慣用命令列？下面幾種方式裝的是和上方按鈕同一個安裝包，安裝前都會校驗 SHA-256。", blocks: [{ type: "commands", items: [
+        { label: "Mac · Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
+        { label: "Mac · 終端機", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" },
+        { label: "Windows · PowerShell", code: "irm https://get.detars.xyz/install.ps1 | iex" }
       ], note: "Homebrew 第一次使用第三方倉庫時需要先信任一次。無論用哪種方式安裝，之後 DeTars 都會自動更新。" }] },
       {
         h2: "你會得到什麼",
