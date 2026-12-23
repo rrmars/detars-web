@@ -130,8 +130,8 @@ export const pagesJa: Record<PageKey, PageContent> = {
   },
 
   download: {
-    title: "DeTarsをダウンロード | Mac（Apple silicon）",
-    description: "Mac（Apple silicon）向けのDeTarsを入手。あなたのAIチームはあなた自身のマシンで動き——記憶はあなたのディスクに留まる。",
+    title: "DeTarsをダウンロード | Mac・Windows",
+    description: "Mac（Apple silicon）とWindows 10/11（x64）向けのDeTarsを入手。あなたのAIチームはあなた自身のマシンで動き——記憶はあなたのディスクに留まる。",
     kicker: "ダウンロード",
     h1: "<span class='o'>あなたの</span>マシンで始める。",
     answer:
@@ -147,10 +147,11 @@ export const pagesJa: Record<PageKey, PageContent> = {
               { title: "macOS", sub: "Intel。", note: availability.macIntel ? ".dmgをダウンロード" : "近日公開", href: availability.macIntel ? dl(assets.macIntel) : undefined },
               { title: "Windows", sub: "Windows 10/11（x64）。", note: availability.win ? ".exeをダウンロード" : "近日公開", href: availability.win ? dl(assets.win) : undefined }
             ]
-          }
+          },
+          { type: "p", html: "<b>Windows へのインストール：</b>このバージョンはまだコード署名されていないため、「Windows によって PC が保護されました」と表示されることがあります。<b>「詳細情報」→「実行」</b>を選んでください。" }
         ]
       },
-      { h2: "その他のインストール方法", intro: "ターミナル派の方へ。どちらも上のボタンと同じ公証済みアプリを入れ、インストール前に SHA-256 を検証します。", blocks: [{ type: "commands", items: [
+      { h2: "Mac のその他のインストール方法", intro: "ターミナル派の方へ。どちらも上の Mac 用ボタンと同じ公証済みアプリを入れ、インストール前に SHA-256 を検証します。", blocks: [{ type: "commands", items: [
         { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
         { label: "ワンライナー（ターミナル）", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
       ], note: "Homebrew ではサードパーティ tap を最初に一度だけ信頼する必要があります。どの方法でも、インストール後は DeTars が自動で更新します。" }] },

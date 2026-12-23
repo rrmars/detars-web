@@ -10,7 +10,7 @@ set -eu
 say() { printf '%s\n' "$*"; }
 fail() { printf 'DeTars install: %s\n' "$*" >&2; exit 1; }
 
-[ "$(uname -s)" = "Darwin" ] || fail "this installer is for macOS. Windows and Linux builds are not available yet."
+[ "$(uname -s)" = "Darwin" ] || fail "this installer is for macOS. For Windows, download the setup from https://detars.xyz/download/"
 [ "$(uname -m)" = "arm64" ] || fail "this build is for Apple silicon (M-series) Macs; Intel is not available yet."
 
 tmp=$(mktemp -d "${TMPDIR:-/tmp}/detars-install.XXXXXX")
@@ -43,7 +43,7 @@ url=$(field "artifacts.$i.downloadUrl")
 say "Downloading DeTars $version ($file)..."
 dmg="$tmp/$file"
 ok=0
-for src in "https://get.detars.xyz/mac/$version?via=github" "https://get.detars.xyz/mac/$version?via=mirror" "$url" "https://ghfast.top/$url"; do
+for src in "https://get.detars.xyz/mac/$version?via=github" "https://get.detars.xyz/mac/$version?via=mirror" "$url" "https://hk.gh-proxy.org/$url"; do
   if fetch -# -C - -o "$dmg" "$src"; then ok=1; break; fi
   say "That route did not finish; trying the next one..."
 done

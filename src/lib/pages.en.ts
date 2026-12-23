@@ -130,8 +130,8 @@ export const pagesEn: Record<PageKey, PageContent> = {
   },
 
   download: {
-    title: "Download DeTars for Mac (Apple silicon)",
-    description: "Get DeTars for Mac (Apple silicon). Your AI team runs on your own machine — your memory stays on your disk.",
+    title: "Download DeTars for Mac and Windows",
+    description: "Get DeTars for Mac (Apple silicon) or Windows 10/11 (x64). Your AI team runs on your own machine — your memory stays on your disk.",
     kicker: "Download",
     h1: "Start on <span class='o'>your</span> machine.",
     answer:
@@ -147,10 +147,11 @@ export const pagesEn: Record<PageKey, PageContent> = {
               { title: "macOS", sub: "Intel.", note: availability.macIntel ? "Download .dmg" : "coming soon", href: availability.macIntel ? dl(assets.macIntel) : undefined },
               { title: "Windows", sub: "Windows 10/11 (x64).", note: availability.win ? "Download .exe" : "coming soon", href: availability.win ? dl(assets.win) : undefined }
             ]
-          }
+          },
+          { type: "p", html: "<b>Installing on Windows:</b> this version is not code-signed yet, so Windows may say “Windows protected your PC”. Choose <b>More info → Run anyway</b>." }
         ]
       },
-      { h2: "Other ways to install", intro: "Prefer the terminal? These install the same notarized app as the button above, and check its SHA-256 before installing.", blocks: [{ type: "commands", items: [
+      { h2: "Other ways to install on Mac", intro: "Prefer the terminal? These install the same notarized app as the Mac button above, and check its SHA-256 before installing.", blocks: [{ type: "commands", items: [
         { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
         { label: "One-line install (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
       ], note: "Homebrew asks you to trust a third-party tap once. DeTars updates itself after installing either way." }] },

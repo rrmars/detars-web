@@ -127,8 +127,8 @@ export const pagesZh: Record<PageKey, PageContent> = {
   },
 
   download: {
-    title: "下载 DeTars | Mac（Apple silicon）",
-    description: "为 Mac（Apple silicon）获取 DeTars。你的 AI 团队跑在你自己的电脑上——记忆留在你自己的硬盘里。",
+    title: "下载 DeTars | Mac 与 Windows",
+    description: "获取 DeTars：支持 Mac（Apple 芯片）和 Windows 10/11（x64）。你的 AI 团队跑在你自己的电脑上——记忆留在你自己的硬盘里。",
     kicker: "下载",
     h1: "在<span class='o'>你自己的</span>电脑上开始。",
     answer:
@@ -144,10 +144,11 @@ export const pagesZh: Record<PageKey, PageContent> = {
               { title: "macOS", sub: "Intel。", note: availability.macIntel ? "下载 .dmg" : "即将开放", href: availability.macIntel ? dl(assets.macIntel) : undefined },
               { title: "Windows", sub: "Windows 10/11(x64)。", note: availability.win ? "下载 .exe" : "即将开放", href: availability.win ? dl(assets.win) : undefined }
             ]
-          }
+          },
+          { type: "p", html: "<b>在 Windows 上安装：</b>这个版本还没有代码签名，Windows 可能提示「Windows 已保护你的电脑」。点<b>「更多信息」→「仍要运行」</b>即可。" }
         ]
       },
-      { h2: "其他安装方式", intro: "习惯用终端？下面两种方式装的是和上面按钮同一个经过苹果公证的安装包，安装前都会校验 SHA-256。", blocks: [{ type: "commands", items: [
+      { h2: "Mac 的其他安装方式", intro: "习惯用终端？下面两种方式装的是和上面 Mac 按钮同一个经过苹果公证的安装包，安装前都会校验 SHA-256。", blocks: [{ type: "commands", items: [
         { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
         { label: "终端一行安装", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
       ], note: "Homebrew 第一次使用第三方仓库时需要先信任一次。无论用哪种方式安装，之后 DeTars 都会自动更新。" }] },

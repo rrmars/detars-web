@@ -88,8 +88,8 @@ export const pagesDe: Record<PageKey, PageContent> = {
     cta: { label: "Echte Anwendungsfälle ansehen →", route: "/scenarios" }
   },
   download: {
-    title: "DeTars für Mac herunterladen (Apple Silicon)",
-    description: "Hol dir DeTars für den Mac (Apple Silicon). Dein KI-Team läuft auf deinem eigenen Rechner — dein Gedächtnis bleibt auf deiner Festplatte.",
+    title: "DeTars für Mac und Windows herunterladen",
+    description: "Hol dir DeTars für den Mac (Apple Silicon) oder Windows 10/11 (x64). Dein KI-Team läuft auf deinem eigenen Rechner — dein Gedächtnis bleibt auf deiner Festplatte.",
     kicker: "Download",
     h1: "Starte auf <span class='o'>deinem</span> Rechner.",
     answer: "DeTars läuft nativ auf macOS und Windows. Mit dem Download fängst du an, ohne dich auf ein Wartungsprojekt einzulassen — und dein Gedächtnis bleibt vom ersten Tag an auf deiner eigenen Festplatte.",
@@ -98,8 +98,8 @@ export const pagesDe: Record<PageKey, PageContent> = {
         { title: "macOS", sub: "Apple Silicon (M-Serie).", note: availability.macArm ? ".dmg herunterladen" : "demnächst verfügbar", href: availability.macArm ? dl(assets.macArm) : undefined },
         { title: "macOS", sub: "Intel.", note: availability.macIntel ? ".dmg herunterladen" : "demnächst verfügbar", href: availability.macIntel ? dl(assets.macIntel) : undefined },
         { title: "Windows", sub: "Windows 10/11 (x64).", note: availability.win ? ".exe herunterladen" : "demnächst verfügbar", href: availability.win ? dl(assets.win) : undefined }
-      ] }] },
-      { h2: "Weitere Installationswege", intro: "Lieber im Terminal? Beide Wege installieren dieselbe notarisierte App wie der Button oben und prüfen vorher ihren SHA-256.", blocks: [{ type: "commands", items: [
+      ] }, { type: "p", html: "<b>Installation unter Windows:</b> Diese Version ist noch nicht codesigniert. Windows zeigt eventuell „Der Computer wurde durch Windows geschützt“ an. Wähle <b>Weitere Informationen → Trotzdem ausführen</b>." }] },
+      { h2: "Weitere Installationswege für den Mac", intro: "Lieber im Terminal? Beide Wege installieren dieselbe notarisierte App wie der Mac-Button oben und prüfen vorher ihren SHA-256.", blocks: [{ type: "commands", items: [
         { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
         { label: "Einzeiler (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
       ], note: "Homebrew verlangt, einem Drittanbieter-Tap einmal zu vertrauen. Egal wie du installierst: DeTars aktualisiert sich danach selbst." }] },

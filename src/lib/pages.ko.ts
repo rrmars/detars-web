@@ -85,8 +85,8 @@ export const pagesKo: Record<PageKey, PageContent> = {
     cta: { label: "실제 활용 사례 보기 →", route: "/scenarios" }
   },
   download: {
-    title: "DeTars 다운로드 | Mac(Apple silicon)",
-    description: "Mac(Apple silicon)용 DeTars를 받으세요. AI 팀은 당신의 컴퓨터에서 실행되고, 기억은 당신의 디스크에 남습니다.",
+    title: "DeTars 다운로드 | Mac 및 Windows",
+    description: "Mac(Apple silicon)과 Windows 10/11(x64)용 DeTars를 받으세요. AI 팀은 당신의 컴퓨터에서 실행되고, 기억은 당신의 디스크에 남습니다.",
     kicker: "다운로드",
     h1: "<span class='o'>당신의</span> 컴퓨터에서 시작하세요.",
     answer: "DeTars는 macOS와 Windows에서 네이티브로 실행됩니다. 다운로드는 시작이지 유지보수 프로젝트를 떠맡는 일이 아닙니다. 기억은 첫날부터 당신의 디스크에 남습니다.",
@@ -95,8 +95,8 @@ export const pagesKo: Record<PageKey, PageContent> = {
         { title: "macOS", sub: "Apple silicon(M 시리즈).", note: availability.macArm ? ".dmg 다운로드" : "출시 예정", href: availability.macArm ? dl(assets.macArm) : undefined },
         { title: "macOS", sub: "Intel.", note: availability.macIntel ? ".dmg 다운로드" : "출시 예정", href: availability.macIntel ? dl(assets.macIntel) : undefined },
         { title: "Windows", sub: "Windows 10/11(x64).", note: availability.win ? ".exe 다운로드" : "출시 예정", href: availability.win ? dl(assets.win) : undefined }
-      ] }] },
-      { h2: "다른 설치 방법", intro: "터미널이 편하신가요? 아래 방법 모두 위 버튼과 같은 공증된 앱을 설치하며, 설치 전에 SHA-256을 확인합니다.", blocks: [{ type: "commands", items: [
+      ] }, { type: "p", html: "<b>Windows에 설치할 때:</b> 이 버전은 아직 코드 서명이 없어 “Windows의 PC 보호” 화면이 나타날 수 있습니다. <b>추가 정보 → 실행</b>을 선택하세요." }] },
+      { h2: "Mac의 다른 설치 방법", intro: "터미널이 편하신가요? 아래 방법 모두 위 Mac 버튼과 같은 공증된 앱을 설치하며, 설치 전에 SHA-256을 확인합니다.", blocks: [{ type: "commands", items: [
         { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
         { label: "한 줄 설치(터미널)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
       ], note: "Homebrew는 서드파티 tap을 처음 한 번 신뢰해야 합니다. 어떤 방법으로 설치하든 이후에는 DeTars가 스스로 업데이트합니다." }] },

@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { availability, anyAvailable, assets, dl } from '../src/lib/download.ts';
+import { availability, assets, dl } from '../src/lib/download.ts';
 
-test('Apple silicon download is open and follows the stable release alias', () => {
+test('published platforms link through the get.detars.xyz entry point', () => {
   assert.equal(availability.macArm, true);
-  assert.equal(anyAvailable, true);
-  assert.equal(dl(assets.macArm), 'https://github.com/rrmars/detars-releases/releases/latest/download/DeTars-mac-arm64.dmg');
+  assert.equal(availability.win, true);
+  assert.equal(dl(assets.macArm), 'https://get.detars.xyz/mac');
+  assert.equal(dl(assets.win), 'https://get.detars.xyz/win');
 });
 
 test('platforms without published installers stay unavailable', () => {
   assert.equal(availability.macIntel, false);
-  assert.equal(availability.win, false);
 });

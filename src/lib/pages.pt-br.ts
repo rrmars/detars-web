@@ -63,8 +63,8 @@ export const pagesPtBr: Record<PageKey, PageContent> = {
     cta: { label: "Ver cenários reais →", route: "/scenarios" }
   },
   download: {
-    title: "Baixe o DeTars para Mac (Apple silicon)",
-    description: "Tenha o DeTars para Mac (Apple silicon). Sua equipe de IA roda na sua própria máquina — sua memória fica no seu disco.",
+    title: "Baixe o DeTars para Mac e Windows",
+    description: "Tenha o DeTars para Mac (Apple silicon) ou Windows 10/11 (x64). Sua equipe de IA roda na sua própria máquina — sua memória fica no seu disco.",
     kicker: "Download", h1: "Comece na <span class='o'>sua</span> máquina.",
     answer: "O DeTars roda nativamente no macOS e no Windows. Baixar é começar, não assumir um projeto de manutenção — e sua memória fica no seu próprio disco desde o primeiro dia.",
     sections: [
@@ -72,8 +72,8 @@ export const pagesPtBr: Record<PageKey, PageContent> = {
         { title: "macOS", sub: "Apple silicon (série M).", note: availability.macArm ? "Baixar .dmg" : "em breve", href: availability.macArm ? dl(assets.macArm) : undefined },
         { title: "macOS", sub: "Intel.", note: availability.macIntel ? "Baixar .dmg" : "em breve", href: availability.macIntel ? dl(assets.macIntel) : undefined },
         { title: "Windows", sub: "Windows 10/11 (x64).", note: availability.win ? "Baixar .exe" : "em breve", href: availability.win ? dl(assets.win) : undefined }
-      ] }] },
-      { h2: "Outras formas de instalar", intro: "Prefere o terminal? Estas opções instalam o mesmo app notarizado do botão acima e conferem o SHA-256 antes de instalar.", blocks: [{ type: "commands", items: [
+      ] }, { type: "p", html: "<b>Instalação no Windows:</b> esta versão ainda não tem assinatura de código, então o Windows pode exibir “O Windows protegeu o computador”. Escolha <b>Mais informações → Executar assim mesmo</b>." }] },
+      { h2: "Outras formas de instalar no Mac", intro: "Prefere o terminal? Estas opções instalam o mesmo app notarizado do botão de Mac acima e conferem o SHA-256 antes de instalar.", blocks: [{ type: "commands", items: [
         { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
         { label: "Instalação em uma linha (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
       ], note: "O Homebrew pede para confiar uma vez em um tap de terceiros. Seja qual for o método, o DeTars se atualiza sozinho depois." }] },

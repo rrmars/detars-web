@@ -1,8 +1,9 @@
 // Download wiring for the DeTars desktop app — FIRST INSTALL only.
 //
 // Every first-install link goes through get.detars.xyz (Cloudflare Worker in
-// workers/get/). The Worker reads the published stable manifest
-// (detars-update-stable.json on the latest GitHub release of rrmars/detars-releases)
+// workers/get/). The Worker reads the published stable manifest of that platform
+// (detars-update-stable.json on the latest GitHub release of rrmars/detars-releases
+// for macOS, rrmars/detars-releases-windows-backup for Windows)
 // and 302-redirects to that release's versioned installer, e.g.
 // DeTars-<version>-arm64.dmg. Visitors see and copy only get.detars.xyz links;
 // where the bytes come from (GitHub today) can change in the Worker without
@@ -16,13 +17,13 @@
 // IN-APP UPDATES do not use these links: the app reads the same manifest itself
 // and verifies the artifact sha256 (momoclaw/scripts/release-desktop.ts).
 //
-// Availability is tracked PER PLATFORM: only Apple silicon is published today.
+// Availability is tracked PER PLATFORM: Apple silicon and Windows x64 are published today.
 // Add a Worker route before flipping another platform on.
 
 export const availability = {
   macArm: true,
   macIntel: false,
-  win: false
+  win: true
 } as const;
 
 /** True once at least one platform is downloadable. */

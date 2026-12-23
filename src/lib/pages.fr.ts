@@ -130,8 +130,8 @@ export const pagesFr: Record<PageKey, PageContent> = {
   },
 
   download: {
-    title: "Télécharger DeTars pour Mac (Apple silicon)",
-    description: "Procurez-vous DeTars pour Mac (Apple silicon). Votre équipe d'IA tourne sur votre propre machine — votre mémoire reste sur votre disque.",
+    title: "Télécharger DeTars pour Mac et Windows",
+    description: "Procurez-vous DeTars pour Mac (Apple silicon) ou Windows 10/11 (x64). Votre équipe d'IA tourne sur votre propre machine — votre mémoire reste sur votre disque.",
     kicker: "Télécharger",
     h1: "Démarrez sur <span class='o'>votre</span> machine.",
     answer:
@@ -147,10 +147,11 @@ export const pagesFr: Record<PageKey, PageContent> = {
               { title: "macOS", sub: "Intel.", note: availability.macIntel ? "Télécharger le .dmg" : "bientôt disponible", href: availability.macIntel ? dl(assets.macIntel) : undefined },
               { title: "Windows", sub: "Windows 10/11 (x64).", note: availability.win ? "Télécharger le .exe" : "bientôt disponible", href: availability.win ? dl(assets.win) : undefined }
             ]
-          }
+          },
+          { type: "p", html: "<b>Installation sur Windows :</b> cette version n’est pas encore signée ; Windows peut afficher « Windows a protégé votre ordinateur ». Choisissez <b>Informations complémentaires → Exécuter quand même</b>." }
         ]
       },
-      { h2: "Autres méthodes d’installation", intro: "Plutôt terminal ? Ces commandes installent la même app notariée que le bouton ci-dessus et vérifient son SHA-256 avant l’installation.", blocks: [{ type: "commands", items: [
+      { h2: "Autres méthodes d’installation sur Mac", intro: "Plutôt terminal ? Ces commandes installent la même app notariée que le bouton Mac ci-dessus et vérifient son SHA-256 avant l’installation.", blocks: [{ type: "commands", items: [
         { label: "Homebrew", code: "brew trust rrmars/tap\nbrew install --cask rrmars/tap/detars" },
         { label: "Installation en une ligne (Terminal)", code: "curl -fsSL https://get.detars.xyz/install.sh | sh" }
       ], note: "Homebrew demande de faire confiance une fois à un tap tiers. Dans tous les cas, DeTars se met ensuite à jour tout seul." }] },

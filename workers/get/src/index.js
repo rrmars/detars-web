@@ -6,26 +6,32 @@
 //
 //   GET /mac              302 → latest macOS arm64 DMG (version from the stable manifest)
 //   GET /mac/<version>    302 → that version's DMG (Homebrew pins a version)
-//   GET /manifest.json    the stable update manifest (cached passthrough)
+//   GET /win              302 → latest Windows x64 setup (its own release repo and manifest)
+//   GET /manifest.json    the macOS stable update manifest (cached passthrough)
 //   GET /install.sh       one-line installer: curl -fsSL https://get.detars.xyz/install.sh | sh
 //
 // Route choice: visitors from mainland China (request.cf.country === "CN") get
-// the ghfast mirror prefix, everyone else GitHub directly. `?via=github` or
-// `?via=mirror` overrides. Each redirect is counted in Workers Analytics Engine
+// a GitHub mirror, everyone else GitHub directly. `?via=github` or `?via=mirror`
+// overrides. Public mirrors vanish without notice (ghfast.top, 2026-12), so the
+// first one in MIRRORS that serves a byte of the installer is used. Each redirect is counted in Workers Analytics Engine
 // (dataset detars_downloads) when the binding exists; counting never blocks a
 // download.
 
 import INSTALL_SH from "./install.sh";
 
-const REPO = "rrmars/detars-releases";
-const GITHUB_DOWNLOAD = `https://github.com/${REPO}/releases/download`;
-const MANIFEST_URL = `https://github.com/${REPO}/releases/latest/download/detars-update-stable.json`;
-const MIRROR_PREFIX = "https://ghfast.top/";
-const RELEASES_PAGE = `https://github.com/${REPO}/releases/latest`;
+const MAC_REPO = "https://github.com/rrmars/detars-releases/releases";
+const WIN_REPO = "https://github.com/rrmars/detars-releases-windows-backup/releases";
+const manifestUrl = (repo) => `${repo}/latest/download/detars-update-stable.json`;
+const MIRRORS = ["https://ghproxy.monkeyray.net/", "https://hk.gh-proxy.org/", "https://hk.gh-proxy.com/"];
+const MIRROR_PROBE_MS = 5000;
+const LATEST = {
+  "/mac": { repo: MAC_REPO, platform: "macos", arch: "arm64" },
+  "/win": { repo: WIN_REPO, platform: "windows", arch: "x64" }
+};
 const VERSION_RE = /^\d+\.\d+\.\d+$/;
 
-async function loadManifest() {
-  const res = await fetch(MANIFEST_URL, { cf: { cacheTtl: 300, cacheEverything: true } });
+async function loadManifest(repo) {
+  const res = await fetch(manifestUrl(repo), { cf: { cacheTtl: 300, cacheEverything: true } });
   if (!res.ok) throw new Error(`manifest HTTP ${res.status}`);
   return res.json();
 }
@@ -36,8 +42,21 @@ function pickRoute(request, url) {
   return request.cf?.country === "CN" ? "mirror" : "github";
 }
 
-function withRoute(target, route) {
-  return route === "mirror" ? `${MIRROR_PREFIX}${target}` : target;
+async function mirrorServes(url) {
+  try {
+    const res = await fetch(url, { headers: { range: "bytes=0-0" }, signal: AbortSignal.timeout(MIRROR_PROBE_MS) });
+    await res.body?.cancel();
+    // A mirror's own landing or error page also answers 200, as HTML.
+    return res.ok && !res.headers.get("content-type")?.includes("text/html");
+  } catch {
+    return false;
+  }
+}
+
+async function withRoute(target, route) {
+  if (route !== "mirror") return target;
+  for (const prefix of MIRRORS) if (await mirrorServes(prefix + target)) return prefix + target;
+  return MIRRORS[0] + target; // the probe runs from Cloudflare, so a visitor may still get through
 }
 
 function record(env, request, path, route, version) {
@@ -69,24 +88,25 @@ export default {
 
     if (path === "/manifest.json") {
       try {
-        const manifest = await loadManifest();
+        const manifest = await loadManifest(MAC_REPO);
         return Response.json(manifest, { headers: { "cache-control": "public, max-age=300" } });
       } catch {
-        return redirect(MANIFEST_URL);
+        return redirect(manifestUrl(MAC_REPO));
       }
     }
 
-    if (path === "/mac") {
+    const latest = Object.hasOwn(LATEST, path) ? LATEST[path] : undefined;
+    if (latest) {
       const route = pickRoute(request, url);
       try {
-        const manifest = await loadManifest();
-        const art = manifest.artifacts.find((a) => a.platform === "macos" && a.arch === "arm64");
-        if (!art) throw new Error("no macos arm64 artifact");
+        const manifest = await loadManifest(latest.repo);
+        const art = manifest.artifacts.find((a) => a.platform === latest.platform && a.arch === latest.arch);
+        if (!art) throw new Error(`no ${latest.platform} ${latest.arch} artifact`);
         record(env, request, path, route, manifest.version);
-        return redirect(withRoute(art.downloadUrl, route));
+        return redirect(await withRoute(art.downloadUrl, route));
       } catch {
         record(env, request, path, "fallback", null);
-        return redirect(RELEASES_PAGE);
+        return redirect(`${latest.repo}/latest`);
       }
     }
 
@@ -95,7 +115,7 @@ export default {
       const v = pinned[1];
       const route = pickRoute(request, url);
       record(env, request, "/mac/<version>", route, v);
-      return redirect(withRoute(`${GITHUB_DOWNLOAD}/v${v}/DeTars-${v}-arm64.dmg`, route));
+      return redirect(await withRoute(`${MAC_REPO}/download/v${v}/DeTars-${v}-arm64.dmg`, route));
     }
 
     if (path === "/") return redirect("https://detars.xyz/download/");
