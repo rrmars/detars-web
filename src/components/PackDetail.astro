@@ -16,7 +16,7 @@ const nextName = copy.packs[next.key].name;
 <article class="pack" style={`--h:${meta.hue}`}>
   <section class="page-head shell">
     <div class="reveal">
-      <a class="back" href={withLocale(locale, packsRoute)}>← {ui.backLabel}</a>
+      <a class="back" href={withLocale(locale, packsRoute)}>{locale === "ar" ? "→" : "←"} {ui.backLabel}</a>
       <div class="ident">
         <span class="pack-badge glyph" aria-hidden="true"><PackIcon pack={meta.key} /></span>
         <div>
@@ -77,7 +77,7 @@ const nextName = copy.packs[next.key].name;
       <a class="btn-primary" href={withLocale(locale, "/download")} set:html={ui.ctaLabel} />
       <a class="next" href={withLocale(locale, packRoute(next.slug))} style={`--h:${next.hue}`}>
         <span class="nx-lab">{ui.nextLabel}</span>
-        <span class="nx-nm"><span class="nx-glyph" aria-hidden="true"><PackIcon pack={next.key} /></span>{nextName} →</span>
+        <span class="nx-nm"><span class="nx-glyph" aria-hidden="true"><PackIcon pack={next.key} /></span>{nextName} {locale === "ar" ? "←" : "→"}</span>
       </a>
     </div>
   </section>
@@ -105,8 +105,8 @@ const nextName = copy.packs[next.key].name;
   .lede :global(b) { color: var(--text); font-weight: 500; }
 
   .stats { display: flex; flex-wrap: wrap; margin-top: 38px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: rgba(255, 255, 255, 0.025); }
-  .stats .it { flex: 1 1 190px; padding: 18px 24px; display: flex; flex-direction: column; gap: 5px; border-right: 1px solid var(--line); }
-  .stats .it:last-child { border-right: none; }
+  .stats .it { flex: 1 1 190px; padding: 18px 24px; display: flex; flex-direction: column; gap: 5px; border-inline-end: 1px solid var(--line); }
+  .stats .it:last-child { border-inline-end: none; }
   .stats .n { font-family: var(--sg); font-size: 22px; font-weight: 700; color: hsl(var(--h) 78% 76%); letter-spacing: -0.01em; }
   .stats .l { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
 
@@ -147,19 +147,23 @@ const nextName = copy.packs[next.key].name;
   @keyframes packline { to { opacity: 1; transform: none; } }
 
   .foot { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 72px; }
-  .next { display: flex; flex-direction: column; gap: 4px; text-align: right; transition: transform 0.2s var(--ease); }
+  .next { display: flex; flex-direction: column; gap: 4px; text-align: end; transition: transform 0.2s var(--ease); }
   .next:hover { transform: translateX(3px); }
   .nx-lab { font-family: var(--sg); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); }
   .nx-nm { font-size: 17px; font-weight: 500; color: var(--text); display: inline-flex; align-items: center; gap: 8px; }
   .nx-glyph { color: hsl(var(--h) 78% 74%); width: 18px; height: 18px; }
   .nx-glyph :global(svg) { width: 100%; height: 100%; }
 
+  .next:lang(ar):hover { transform: translateX(-3px); }
+  @media (min-width: 861px) {
+    .io-arrow:lang(ar) { transform: scaleX(-1); }
+  }
   @media (max-width: 860px) {
     .io { grid-template-columns: 1fr; gap: 12px; }
     .io-arrow { transform: rotate(90deg); justify-self: center; }
     .proof-wrap { grid-template-columns: 1fr; gap: 30px; }
     .foot { flex-direction: column; align-items: flex-start; }
-    .next { text-align: left; }
+    .next { text-align: start; }
   }
 </style>
 

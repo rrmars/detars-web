@@ -126,7 +126,7 @@ html:not(.motion) .reveal { opacity: 1; transform: none; }
 .prose h3 { font-weight: 600; font-size: 20px; margin: 32px 0 0; }
 .prose p { margin: 16px 0 0; font-size: 17px; line-height: 1.75; color: var(--muted); }
 .prose p b, .prose li b { color: var(--text); font-weight: 500; }
-.prose ul { margin: 16px 0 0; padding-left: 22px; }
+.prose ul { margin: 16px 0 0; padding-inline-start: 22px; }
 .prose li { font-size: 16.5px; line-height: 1.7; color: var(--muted); margin-top: 8px; }
 .answer-card { border: 1px solid var(--line2); border-radius: 16px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012)); padding: 24px 26px; margin-top: 26px; }
 .answer-card .lab { font-family: var(--sg); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent2); }
@@ -152,3 +152,9 @@ html:not(.motion) .reveal { opacity: 1; transform: none; }
 }
 .pack-badge::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), transparent 46%); pointer-events: none; }
 .pack-badge > svg { position: relative; }
+
+/* Keep connected Arabic and Devanagari glyphs intact even in display copy. */
+html:is(:lang(ar), :lang(hi)) body[data-locale] main :is(h1,h2,h3,h4,p,a,button,span,summary,li) { letter-spacing: normal; }
+html:is(:lang(ar), :lang(hi)) body[data-locale] main :is(h1,h2,h3,h4) { line-height: 1.35; }
+html[dir=rtl] :is(pre,code,kbd,a[href^="mailto:"],.language-chips) { direction: ltr; unicode-bidi: isolate; }
+html[dir=rtl] .scenario-card:lang(en) :is(h2,.answer) { direction: ltr; text-align: start; }

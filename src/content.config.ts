@@ -6,14 +6,13 @@ import { locales, scenarioLocales } from "./lib/site";
 const scenarioLocaleEnum = z.enum(scenarioLocales);
 
 // Research reports — see site-pack 17 (content engine spec).
-// Each report is produced by the research pack, evidence-sealed, peer-reviewed,
-// and human-checked before draft:false. Drafts are excluded from production builds.
+// Review metadata belongs to each edition. Translations do not inherit human checks.
 const research = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/research" }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    locale: z.enum(["en", "zh"]),
+    locale: z.enum(locales),
     publishedAt: z.coerce.date(),
     updatedAt: z.coerce.date().optional(),
     author: z.string().default("DeTars Research"),

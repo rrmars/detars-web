@@ -1,3 +1,7 @@
+import { homeIt } from "@/lib/home/it";
+import { homeAr } from "@/lib/home/ar";
+import { homeHi } from "@/lib/home/hi";
+import { homeEs419 } from "@/lib/home/es-419";
 import { homeEs } from "@/lib/home/es";
 import { homeFr } from "@/lib/home/fr";
 import { homeJa } from "@/lib/home/ja";
@@ -571,4 +575,4 @@ const zh: HomeCopy = {
   }
 };
 
-export const homeCopy: Record<Locale, HomeCopy> = { en, zh, "zh-Hant": homeZhHant, ja: homeJa, fr: homeFr, es: homeEs, ko: homeKo, "pt-BR": homePtBr, de: homeDe };
+export const homeCopy: Record<Locale, HomeCopy> = { en, zh, "zh-Hant": homeZhHant, ja: homeJa, fr: homeFr, es: homeEs, ko: homeKo, "pt-BR": homePtBr, de: homeDe, it: homeIt, ar: homeAr, hi: homeHi, "es-419": homeEs419 };

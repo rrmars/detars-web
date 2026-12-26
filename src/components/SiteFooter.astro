@@ -1,7 +1,7 @@
 ---
 import { footerGroups, footerHref, visibleIn } from "@/lib/nav";
 import { scenarioChrome } from "@/lib/scenario-i18n";
-import { isScenarioOnly, withLocale, type AnyLocale, type Locale } from "@/lib/site";
+import { isScenarioOnly, localeHtmlLang, withLocale, type AnyLocale, type Locale } from "@/lib/site";
 import { t } from "@/lib/ui-labels";
 
 type Props = { locale: AnyLocale };
@@ -20,10 +20,10 @@ const soloLinks = chrome ? [
 ] : [];
 ---
 
-<footer class="site-footer">
+<footer class="site-footer" lang={localeHtmlLang[locale]} dir={locale === "ar" ? "rtl" : "ltr"}>
   <div class="shell ft-grid">
     <div class="ft-brand">
-      <a class="brand" href={chrome ? withLocale("en", "/") : withLocale(locale, "/")}><img class="mark" src="/brand/detars-mark.png" width="30" height="30" alt="" decoding="async" loading="lazy" /> De<span class="dot">Tars</span></a>
+      <a class="brand" href={chrome ? withLocale("en", "/") : withLocale(locale, "/")}><img class="mark" src="/brand/detars-mark.png" width="30" height="30" alt="" decoding="async" loading="lazy" /> <bdi dir="ltr">De<span class="dot">Tars</span></bdi></a>
       <p style="margin-top:14px;font-size:13.5px;color:var(--muted);max-width:26ch;line-height:1.6;">
         {sub}
       </p>
@@ -39,7 +39,7 @@ const soloLinks = chrome ? [
     {
       !chrome && footerGroups.map((group) => (
         <div>
-          <p style="font-family:var(--sg);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint);">{group.title[locale as Locale]}</p>
+          <p style="font-family:var(--sg);font-size:12px;letter-spacing:var(--footer-tracking, 0.1em);text-transform:uppercase;color:var(--faint);">{group.title[locale as Locale]}</p>
           <div class="ft-links" style="flex-direction:column;gap:10px;margin-top:14px;font-size:14px;color:var(--muted);">
             {group.items.filter((item) => visibleIn(locale as Locale, item)).map((item) => <a href={footerHref(locale as Locale, item)}>{item.label[locale as Locale]}</a>)}
           </div>
@@ -48,7 +48,7 @@ const soloLinks = chrome ? [
     }
   </div>
   <div class="shell ft" style="border-top:1px solid var(--line);margin-top:28px;">
-    <span>© 2026 DeTars · {tagline}</span>
+    <span><bdi dir="ltr">© 2026 DeTars</bdi> · {tagline}</span>
   </div>
   {!chrome && (
     <div class="shell" style="padding:0 0 26px;">
@@ -58,6 +58,8 @@ const soloLinks = chrome ? [
 </footer>
 
 <style>
+  .site-footer:is(:lang(ar), :lang(hi)) { --footer-tracking: normal; }
+  .ft-links a[href^="mailto:"] { align-self: flex-start; direction: ltr; unicode-bidi: isolate; }
   .ft-grid { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr); gap: 32px; padding: 48px 0 8px; }
   .ft-grid a { overflow-wrap: anywhere; }
   @media (max-width: 960px) {

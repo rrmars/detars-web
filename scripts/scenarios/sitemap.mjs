@@ -1,7 +1,7 @@
 import sitemap from "@astrojs/sitemap";
 import { existsSync, readFileSync } from "node:fs";
 
-const scenarioRoute = /^\/(?:[a-z]{2}(?:-[a-z]+)?\/)?scenarios(?:\/[^/]+)?\/?$/;
+const scenarioRoute = /^\/(?:[a-z]{2}(?:-[a-z0-9]+)?\/)?scenarios(?:\/[^/]+)?\/?$/;
 const directoryUrl = (url) => url.endsWith("/") ? url : `${url}/`;
 const attributes = (tag) => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
 

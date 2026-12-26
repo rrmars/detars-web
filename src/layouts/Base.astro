@@ -3,6 +3,7 @@ import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
 import {
   hreflangMap,
+  latinAmericanSpanish,
   localeHtmlLang,
   locales,
   ogLocaleMap,
@@ -58,10 +59,10 @@ const pageUrl = (entry: AnyLocale) => {
   return toAbsoluteUrl(path.endsWith("/") ? path : `${path}/`);
 };
 const canonicalUrl = pageUrl(canonicalLocale);
-const alternates = alternateLocales.map((entry) => ({
-  hrefLang: hreflangMap[entry],
-  href: pageUrl(entry)
-}));
+const alternates = alternateLocales.flatMap((entry) => {
+  const codes = entry === "es-419" ? latinAmericanSpanish : [hreflangMap[entry]];
+  return codes.map(hrefLang => ({ hrefLang, href: pageUrl(entry) }));
+});
 
 // Locales without a localized social image share the English image.
 const ogFile: Record<AnyLocale, string> = {
@@ -76,7 +77,8 @@ const ogFile: Record<AnyLocale, string> = {
   vi: "og.png",
   th: "og.png",
   ko: "og.png",
-  de: "og.png"
+  de: "og.png",
+  it: "og.png", ar: "og.png", hi: "og.png", "es-419": "og-es.png"
 };
 const ogImage = toAbsoluteUrl(`/og/${ogFile[contentLocale]}`);
 
@@ -95,7 +97,7 @@ const baseLd = [
 ---
 
 <!doctype html>
-<html lang={localeHtmlLang[contentLocale]} class="motion">
+<html lang={localeHtmlLang[contentLocale]} dir={contentLocale === "ar" ? "rtl" : undefined} class="motion">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

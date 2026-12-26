@@ -58,7 +58,7 @@ export const homeDe: HomeCopy = {
       work: "liest den S-1 selbst · gleicht Roadshow und Prognosen ab",
       result: "✓ Ein aufschlussreicher Recherchebericht:<br><b>Die Nachfrage ist echt; die Rendite lässt noch auf sich warten</b>",
       story: "Aus einem Satz, den du nebenbei aufgeschnappt hast, folgt es der Spur bis zum Börsenprospekt, zur Roadshow und zu den Rohdaten, legt Belege und Streitpunkte offen und liefert einen Bericht, den du Quelle für Quelle hinterfragen kannst. <b>Dieser hier ist wirklich so entstanden</b> — lies selbst:",
-      link: { href: "/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Lesen: Anthropics Börsengang und die KI-Blase (auf Englisch) →" }
+      link: { href: "/de/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Lesen: Anthropics Börsengang und die KI-Blase →" }
     },
     {
       av: "☾",

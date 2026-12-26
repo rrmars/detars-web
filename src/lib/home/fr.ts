@@ -59,7 +59,7 @@ export const homeFr: HomeCopy = {
       work: "lit le S-1 lui-même · recoupe roadshow et prévisions",
       result: "✓ Un rapport de recherche éclairant :<br><b>la demande est réelle ; la rentabilité n'est pas encore au rendez-vous</b>",
       story: "D'une phrase entendue au vol, elle remonte la piste jusqu'au prospectus, au roadshow et aux chiffres bruts, expose les preuves et les désaccords, et vous rend un rapport que vous pouvez interroger source par source. <b>Celui-ci a vraiment été fait ainsi</b> — lisez-le :",
-      link: { href: "/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Lire : l'IPO d'Anthropic et la bulle de l'IA (en anglais) →" }
+      link: { href: "/fr/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Lire : l'IPO d'Anthropic et la bulle de l'IA →" }
     },
     {
       av: "☾",

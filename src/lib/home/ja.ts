@@ -59,7 +59,7 @@ export const homeJa: HomeCopy = {
       work: "S-1の原文を読む · ロードショーと予測を照合",
       result: "✓ 洞察のあるリサーチレポート：<br><b>需要は本物、リターンはまだ回収の輪が閉じていない</b>",
       story: "小耳に挟んだ一言から、届出書類、ロードショー、生の数字までたどり、根拠と見解の分かれ目を並べて、出典ごとに問い直せるレポートにして返します。<b>このレポートも、実際にそうやって作られました</b>——読んでみてください：",
-      link: { href: "/research/anthropic-ipo-ai-bubble-2026-11-11", label: "読む：AnthropicのIPOとAIバブル（英語）→" }
+      link: { href: "/ja/research/anthropic-ipo-ai-bubble-2026-11-11", label: "読む：AnthropicのIPOとAIバブル→" }
     },
     {
       av: "☾",

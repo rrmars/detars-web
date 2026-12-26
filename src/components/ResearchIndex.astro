@@ -31,7 +31,7 @@ const listLabel = t("reports", locale);
       {hasEnglishFallback && <p class="sec-p">{t("researchEnglishNotice", locale)}</p>}
       <div class="ri-list">
         {reports.map((entry) => (
-          <a class="ri-item" href={withLocale(entry.data.locale, `/research/${reportSlug(entry)}`)} lang={localeHtmlLang[entry.data.locale]}>
+          <a class="ri-item" dir={entry.data.locale === "ar" ? "rtl" : "ltr"} href={withLocale(entry.data.locale, `/research/${reportSlug(entry)}`)} lang={localeHtmlLang[entry.data.locale]}>
             <span class="ri-date">{formatDate(entry.data.publishedAt, locale)}</span>
             <h3>{entry.data.title}</h3>
             <p>{entry.data.description}</p>
@@ -52,7 +52,7 @@ const listLabel = t("reports", locale);
 <style>
   .ri-h2 { font-family: var(--sg); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); }
   .ri-list { margin-top: 18px; display: flex; flex-direction: column; gap: 14px; max-width: 760px; }
-  .ri-item { display: block; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, 0.025); padding: 22px 24px; transition: border-color 0.2s, transform 0.2s; }
+  .ri-item { overflow-wrap: anywhere; display: block; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, 0.025); padding: 22px 24px; transition: border-color 0.2s, transform 0.2s; }
   .ri-item:hover { border-color: var(--line2); transform: translateY(-2px); }
   .ri-date { font-family: var(--sg); font-size: 12.5px; color: var(--accent2); }
   .ri-item h3 { margin-top: 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }

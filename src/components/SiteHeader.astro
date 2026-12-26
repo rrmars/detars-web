@@ -1,7 +1,7 @@
 ---
-import { ctaLabel, mobileMenuLabel, navItems, visibleIn } from "@/lib/nav";
+import { ctaLabel, homeLabel, languageLabel, mobileMenuLabel, navItems, visibleIn } from "@/lib/nav";
 import { scenarioChrome } from "@/lib/scenario-i18n";
-import { hreflangMap, isScenarioOnly, localeLabels, locales, withLocale, type AnyLocale, type Locale } from "@/lib/site";
+import { hreflangMap, isScenarioOnly, localeHtmlLang, localeLabels, locales, withLocale, type AnyLocale, type Locale } from "@/lib/site";
 
 type Props = { locale: AnyLocale; route: string; languageLocales?: readonly AnyLocale[] };
 const { locale, route, languageLocales = locales } = Astro.props;
@@ -17,12 +17,12 @@ const ctaHref = scenarioOnly ? withLocale("en", "/download") : withLocale(locale
 const ctaText = scenarioOnly ? chrome!.cta : ctaLabel[locale as Locale];
 ---
 
-<header class="site-header" id="site-header">
+<header class="site-header" id="site-header" lang={localeHtmlLang[locale]} dir={locale === "ar" ? "rtl" : "ltr"}>
   <div class="shell hd">
-    <a class="brand" href={homeHref} aria-label="DeTars home">
-      <img class="mark" src="/brand/detars-mark.png" width="36" height="36" alt="" decoding="async" /> De<span class="dot">Tars</span>
+    <a class="brand" href={homeHref} aria-label={homeLabel[locale]}>
+      <img class="mark" src="/brand/detars-mark.png" width="36" height="36" alt="" decoding="async" /> <bdi dir="ltr">De<span class="dot">Tars</span></bdi>
     </a>
-    <nav class="site-nav" aria-label="Primary">
+    <nav class="site-nav" aria-label={mobileMenuLabel[locale]}>
       {
         navLinks.map((item) => (
           <a href={item.href} aria-current={item.current ? "page" : undefined}>
@@ -33,9 +33,9 @@ const ctaText = scenarioOnly ? chrome!.cta : ctaLabel[locale as Locale];
     </nav>
     <div class="hd-right">
       <details class="lang-menu">
-        <summary aria-label="Language" title="Language">
+        <summary aria-label={`${languageLabel[locale]}: ${localeLabels[locale]}`} title={languageLabel[locale]}>
           <span class="globe" aria-hidden="true">◍</span>
-          <span>{localeLabels[locale]}</span>
+          <span class="current-lang">{localeLabels[locale]}</span>
           <span class="chev" aria-hidden="true">▾</span>
         </summary>
         <div class="lang-pop">
@@ -45,9 +45,10 @@ const ctaText = scenarioOnly ? chrome!.cta : ctaLabel[locale as Locale];
                 href={withLocale(entry, route)}
                 class={entry === locale ? "on" : ""}
                 hreflang={hreflangMap[entry]}
+                lang={localeHtmlLang[entry]}
                 aria-current={entry === locale ? "true" : undefined}
               >
-                {localeLabels[entry]}
+                <bdi>{localeLabels[entry]}</bdi>
               </a>
             ))
           }
@@ -88,12 +89,14 @@ const ctaText = scenarioOnly ? chrome!.cta : ctaLabel[locale as Locale];
 </script>
 <style>
   .site-nav { gap: 20px; }
+  .hd { position: relative; }
+  .current-lang { max-width: 146px; overflow: hidden; text-overflow: ellipsis; }
   @media (min-width: 861px) and (max-width: 1180px) { .site-nav { gap: 12px; font-size: 12px; } .hd-right { gap: 10px; } }
   @media (max-width: 1000px) { .site-nav { display: none; } }
   .mobile-menu { display: none; position: relative; }
   .mobile-menu > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid var(--line2); border-radius: 9px; color: var(--text); }
   .mobile-menu > summary::-webkit-details-marker { display: none; }
-  .mobile-nav { position: absolute; right: 0; top: calc(100% + 10px); width: min(290px, calc(100vw - 44px)); max-height: calc(100dvh - 100px); overflow-y: auto; display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid var(--line2); border-radius: 12px; background: #0e0b09; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
+  .mobile-nav { position: absolute; inset-inline-end: 0; top: calc(100% + 10px); width: min(290px, calc(100vw - 44px)); max-height: calc(100dvh - 100px); overflow-y: auto; display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid var(--line2); border-radius: 12px; background: #0e0b09; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
   .mobile-nav a { min-height: 44px; display: flex; align-items: center; padding: 10px 14px; border-radius: 8px; font-size: 15px; color: var(--muted); }
   .mobile-nav a:hover, .mobile-nav a[aria-current="page"] { color: var(--accent2); background: rgba(255, 106, 61, 0.1); }
   @media (max-width: 1000px) { .mobile-menu { display: block; } }
@@ -103,11 +106,16 @@ const ctaText = scenarioOnly ? chrome!.cta : ctaLabel[locale as Locale];
   .lang-menu[open] > summary, .lang-menu > summary:hover { color: var(--text); border-color: var(--line2); }
   .lang-menu .globe { color: var(--accent2); }
   .lang-menu .chev { font-size: 9px; opacity: 0.7; }
-  .lang-pop { position: absolute; right: 0; top: calc(100% + 8px); min-width: 168px; background: rgba(14, 11, 9, 0.97); backdrop-filter: blur(14px); border: 1px solid var(--line2); border-radius: 12px; padding: 6px; display: flex; flex-direction: column; gap: 2px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); z-index: 50; }
+  .lang-pop { position: absolute; inset-inline-end: 0; top: calc(100% + 8px); width: min(234px, calc(100vw - 44px)); max-height: calc(100dvh - 100px); overflow-y: auto; overscroll-behavior: contain; background: rgba(14, 11, 9, 0.97); backdrop-filter: blur(14px); border: 1px solid var(--line2); border-radius: 12px; padding: 6px; display: flex; flex-direction: column; gap: 2px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); z-index: 50; }
   .lang-pop a { font-size: 14px; color: var(--muted); padding: 9px 12px; border-radius: 8px; transition: background 0.15s, color 0.15s; }
   .lang-pop a:hover { background: rgba(255, 255, 255, 0.05); color: var(--text); }
   .lang-pop a.on { color: var(--accent2); background: rgba(255, 106, 61, 0.1); }
+  @media (max-width: 600px) {
+    .lang-menu { position: static; }
+    .current-lang { max-width: min(105px, calc(100vw - 290px)); }
+  }
   @media (max-width: 480px) { .hd-right > .cta { display: none; } }
+  @media (max-width: 360px) { .current-lang { display: none; } }
   @media (max-width: 600px) {
     .brand { gap: 6px; font-size: 18px; }
     .brand .mark { width: 30px; height: 30px; }

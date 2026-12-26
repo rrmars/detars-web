@@ -256,6 +256,97 @@ const de: HomePrivacyCopy = {
   evalCta: "Methode und bekannte Grenzen"
 };
 
+const it: HomePrivacyCopy = {
+  kicker: "Il nostro modello per la privacy · open source su Hugging Face",
+  h2: "Lascia sfuggire meno dati. <span class='o'>Senza oscurare tutto.</span>",
+  p: "DeTars-PII è il modello che abbiamo addestrato per oscurare i dati sensibili. Funziona sulla CPU del tuo computer con circa 0,8 GB di memoria, senza GPU né connessione. Riconosce nomi, aziende, indirizzi, numeri di telefono, email, estremi dei documenti e numeri di carta in 27 lingue. Prima che la richiesta lasci il computer, li sostituisce con segnaposto.",
+  you: "Il tuo messaggio",
+  engine: "sul tuo dispositivo · DeTars-PII",
+  cloud: "Cosa vede il modello nel cloud",
+  demo: ["Rispondi a ", ["Elena Conti", "PERSON_1"], " di ", ["Studio Aurora", "ORG_1"], ", chiamala al ", ["+39 02 5550 0132", "PHONE_1"], " e spedisci il contratto in ", ["via Verdi 12, Milano", "ADDRESS_1"], "."],
+  stats: [
+    { n: "1°", l: "per F1 rigoroso in tutte le 10 lingue del test indipendente (media 86,0 contro 77,0)" },
+    { n: "4,0%", l: "di dati personali non oscurati. Il secondo ne lascia passare il 7,2% e oscura 2,5 volte più testo comune" },
+    { n: "92,1", l: "di F1 rigoroso in un test pubblico in cinese. Il secondo si ferma a 56,2" },
+    { n: "27", l: "lingue, un solo codificatore condiviso, licenza Apache-2.0" }
+  ],
+  chartTitle: "Meno dati esposti, senza oscurare tutto",
+  xAxis: "Dati personali esposti (%)",
+  yAxis: "Caratteri comuni oscurati su 1.000",
+  better: "meglio",
+  note: "Test indipendente: 10 lingue e 600 documenti mai usati per l’addestramento. Abbiamo eseguito ogni modello in locale con i pesi pubblicati e parametri operativi fissati prima della valutazione. Il test è stato condotto da noi ed è riproducibile. I dati provengono dalla scheda del modello.",
+  cta: "Vedi il modello su Hugging Face →",
+  compareCta: "Una frase, tre modelli. Scopri chi ha lasciato passare l’indirizzo →",
+  evalCta: "Metodo e limiti noti"
+};
+
+const ar: HomePrivacyCopy = {
+  kicker: "نموذجنا لحماية الخصوصية · مفتوح المصدر على Hugging Face",
+  h2: "أقلّ تسرّب للبيانات. <span class='o'>من دون حجب كل شيء.</span>",
+  p: "درّبنا نموذج DeTars-PII لحجب البيانات الحساسة. يعمل على المعالج المركزي لحاسوبك ويستهلك نحو 0.8 غيغابايت من الذاكرة، من دون معالج رسوميات أو اتصال بالإنترنت. يتعرّف في 27 لغة على أسماء الأشخاص والشركات والعناوين وأرقام الهواتف وعناوين البريد الإلكتروني وأرقام الهوية والبطاقات، ويضع مكانها رموزًا بديلة قبل أن يغادر الطلب جهازك.",
+  you: "ما كتبته",
+  engine: "على جهازك · DeTars-PII",
+  cloud: "ما يراه النموذج السحابي",
+  demo: ["أجب عن رسالة ", ["ليلى منصور", "PERSON_1"], " من شركة ", ["آفاق الغد", "ORG_1"], "، واتصل بها على الرقم ", ["+971 4 555 0132", "PHONE_1"], " ثم أرسل العقد إلى ", ["12 شارع الورد، دبي", "ADDRESS_1"], "."],
+  stats: [
+    { n: "الأول", l: "في مقياس F1 الصارم في كل لغات الاختبار المستقل العشر، بمتوسط 86.0 مقابل 77.0" },
+    { n: "4.0%", l: "نسبة البيانات الشخصية التي تسرّبت. أما النموذج الثاني فسرّب 7.2% وحجب من النص العادي ما يعادل 2.5 ضعف ما حجبه نموذجنا" },
+    { n: "92.1", l: "نتيجة F1 الصارمة في اختبار معياري عام باللغة الصينية، مقابل 56.2 للنموذج الثاني" },
+    { n: "27", l: "لغة بمُرمّز واحد مشترك، بترخيص Apache-2.0" }
+  ],
+  chartTitle: "تسرّب أقلّ من دون حجب النص بأكمله",
+  xAxis: "البيانات الشخصية المتسرّبة (%)",
+  yAxis: "أحرف عادية محجوبة لكل 1000 حرف",
+  better: "أفضل",
+  note: "اختبار مستقل شمل 10 لغات و600 وثيقة جديدة لم تُستخدم في التدريب. شغّلنا كل نموذج محليًا بأوزانه المنشورة وثبّتنا إعدادات التشغيل قبل احتساب الدرجات. أجرينا الاختبار بأنفسنا ويمكن تكراره. الأرقام مأخوذة من بطاقة النموذج.",
+  cta: "اطّلع على النموذج في Hugging Face ←",
+  compareCta: "جملة واحدة وثلاثة نماذج. اكتشف أيها سرّب العنوان ←",
+  evalCta: "المنهجية والقيود المعروفة"
+};
+
+const hi: HomePrivacyCopy = {
+  kicker: "हमारा अपना प्राइवेसी मॉडल · Hugging Face पर ओपन सोर्स",
+  h2: "सबसे कम जानकारी लीक होती है। <span class='o'>वह भी पूरा टेक्स्ट छिपाए बिना।</span>",
+  p: "संवेदनशील जानकारी छिपाने के लिए हमने खुद DeTars-PII को प्रशिक्षित किया है। यह आपके कंप्यूटर के CPU पर करीब 0.8 GB मेमोरी में चलता है। न GPU चाहिए, न इंटरनेट। यह 27 भाषाओं में लोगों और कंपनियों के नाम, पते, फ़ोन नंबर, ईमेल पते, पहचान पत्र और कार्ड के नंबर पहचानता है। अनुरोध आपके कंप्यूटर से बाहर जाने से पहले ही यह उनकी जगह सांकेतिक लेबल लगा देता है।",
+  you: "आपने क्या लिखा",
+  engine: "आपके डिवाइस पर · DeTars-PII",
+  cloud: "क्लाउड मॉडल को क्या दिखता है",
+  demo: [["उड़ान डिजिटल", "ORG_1"], " की ", ["नेहा शर्मा", "PERSON_1"], " को जवाब दें। उन्हें ", ["+91 11 5555 0132", "PHONE_1"], " पर कॉल करें और अनुबंध ", ["12, गुलमोहर मार्ग, नई दिल्ली", "ADDRESS_1"], " भेज दें।"],
+  stats: [
+    { n: "पहला स्थान", l: "स्वतंत्र परीक्षण की सभी 10 भाषाओं में सख्त मानदंड वाले F1 स्कोर के आधार पर (औसत 86.0 बनाम 77.0)" },
+    { n: "4.0%", l: "निजी जानकारी लीक हुई। दूसरे स्थान वाले मॉडल से 7.2% लीक हुई और उसने 2.5 गुना ज़्यादा सामान्य टेक्स्ट छिपाया" },
+    { n: "92.1", l: "चीनी भाषा के सार्वजनिक बेंचमार्क पर सख्त मानदंड वाला F1 स्कोर। दूसरे मॉडल का स्कोर 56.2 था" },
+    { n: "27", l: "भाषाएँ, एक साझा एनकोडर, Apache-2.0 लाइसेंस" }
+  ],
+  chartTitle: "पूरा टेक्स्ट छिपाए बिना कम जानकारी लीक होती है",
+  xAxis: "लीक हुई निजी जानकारी (%)",
+  yAxis: "प्रति 1,000 अक्षर छिपाए गए सामान्य अक्षर",
+  better: "बेहतर",
+  note: "स्वतंत्र परीक्षण में 10 भाषाओं के 600 नए दस्तावेज़ लिए गए, जिनका इस्तेमाल प्रशिक्षण में कभी नहीं हुआ था। हमने हर मॉडल को उसके प्रकाशित वेट के साथ स्थानीय रूप से चलाया और स्कोर निकालने से पहले ही सेटिंग तय कर दीं। यह परीक्षण हमने खुद किया है और इसे दोहराया जा सकता है। आँकड़े मॉडल कार्ड से लिए गए हैं।",
+  cta: "Hugging Face पर मॉडल देखें →",
+  compareCta: "एक वाक्य, तीन मॉडल। देखें किसने पता लीक किया →",
+  evalCta: "परीक्षण की विधि और ज्ञात सीमाएँ"
+};
+
+const es419: HomePrivacyCopy = {
+  ...es,
+  kicker: "Nuestro modelo de privacidad · de código abierto en Hugging Face",
+  h2: "El que deja escapar menos datos. <span class='o'>Sin ocultarlo todo.</span>",
+  p: "Entrenamos DeTars-PII para ocultar información sensible. Funciona en la CPU de tu computadora con unos 0.8 GB de memoria, sin GPU ni conexión a internet. Detecta nombres de personas y empresas, direcciones, teléfonos, correos electrónicos, números de identificación y de tarjetas en 27 idiomas. Los reemplaza por marcadores antes de que la solicitud salga de tu computadora.",
+  demo: ["Respóndele a ", ["Sofía Torres", "PERSON_1"], " de ", ["Norte Digital", "ORG_1"], ", llámala al ", ["+52 55 5555 0132", "PHONE_1"], " y envía el contrato a ", ["Av. Reforma 50, Ciudad de México", "ADDRESS_1"], "."],
+  stats: [
+    { n: "1.er lugar", l: "en F1 estricto en los 10 idiomas de una prueba independiente (promedio de 86.0 frente a 77.0)" },
+    { n: "4.0 %", l: "de datos personales expuestos. El segundo modelo dejó pasar un 7.2 % y ocultó 2.5 veces más texto común" },
+    { n: "92.1", l: "de F1 estricto en una prueba pública en chino. El segundo lugar obtuvo 56.2" },
+    { n: "27", l: "idiomas, un solo codificador compartido, licencia Apache-2.0" }
+  ],
+  chartTitle: "Menos datos expuestos, sin ocultarlo todo",
+  xAxis: "Datos personales expuestos (%)",
+  yAxis: "Caracteres comunes ocultos por cada 1,000",
+  note: "Prueba independiente con 600 documentos nuevos en 10 idiomas que no se usaron en el entrenamiento. Ejecutamos cada modelo localmente con los pesos publicados y fijamos los parámetros antes de calcular los resultados. La prueba la hicimos nosotros y se puede reproducir. Las cifras provienen de la ficha del modelo.",
+  compareCta: "Una misma frase, tres modelos. Descubre cuál dejó la dirección a la vista →"
+};
+
 export const homePrivacy: Record<Locale, HomePrivacyCopy> = {
   en,
   zh,
@@ -265,5 +356,9 @@ export const homePrivacy: Record<Locale, HomePrivacyCopy> = {
   fr,
   es,
   "pt-BR": ptBr,
-  de
+  de,
+  it,
+  ar,
+  hi,
+  "es-419": es419
 };

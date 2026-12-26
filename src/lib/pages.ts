@@ -1,6 +1,17 @@
 import { legalEn } from "@/lib/legal.en";
 import { legalZh } from "@/lib/legal.zh";
-import { legalFallbackNotice, legalLocalesFor, legalRoutes, type LegalFallbackLocale, type LegalKey } from "@/lib/legal";
+import { legalZhHant } from "@/lib/legal.zh-hant";
+import { legalJa } from "@/lib/legal.ja";
+import { legalFr } from "@/lib/legal.fr";
+import { legalEs } from "@/lib/legal.es";
+import { legalKo } from "@/lib/legal.ko";
+import { legalPtBr } from "@/lib/legal.pt-br";
+import { legalDe } from "@/lib/legal.de";
+import { legalIt } from "@/lib/legal.it";
+import { legalAr } from "@/lib/legal.ar";
+import { legalHi } from "@/lib/legal.hi";
+import { legalEs419 } from "@/lib/legal.es-419";
+import { legalLocalesFor, legalRoutes, type LegalKey } from "@/lib/legal";
 import { withLocale, type Locale } from "@/lib/site";
 import { pagesEn } from "@/lib/pages.en";
 import { pagesEs } from "@/lib/pages.es";
@@ -11,9 +22,10 @@ import { pagesZhHant } from "@/lib/pages.zh-hant";
 import { pagesKo } from "@/lib/pages.ko";
 import { pagesPtBr } from "@/lib/pages.pt-br";
 import { pagesDe } from "@/lib/pages.de";
-import { privacyKo } from "@/lib/privacy.ko";
-import { privacyPtBr } from "@/lib/privacy.pt-br";
-import { privacyDe } from "@/lib/privacy.de";
+import { pagesIt } from "@/lib/pages.it";
+import { pagesAr } from "@/lib/pages.ar";
+import { pagesHi } from "@/lib/pages.hi";
+import { pagesEs419 } from "@/lib/pages.es-419";
 
 export type Block =
   | { type: "p"; html: string }
@@ -75,23 +87,34 @@ const data: Record<Locale, Record<PageKey, PageContent>> = {
   es: pagesEs,
   ko: pagesKo,
   "pt-BR": pagesPtBr,
-  de: pagesDe
+  de: pagesDe,
+  it: pagesIt,
+  ar: pagesAr,
+  hi: pagesHi,
+  "es-419": pagesEs419
 };
 
 const isLegalKey = (key: AnyPageKey): key is LegalKey => (legalRoutes as readonly string[]).includes(key);
 
+const legalPages: Record<Locale, typeof legalEn> = {
+  en: legalEn,
+  zh: legalZh,
+  "zh-Hant": legalZhHant,
+  ja: legalJa,
+  fr: legalFr,
+  es: legalEs,
+  ko: legalKo,
+  "pt-BR": legalPtBr,
+  de: legalDe,
+  it: legalIt,
+  ar: legalAr,
+  hi: legalHi,
+  "es-419": legalEs419
+};
+
 function getLegalPage(locale: Locale, key: LegalKey): PageContent {
-  const href = (route: string) => withLocale(locale, route);
-  const seo = { alternateLocales: legalLocalesFor(key) };
-  if (key === "privacy") {
-    const translated = { ko: privacyKo, "pt-BR": privacyPtBr, de: privacyDe };
-    if (locale in translated) return { ...translated[locale as keyof typeof translated](href), ...seo };
-  }
-  if (locale === "en") return { ...legalEn(href)[key], ...seo };
-  if (locale === "zh") return { ...legalZh(href)[key], ...seo };
-  // No translation: English text under this locale's chrome, canonical to English.
-  const notice = legalFallbackNotice[locale as LegalFallbackLocale](withLocale("zh", `/${key}`));
-  return { ...legalEn(href)[key], ...seo, notice, lang: "en", canonicalLocale: "en" };
+  const pages = legalPages[locale]((route) => withLocale(locale, route));
+  return { ...pages[key], alternateLocales: legalLocalesFor(key) };
 }
 
 export function getPage(locale: Locale, key: AnyPageKey): PageContent {

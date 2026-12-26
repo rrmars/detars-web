@@ -3,7 +3,7 @@
 // Left: a sentence redacted on the device before it goes to the cloud.
 // Right: leak vs over-mask on the independent test, straight from the model card.
 import { homePrivacy, piiChart, PII_COMPARE_URL, PII_EVAL_URL, PII_MODEL_URL } from "@/lib/home-privacy";
-import type { Locale } from "@/lib/site";
+import { locales, localeHtmlLang, localeLabels, type Locale } from "@/lib/site";
 
 type Props = { locale: Locale };
 const { locale } = Astro.props;
@@ -16,9 +16,7 @@ const py = (v: number) => T + (1 - v / 35) * (H - T - B);
 const xTicks = [0, 5, 10, 15, 20, 25];
 const yTicks = [0, 10, 20, 30];
 // The demo cycles through every site language, starting with this page's own.
-const order: Locale[] = ["zh", "en", "ja", "ko", "de", "fr", "es", "pt-BR", "zh-Hant"];
-const sets: Locale[] = [locale, ...order.filter((l) => l !== locale)];
-const langName: Record<Locale, string> = { zh: "中文", "zh-Hant": "繁中", en: "English", ja: "日本語", ko: "한국어", de: "Deutsch", fr: "Français", es: "Español", "pt-BR": "Português" };
+const sets = [locale, ...locales.filter((l) => l !== locale)];
 ---
 
 <section class="band shell pv" id="privacy-model">
@@ -31,22 +29,22 @@ const langName: Record<Locale, string> = { zh: "中文", "zh-Hant": "繁中", en
   <div class="pv-grid reveal">
     <div class="pv-demo" id="pv-demo">
       <div class="pv-langs" aria-hidden="true">
-        {sets.map((loc, k) => (<button type="button" class:list={["pv-lang", { on: k === 0 }]} data-k={k} tabindex="-1">{langName[loc]}</button>))}
+        {sets.map((loc, k) => (<button type="button" class:list={["pv-lang", { on: k === 0 }]} data-k={k} tabindex="-1">{localeLabels[loc]}</button>))}
       </div>
       <div class="pv-sets">
         {sets.map((loc, k) => {
           const parts = homePrivacy[loc].demo;
           const idx = (i: number) => parts.slice(0, i).filter((p) => typeof p !== "string").length;
           return (
-            <div class:list={["pv-set", { on: k === 0 }]} data-k={k} lang={loc} aria-hidden={k === 0 ? undefined : "true"}>
+            <div class:list={["pv-set", { on: k === 0 }]} data-k={k} aria-hidden={k === 0 ? undefined : "true"}>
               <div class="pv-row">
                 <span class="pv-lab">{c.you}</span>
-                <p class="pv-text">{parts.map((part, i) => typeof part === "string" ? part : <mark class="pii" style={`--i:${idx(i)}`}>{part[0]}</mark>)}</p>
+                <p class="pv-text" lang={localeHtmlLang[loc]} dir={loc === "ar" ? "rtl" : "ltr"}>{parts.map((part, i) => typeof part === "string" ? part : <mark class="pii" dir={part[1].startsWith("PHONE") ? "ltr" : "auto"} style={`--i:${idx(i)}`}>{part[0]}</mark>)}</p>
               </div>
               <div class="pv-pass" aria-hidden="true"><span class="pv-chip-engine">{c.engine}</span></div>
               <div class="pv-row pv-row--cloud">
                 <span class="pv-lab">{c.cloud}</span>
-                <p class="pv-text">{parts.map((part, i) => typeof part === "string" ? part : <span class="ph" style={`--i:${idx(i)}`}>⟦{part[1]}⟧</span>)}</p>
+                <p class="pv-text" lang={localeHtmlLang[loc]} dir={loc === "ar" ? "rtl" : "ltr"}>{parts.map((part, i) => typeof part === "string" ? part : <span class="ph" dir="ltr" style={`--i:${idx(i)}`}>⟦{part[1]}⟧</span>)}</p>
               </div>
             </div>
           );
@@ -56,7 +54,7 @@ const langName: Record<Locale, string> = { zh: "中文", "zh-Hant": "繁中", en
 
     <figure class="pv-chart">
       <figcaption>{c.chartTitle}</figcaption>
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={c.chartTitle}>
+      <svg direction="ltr" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={c.chartTitle}>
         {xTicks.map((v) => (<g><line class="grid" x1={px(v)} x2={px(v)} y1={T} y2={H - B} /><text class="tick" x={px(v)} y={H - B + 18} text-anchor="middle">{v}</text></g>))}
         {yTicks.map((v) => (<g><line class="grid" x1={L} x2={W - R} y1={py(v)} y2={py(v)} /><text class="tick" x={L - 10} y={py(v) + 4} text-anchor="end">{v}</text></g>))}
         <text class="axis" x={(L + W - R) / 2} y={H - 6} text-anchor="middle">{c.xAxis}</text>
@@ -135,8 +133,8 @@ const langName: Record<Locale, string> = { zh: "中文", "zh-Hant": "繁中", en
   .pv-note { margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: var(--faint); }
 
   .pv-stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 28px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: rgba(255, 255, 255, 0.02); }
-  .pv-stats .it { padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line); }
-  .pv-stats .it:last-child { border-right: none; }
+  .pv-stats .it { padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; border-inline-end: 1px solid var(--line); }
+  .pv-stats .it:last-child { border-inline-end: none; }
   .pv-stats .n { font-family: var(--sg); font-size: 28px; font-weight: 700; color: var(--accent2); letter-spacing: -0.01em; }
   .pv-stats .l { font-size: 13px; line-height: 1.55; color: var(--muted); }
 
@@ -147,7 +145,7 @@ const langName: Record<Locale, string> = { zh: "中文", "zh-Hant": "繁中", en
   @media (max-width: 960px) {
     .pv-grid { grid-template-columns: 1fr; }
     .pv-stats { grid-template-columns: 1fr 1fr; }
-    .pv-stats .it:nth-child(2) { border-right: none; }
+    .pv-stats .it:nth-child(2) { border-inline-end: none; }
     .pv-stats .it:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
   }
   @media (max-width: 520px) {
@@ -158,7 +156,7 @@ const langName: Record<Locale, string> = { zh: "中文", "zh-Hant": "繁中", en
     .pt.ours text { font-size: 19px; }
     .pt.ours .f1 { font-size: 16px; }
     .pv-stats { grid-template-columns: 1fr; }
-    .pv-stats .it { border-right: none; border-bottom: 1px solid var(--line); }
+    .pv-stats .it { border-inline-end: none; border-bottom: 1px solid var(--line); }
     .pv-stats .it:last-child { border-bottom: none; }
   }
 </style>

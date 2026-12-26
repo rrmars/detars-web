@@ -15,15 +15,13 @@ const segment = (locale) => (locale === "en" ? "" : `/${locale.toLowerCase()}`);
 export function collectUrls(root = ".") {
   const urls = new Set();
   for (const section of ["research", "scenarios"]) {
-    // Research has en/zh only. Scenarios may exist in any locale directory; a locale index is submitted
+    // Research and scenarios may exist in any locale directory; a locale index is submitted
     // only when it has a published guide (en/zh always), because other indexes canonicalize to English.
     let locales = ["en", "zh"];
-    if (section === "scenarios") {
-      try {
-        locales = [...new Set([...locales, ...readdirSync(join(root, "src/content", section), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)])];
-      } catch (error) {
-        if (error.code !== "ENOENT") throw error;
-      }
+    try {
+      locales = [...new Set([...locales, ...readdirSync(join(root, "src/content", section), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)])];
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
     }
     for (const locale of locales) {
       let files;

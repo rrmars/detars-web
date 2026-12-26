@@ -96,10 +96,10 @@ const copiedLabel = t("copiedCommand", locale);
               {b.items.map((c) => (
                 <div class="cmd">
                   <div class="cmd-head">
-                    <span class="cmd-label" set:html={c.label} />
+                    <span class="cmd-label" dir="auto" set:html={c.label} />
                     <button type="button" class="cmd-copy" data-copied={copiedLabel}>{copyLabel}</button>
                   </div>
-                  <pre><code>{c.code}</code></pre>
+                  <pre dir="ltr"><code>{c.code}</code></pre>
                 </div>
               ))}
               {b.note && <p class="cmd-note" set:html={b.note} />}
@@ -141,7 +141,7 @@ const copiedLabel = t("copiedCommand", locale);
 
 <style>
   .updated { margin-top: 18px; font-family: var(--mono); font-size: 13px; color: var(--faint); }
-  .notice { margin-top: 12px; max-width: 64ch; font-size: 14px; line-height: 1.65; color: var(--muted); border-left: 2px solid var(--accent); padding: 2px 0 2px 12px; }
+  .notice { margin-top: 12px; max-width: 64ch; font-size: 14px; line-height: 1.65; color: var(--muted); border-inline-start: 2px solid var(--accent); padding-block: 2px; padding-inline-start: 12px; }
 
   .sec { max-width: 760px; margin-top: 44px; scroll-margin-top: 96px; }
   .sec h2 { font-weight: 700; font-size: clamp(24px, 2.8vw, 36px); letter-spacing: -0.02em; }
@@ -149,9 +149,9 @@ const copiedLabel = t("copiedCommand", locale);
   .sec-intro { margin-top: 14px; font-size: 18px; line-height: 1.7; color: var(--text); max-width: 60ch; }
   .sec-p { margin-top: 16px; font-size: 16.5px; line-height: 1.75; color: var(--muted); max-width: 62ch; }
   .sec-p :global(b) { color: var(--text); font-weight: 500; }
-  .sec-list { margin-top: 16px; padding-left: 0; list-style: none; max-width: 62ch; }
-  .sec-list li { position: relative; padding-left: 22px; margin-top: 10px; font-size: 16px; line-height: 1.7; color: var(--muted); }
-  .sec-list li::before { content: ""; position: absolute; left: 0; top: 11px; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); }
+  .sec-list { margin-top: 16px; padding-inline-start: 0; list-style: none; max-width: 62ch; }
+  .sec-list li { position: relative; padding-inline-start: 22px; margin-top: 10px; font-size: 16px; line-height: 1.7; color: var(--muted); }
+  .sec-list li::before { content: ""; position: absolute; inset-inline-start: 0; top: 11px; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); }
   .sec-list li :global(b) { color: var(--text); font-weight: 500; }
 
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 22px; max-width: 100%; }
@@ -168,11 +168,10 @@ const copiedLabel = t("copiedCommand", locale);
   .tile--link { display: block; transition: border-color 0.2s, transform 0.2s; }
   .tile--link:hover { border-color: var(--accent); transform: translateY(-2px); }
   .tile--link .note--dl { color: var(--accent); font-weight: 500; }
-  /* The backup link hangs below its tile so tiles in a row keep one height. */
-  .tile-cell { position: relative; display: flex; }
+  /* Keep translated backup links in flow so they can wrap on narrow screens. */
+  .tile-cell { display: flex; flex-direction: column; gap: 10px; }
   .tile-cell .tile--link { flex: 1; }
-  .tiles:has(.dl-alt) { row-gap: 44px; margin-bottom: 52px; }
-  .dl-alt { position: absolute; left: 4px; top: calc(100% + 10px); white-space: nowrap; font-size: 13px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .dl-alt { align-self: flex-start; margin-inline-start: 4px; overflow-wrap: anywhere; font-size: 13px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .dl-alt:hover { color: var(--text); }
 
   /* in-copy links (legal pages): tiles and buttons keep their own styles */
@@ -197,13 +196,13 @@ const copiedLabel = t("copiedCommand", locale);
   .doc .sec h2 { font-size: clamp(20px, 2vw, 25px); letter-spacing: -0.01em; }
   .doc .sec-intro { font-size: 16.5px; color: var(--muted); }
 
-  .tbl-wrap { margin-top: 22px; max-width: 560px; border: 1px solid var(--line2); border-radius: 16px; overflow: hidden; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012)); }
+  .tbl-wrap { margin-top: 22px; max-width: 560px; border: 1px solid var(--line2); border-radius: 16px; overflow-x: auto; background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012)); }
   .tbl { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-  .tbl th, .tbl td { padding: 15px 22px; text-align: left; border-top: 1px solid var(--line); }
+  .tbl th, .tbl td { padding: 15px 22px; text-align: start; border-top: 1px solid var(--line); }
   .tbl thead th { border-top: 0; font-family: var(--sg); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent2); }
   .tbl tbody th { font-family: var(--sg); font-size: 22px; font-weight: 700; color: var(--text); }
   .tbl td { font-family: var(--mono); font-size: 16px; color: var(--muted); }
-  .tbl thead th:last-child, .tbl td:last-child { text-align: right; }
+  .tbl thead th:last-child, .tbl td:last-child { text-align: end; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
   .cmds { margin-top: 20px; max-width: 640px; display: grid; gap: 14px; }
@@ -218,9 +217,9 @@ const copiedLabel = t("copiedCommand", locale);
 
   .faq { margin-top: 18px; max-width: 760px; border-top: 1px solid var(--line); }
   .faq details { border-bottom: 1px solid var(--line); padding: 6px 0; }
-  .faq summary { cursor: pointer; list-style: none; padding: 16px 0; font-size: 17px; font-weight: 500; color: var(--text); position: relative; padding-right: 30px; }
+  .faq summary { cursor: pointer; list-style: none; padding: 16px 0; font-size: 17px; font-weight: 500; color: var(--text); position: relative; padding-inline-end: 30px; }
   .faq summary::-webkit-details-marker { display: none; }
-  .faq summary::after { content: "+"; position: absolute; right: 4px; top: 14px; color: var(--accent2); font-size: 20px; transition: transform 0.2s; }
+  .faq summary::after { content: "+"; position: absolute; inset-inline-end: 4px; top: 14px; color: var(--accent2); font-size: 20px; transition: transform 0.2s; }
   .faq details[open] summary::after { content: "−"; }
   .faq p { padding: 0 0 18px; font-size: 16px; line-height: 1.7; color: var(--muted); max-width: 64ch; }
   .faq p :global(b) { color: var(--text); font-weight: 500; }

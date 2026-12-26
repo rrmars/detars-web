@@ -5,24 +5,16 @@ import { scenarioSitemap } from "./scripts/scenarios/sitemap.mjs";
 export default defineConfig({
   site: process.env.SITE_URL || "https://detars.xyz",
   // /pay is the Paddle checkout landing page: never in the sitemap (it is also noindex).
-  // The legal pages exist in en and zh; the other locales serve the English text
-  // with canonical -> English (src/lib/legal.ts), so those copies stay out too.
   // Scenario indexes use the same canonical fallback until a locale has a translated guide.
   integrations: [
     scenarioSitemap({
-      filter: (page) => {
-        const path = new URL(page).pathname;
-        if (/\/pay\/?$/.test(path)) return false;
-        if (/^\/(zh-hant|ja|fr|es)\/(pricing|terms|privacy|refund)\/?$/.test(path)) return false;
-        if (/^\/(ko|pt-br|de)\/(pricing|terms|refund)\/?$/.test(path)) return false;
-        return true;
-      }
+      filter: (page) => !/\/pay\/?$/.test(new URL(page).pathname)
     })
   ],
   // /proof was retired; old links land on the scenario library instead.
   // The investing pack was renamed Equity (/packs/investing -> /packs/equity).
   redirects: Object.fromEntries(
-    ["", "zh", "zh-hant", "ja", "fr", "es", "ko", "pt-br", "de"].flatMap((seg) => {
+    ["", "zh", "zh-hant", "ja", "fr", "es", "ko", "pt-br", "de", "it", "ar", "hi", "es-419"].flatMap((seg) => {
       const p = seg ? `/${seg}` : "";
       return [
         [`${p}/proof`, `${p}/scenarios/`],

@@ -1,3 +1,7 @@
+import { packsIt } from "@/lib/packs/copy.it";
+import { packsAr } from "@/lib/packs/copy.ar";
+import { packsHi } from "@/lib/packs/copy.hi";
+import { packsEs419 } from "@/lib/packs/copy.es-419";
 import { packsEn } from "@/lib/packs/copy.en";
 import { packsEs } from "@/lib/packs/copy.es";
 import { packsFr } from "@/lib/packs/copy.fr";
@@ -17,6 +21,10 @@ const data: Record<Locale, PacksCopy> = {
   ja: packsJa,
   fr: packsFr,
   es: packsEs,
+  "es-419": packsEs419,
+  it: packsIt,
+  ar: packsAr,
+  hi: packsHi,
   ko: packsKo,
   "pt-BR": packsPtBr,
   de: packsDe

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-15T10:47:47Z",
+  "publishedAt": "2026-12-26T14:37:08Z",
   "scope": [
     "DeTars public product reference",
     "How to get the most out of DeTars",
@@ -350,6 +350,83 @@
         "locale": "zh",
         "title": "Anthropic IPO路演与AI泡沫：需求有根基，回报尚未闭环",
         "url": "https://detars.xyz/zh/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "zh-Hant",
+        "title": "Anthropic IPO 法人說明會與 AI 泡沫：需求有根基，報酬仍待驗證",
+        "url": "https://detars.xyz/zh-hant/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "ja",
+        "title": "AnthropicのIPOロードショーとAIバブル：需要は本物、投資回収は未知数",
+        "url": "https://detars.xyz/ja/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "fr",
+        "title": "Introduction en Bourse d’Anthropic et bulle de l’IA : une demande réelle, des rendements à démontrer",
+        "url": "https://detars.xyz/fr/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "es",
+        "title": "La salida a bolsa de Anthropic y la burbuja de la IA: demanda real, rentabilidad por demostrar",
+        "url": "https://detars.xyz/es/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "pt-BR",
+        "title": "O roadshow da Anthropic e a bolha da IA: a demanda é real, o retorno ainda é incerto",
+        "url": "https://detars.xyz/pt-br/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "ko",
+        "title": "Anthropic IPO 로드쇼와 AI 거품 논쟁: 수요는 진짜지만 투자 회수는 미지수",
+        "url": "https://detars.xyz/ko/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "de",
+        "title": "Anthropics Börsengang und die KI-Blase: echte Nachfrage, ungewisse Renditen",
+        "url": "https://detars.xyz/de/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "it",
+        "title": "Il roadshow per l’IPO di Anthropic e la bolla dell’IA: domanda reale, rendimenti da dimostrare",
+        "url": "https://detars.xyz/it/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "ar",
+        "title": "جولة طرح Anthropic وفقاعة الذكاء الاصطناعي: طلب حقيقي وعوائد لم تثبت بعد",
+        "url": "https://detars.xyz/ar/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "hi",
+        "title": "Anthropic का आईपीओ रोडशो और एआई का बुलबुला: माँग असली है, प्रतिफल अभी साबित नहीं",
+        "url": "https://detars.xyz/hi/research/anthropic-ipo-ai-bubble-2026-11-11/",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "kind": "research",
+        "locale": "es-419",
+        "title": "La salida a bolsa de Anthropic y la burbuja de la IA: demanda real, rentabilidad por demostrar",
+        "url": "https://detars.xyz/es-419/research/anthropic-ipo-ai-bubble-2026-11-11/",
         "publishedAt": "2026-11-11"
       },
       {

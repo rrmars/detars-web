@@ -15,7 +15,7 @@ const minutes = C.minutes.replace("{n}", String(readingMinutes(entry.body ?? "")
   <span class="sw-meta"><span class="sw-dot" aria-hidden="true"></span>{minutes}</span>
   <span class="sw-t">{entry.data.title}</span>
   <span class="sw-d">{entry.data.teaser ?? entry.data.description}</span>
-  <span class="sw-go" aria-hidden="true">→</span>
+  <span class="sw-go" aria-hidden="true">{locale === "ar" ? "←" : "→"}</span>
 </a>
 
 <style>
@@ -30,7 +30,7 @@ const minutes = C.minutes.replace("{n}", String(readingMinutes(entry.body ?? "")
   .sw-card[data-lane="why"] { --lane: #ff8f8a; }
   .sw-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: linear-gradient(90deg, var(--lane), transparent 75%); }
   .sw-card::after {
-    content: ""; position: absolute; width: 220px; height: 220px; right: -90px; top: -110px; border-radius: 50%; pointer-events: none;
+    content: ""; position: absolute; width: 220px; height: 220px; inset-inline-end: -90px; top: -110px; border-radius: 50%; pointer-events: none;
     background: radial-gradient(circle, color-mix(in srgb, var(--lane) 22%, transparent), transparent 70%); opacity: 0; transition: opacity 0.35s;
   }
   .sw-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--lane) 45%, transparent); box-shadow: 0 26px 60px rgba(0, 0, 0, 0.45); }
@@ -41,4 +41,6 @@ const minutes = C.minutes.replace("{n}", String(readingMinutes(entry.body ?? "")
   .sw-d { font-size: 14.5px; line-height: 1.65; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .sw-go { margin-top: auto; padding-top: 4px; font-family: var(--sg); font-size: 18px; color: var(--lane); transition: transform 0.35s var(--ease); }
   .sw-card:hover .sw-go { transform: translateX(6px); }
+  .sw-card:dir(rtl):hover .sw-go { transform: translateX(-6px); }
+  .sw-card:dir(rtl)::before { transform: scaleX(-1); }
 </style>

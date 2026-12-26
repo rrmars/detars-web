@@ -1,63 +1,56 @@
-// Build first. Check real output rather than assuming dictionary registration created pages.
+// Run after npm run build. Test the rendered pages, not just the translation keys.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-const root = process.cwd();
-const dist = path.join(root, 'dist');
-const read = route => fs.readFileSync(path.join(dist, route, 'index.html'), 'utf8');
-const exists = href => {
-  const p = decodeURI(href.split(/[?#]/)[0]);
-  return fs.existsSync(path.join(dist, p, 'index.html')) || fs.existsSync(path.join(dist, p));
-};
-const links = html => [...html.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]);
-const switchLinks = html => links(html.match(/<div class="lang-pop"[\s\S]*?<\/div>/)?.[0] || '');
-const canonical = html => html.match(/<link rel="canonical" href="([^"]+)"/)?.[1]?.replace(/\/$/, '');
-const sitemap = fs.readdirSync(dist).filter(f => /^sitemap.*\.xml$/.test(f)).map(f => fs.readFileSync(path.join(dist, f), 'utf8')).join('\n');
-const packSlugs = ['summon', 'destiny', 'ai-video', 'equity', 'research', 'coding', 'data-studio', 'talking-head', 'pet-care'];
-const pages = ['', 'how-it-works', 'reliable', 'download', 'faq', 'about', 'updates', 'research', 'packs', 'privacy', ...packSlugs.map(s => `packs/${s}`)];
-const englishResearch = read('research');
-const englishReportLinks = links(englishResearch).filter(href => /^\/research\/[^/#]+\/?$/.test(href));
-assert.ok(englishReportLinks.length > 0, 'real English research articles exist');
-let pagesChecked = 0;
-for (const locale of ['ko', 'pt-br', 'de']) {
-  const lang = locale === 'pt-br' ? 'pt-BR' : locale;
+const root = path.resolve('dist');
+const origin = 'https://detars.xyz';
+const languages = { '': 'en', zh: 'zh-Hans', 'zh-hant': 'zh-Hant', ja: 'ja', fr: 'fr', es: 'es', ko: 'ko', 'pt-br': 'pt-BR', de: 'de', it: 'it', ar: 'ar', hi: 'hi-IN', 'es-419': 'es-419' };
+const route = (segment, page) => '/' + [segment, page].filter(Boolean).join('/');
+const normalize = url => url.replace(/\/$/, '') || '/';
+const disk = url => path.join(root, decodeURI(url.split(/[?#]/)[0]));
+const exists = url => fs.existsSync(path.join(disk(url), 'index.html')) || (fs.existsSync(disk(url)) && fs.statSync(disk(url)).isFile());
+const read = url => fs.readFileSync(path.join(disk(url), 'index.html'), 'utf8');
+const links = html => [...html.matchAll(/<a\b[^>]*href="(\/(?!\/)[^"]*)"/g)].map(m => m[1]);
+const sitemap = fs.readdirSync(root).filter(f => /^sitemap.*\.xml$/.test(f)).map(f => fs.readFileSync(path.join(root, f), 'utf8')).join('\n');
+const indexed = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => normalize(new URL(m[1]).pathname)));
+const pages = ['', 'how-it-works', 'reliable', 'download', 'faq', 'about', 'updates', 'ai-team', 'auto-privacy', 'pricing', 'terms', 'privacy', 'refund', 'scenarios'];
+for (const [section, min] of Object.entries({ packs: 10, switch: 28, stories: 11, research: 4 })) {
+  const children = fs.readdirSync(path.join(root, section)).filter(name => name !== 'investing' && fs.existsSync(path.join(root, section, name, 'index.html')));
+  assert.ok(children.length >= min, `Missing English ${section} routes`);
+  pages.push(section, ...children.map(name => `${section}/${name}`));
+}
+const issues = new Set();
+let checked = 0;
+const llms = fs.readFileSync(path.join(root, 'llms.txt'), 'utf8');
+for (const [segment, lang] of Object.entries(languages)) {
   for (const page of pages) {
-    const route = `/${locale}${page ? '/' + page : ''}`;
-    const html = read(route);
-    assert.ok(html.includes(`<html lang="${lang}"`), `${route}: content language`);
-    assert.equal(canonical(html), 'https://detars.xyz' + route, `${route}: self canonical`);
-    assert.ok(sitemap.includes('https://detars.xyz' + route), `${route}: sitemap`);
-    assert.ok(!html.includes('undefined'), `${route}: no missing copy`);
-    assert.ok(/<h1\b/.test(html), `${route}: real content`);
-    for (const href of links(html).filter(h => h.startsWith('/') && !h.startsWith('//'))) assert.ok(exists(href), `${route}: broken link ${href}`);
-    for (const href of switchLinks(html)) assert.ok(exists(href), `${route}: broken language switch ${href}`);
-    const alternates = [...html.matchAll(/<link rel="alternate"[^>]*href="([^"]+)"/g)].map(m => m[1]);
-    for (const href of alternates) assert.ok(exists(new URL(href).pathname), `${route}: nonexistent alternate ${href}`);
-    if (page === '') assert.ok(html.includes('id="future"'), `${route}: future direction preserved`);
-    if (page === 'privacy') {
-      assert.ok(/OpenRouter/.test(html) && /Paddle/.test(html), `${route}: provider and payments disclosures`);
-      assert.ok(html.includes('hreflang="en"') && html.includes(`hreflang="${lang}"`), `${route}: translated privacy alternate`);
+    const url = route(segment, page);
+    const check = (ok, why) => { if (!ok) issues.add(`${url}: ${why}`); };
+    if (!exists(url)) { check(false, 'missing page'); continue; }
+    const html = read(url);
+    checked++;
+    check(html.includes(`<html lang="${lang}"`), 'wrong content language');
+    if (lang === 'ar') check(/<html [^>]*dir="rtl"/.test(html), 'missing RTL');
+    check(!html.includes('undefined') && /<h1\b/.test(html), 'incomplete render');
+    const picker = links(html.match(/<div class="lang-pop"[\s\S]*?<\/div>/)?.[0] || '').map(normalize);
+    for (const href of new Set(links(html))) check(exists(href), `broken link ${href}`);
+    if (page === 'scenarios') continue; // The dedicated scenario verifier checks fallback shells.
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+    check(canonical === origin + (url === '/' ? '/' : `${url}/`), `canonical ${canonical}`);
+    check(indexed.has(url), 'not in sitemap');
+    if (!page) check(html.includes('id="future"'), 'missing future section');
+    if (page === 'privacy') check(/OpenRouter/.test(html) && /Paddle/.test(html), 'missing privacy disclosures');
+    if (page.startsWith('research/')) check(llms.includes(`](${canonical})`), 'report missing in llms.txt');
+    const alternates = new Map([...html.matchAll(/<link rel="alternate"[^>]*>/g)].map(([tag]) => [tag.match(/hreflang="([^"]+)"/)?.[1], tag.match(/href="([^"]+)"/)?.[1]]));
+    for (const [prefix, language] of Object.entries(languages)) {
+      const target = route(prefix, page);
+      check(picker.includes(target), `missing switch to ${target}`);
+      const codes = prefix === 'es-419' ? 'MX AR BO CL CO CR CU DO EC GT HN NI PA PE PR PY SV UY VE'.split(' ').map(c => `es-${c}`) : [language];
+      for (const code of codes) check(normalize(alternates.get(code) || 'missing') === normalize(origin + target), `alternate ${code}`);
+      check(!alternates.has('es-419'), 'numeric hreflang');
+      if (page === 'research' && prefix === segment) for (const article of pages.filter(p => p.startsWith('research/'))) check(links(html).map(normalize).includes(route(prefix, article)), `missing report ${article}`);
     }
-    if (page === 'research') {
-      const reportLinks = links(html).filter(href => /^\/research\/[^/#]+\/?$/.test(href));
-      assert.equal(new Set(reportLinks).size, new Set(englishReportLinks).size, `${route}: complete English fallback list`);
-      assert.ok(!links(html).some(h => h.startsWith(`/${locale}/research/`)), `${route}: no fabricated translated article`);
-    }
-    pagesChecked++;
-  }
-  for (const page of ['pricing', 'terms', 'refund']) {
-    const route = `/${locale}/${page}`;
-    const html = read(route);
-    assert.equal(canonical(html), `https://detars.xyz/${page}`, `${route}: English fallback canonical`);
-    assert.ok(html.includes('<html lang="en"'), `${route}: honest English content language`);
-    assert.ok(!sitemap.includes(`<loc>https://detars.xyz${route}</loc>`) && !sitemap.includes(`<loc>https://detars.xyz${route}/</loc>`), `${route}: English duplicate excluded from sitemap`);
-    assert.ok(![...html.matchAll(/<link rel="alternate"[^>]*>/g)].some(m => m[0].includes(`hreflang="${lang}"`)), `${route}: no false legal translation alternate`);
-    pagesChecked++;
   }
 }
-for (const href of englishReportLinks) {
-  const html = read(href);
-  for (const link of switchLinks(html)) assert.ok(exists(link), `${href}: report switch points only to real translations`);
-  assert.ok(!switchLinks(html).some(h => /^\/(ko|pt-br|de)\/research\//.test(h)), `${href}: no invented report locale`);
-}
-console.log(JSON.stringify({status:'passed', locales:['ko','pt-BR','de'], pagesChecked, researchArticles:englishReportLinks.length}));
+console.log({ checked, pagesPerLocale: pages.length, locales: Object.keys(languages).length, errors: issues.size });
+if (issues.size) { console.error([...issues].slice(0, 80).join('\n')); process.exitCode = 1; }

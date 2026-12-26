@@ -58,7 +58,7 @@ export const homeKo: HomeCopy = {
       work: "S-1 원문 직접 읽기 · 로드쇼와 전망 교차 확인",
       result: "✓ 통찰 있는 리서치 보고서:<br><b>수요는 진짜, 수익 구조는 아직 완성되지 않았다</b>",
       story: "흘려들은 한마디에서 출발해 증권신고서, 로드쇼, 원본 수치까지 추적하고, 근거와 이견을 정리해 출처 하나하나를 따져 볼 수 있는 보고서로 돌려줍니다. <b>이 보고서도 실제로 그렇게 만들어졌습니다</b> — 읽어 보세요:",
-      link: { href: "/research/anthropic-ipo-ai-bubble-2026-11-11", label: "읽기: Anthropic IPO와 AI 거품 (영문) →" }
+      link: { href: "/ko/research/anthropic-ipo-ai-bubble-2026-11-11", label: "읽기: Anthropic IPO와 AI 거품 →" }
     },
     {
       av: "☾",

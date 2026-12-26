@@ -34,6 +34,10 @@ export type FactsCopy = {
 };
 
 export const editorialLabels: Record<Locale, EditorialLabels> = {
+  it: { facts: "DeTars in breve", download: "Scarica DeTars", pricing: "Prezzi", faq: "Domande frequenti", switchIndex: "Conviene cambiare?", moreInGroup: "Domande simili", allQuestions: "Tutte le 19 domande", moreStories: "Altre storie", originalStory: "Una storia originale di DeTars.", alsoIn: "Disponibile anche in", storyKicker: "Storie di DeTars", guideKicker: "Conviene cambiare?" },
+  ar: { facts: "لمحة عن DeTars", download: "تنزيل DeTars", pricing: "الأسعار", faq: "الأسئلة الشائعة", switchIndex: "هل أغيّر أداتي؟", moreInGroup: "أسئلة مشابهة", allQuestions: "عرض الأسئلة الـ19 كلها", moreStories: "المزيد من القصص", originalStory: "قصة أصلية من DeTars.", alsoIn: "متوفرة أيضًا باللغات التالية", storyKicker: "قصص DeTars", guideKicker: "هل أغيّر أداتي؟" },
+  hi: { facts: "एक नज़र में DeTars", download: "DeTars डाउनलोड करें", pricing: "कीमतें", faq: "अक्सर पूछे जाने वाले सवाल", switchIndex: "क्या मैं बदलूँ?", moreInGroup: "ऐसे ही और सवाल", allQuestions: "सभी 19 सवाल देखें", moreStories: "और कहानियाँ", originalStory: "DeTars की एक मौलिक कहानी।", alsoIn: "इन भाषाओं में भी उपलब्ध", storyKicker: "DeTars की कहानियाँ", guideKicker: "क्या मैं बदलूँ?" },
+  "es-419": { facts: "DeTars de un vistazo", download: "Descargar DeTars", pricing: "Precios", faq: "Preguntas frecuentes", switchIndex: "¿Me conviene cambiar?", moreInGroup: "Preguntas similares", allQuestions: "Ver las 19 preguntas", moreStories: "Más historias", originalStory: "Una historia original de DeTars.", alsoIn: "También disponible en", storyKicker: "Historias de DeTars", guideKicker: "¿Me conviene cambiar?" },
   "en": { facts: "DeTars at a glance", download: "Download DeTars", pricing: "Pricing", faq: "FAQ", switchIndex: "Should I switch?", moreInGroup: "More questions like this", allQuestions: "All 19 questions", moreStories: "More stories", originalStory: "An original DeTars story.", alsoIn: "Also in", storyKicker: "DeTars Stories", guideKicker: "Should I switch?" },
   "zh": { facts: "关于 DeTars", download: "下载 DeTars", pricing: "价格", faq: "常见问题", switchIndex: "要不要换？", moreInGroup: "同类问题", allQuestions: "全部 19 个问题", moreStories: "更多故事", originalStory: "DeTars 原创故事。", alsoIn: "其他语言", storyKicker: "DeTars 故事", guideKicker: "要不要换？" },
   "zh-Hant": { facts: "關於 DeTars", download: "下載", pricing: "價格", faq: "常見問題", switchIndex: "要不要換", moreInGroup: "同類問題", allQuestions: "全部 19 個問題", moreStories: "更多故事", originalStory: "DeTars 原創故事。", alsoIn: "其他語言", storyKicker: "DeTars 故事", guideKicker: "要不要換" },
@@ -46,6 +50,50 @@ export const editorialLabels: Record<Locale, EditorialLabels> = {
 };
 
 export const factsCopy: Record<Locale, FactsCopy> = {
+  it: {
+    macArm: "macOS su Mac con chip Apple",
+    macIntel: "macOS su Mac con processore Intel",
+    win: "Windows 10/11 (x64)",
+    lead: "DeTars è un’app desktop già disponibile per {ready}",
+    soon: "; presto sarà disponibile anche per {soon}",
+    soonOne: "; presto sarà disponibile anche per {soon}",
+    rest: ". Puoi usare DeTars gratuitamente con le tue chiavi API di oltre 20 fornitori di modelli. Se preferisci non gestire le chiavi, puoi usare i crediti DeTars per accedere ai modelli ufficiali. La memoria resta sul tuo disco. Quando scegli un modello nel cloud, il suo fornitore riceve i dati necessari per svolgere il compito.",
+    listSep: ", ",
+    listLast: " e "
+  },
+  ar: {
+    macArm: "macOS على أجهزة ماك المزودة بشرائح Apple",
+    macIntel: "macOS على أجهزة ماك المزودة بمعالجات Intel",
+    win: "\u2066Windows 10/11 (x64)\u2069",
+    lead: "DeTars تطبيق لسطح المكتب متاح حاليًا لأنظمة {ready}",
+    soon: "، وسيدعم قريبًا {soon}",
+    soonOne: "، وسيدعم قريبًا {soon}",
+    rest: ". يمكنك استخدام DeTars مجانًا بمفاتيح API الخاصة بك من أكثر من 20 مزوّدًا للنماذج. وإذا كنت تفضّل عدم إدارة المفاتيح، يمكنك استخدام رصيد DeTars للوصول إلى النماذج الرسمية. تبقى الذاكرة على قرص جهازك. وعند استخدام نموذج سحابي، تُرسَل إلى مزوّده البيانات التي يحتاجها لإنجاز المهمة.",
+    listSep: "، ",
+    listLast: " و"
+  },
+  hi: {
+    macArm: "Apple चिप वाले Mac पर macOS",
+    macIntel: "Intel प्रोसेसर वाले Mac पर macOS",
+    win: "Windows 10/11 (x64)",
+    lead: "DeTars एक डेस्कटॉप ऐप है। यह अभी {ready} के लिए उपलब्ध है",
+    soon: " और जल्द ही {soon} पर भी चलेगा",
+    soonOne: " और जल्द ही {soon} पर भी चलेगा",
+    rest: "। 20 से ज़्यादा मॉडल प्रदाताओं की अपनी API कुंजियों के साथ आप DeTars मुफ़्त में इस्तेमाल कर सकते हैं। अगर आप कुंजियाँ नहीं संभालना चाहते, तो आधिकारिक मॉडलों के लिए DeTars क्रेडिट का इस्तेमाल कर सकते हैं। मेमोरी आपके कंप्यूटर की डिस्क पर ही रहती है। क्लाउड मॉडल इस्तेमाल करने पर काम के लिए ज़रूरी डेटा उस मॉडल के प्रदाता को भेजा जाता है।",
+    listSep: ", ",
+    listLast: " और "
+  },
+  "es-419": {
+    macArm: "macOS en equipos con chip de Apple",
+    macIntel: "macOS en equipos con procesador Intel",
+    win: "Windows 10/11 (x64)",
+    lead: "DeTars es una aplicación de escritorio que ya puedes usar en {ready}",
+    soon: "; pronto estará disponible también para {soon}",
+    soonOne: "; pronto estará disponible también para {soon}",
+    rest: ". Puedes usar DeTars gratis con tus propias claves de API de más de 20 proveedores de modelos. Si prefieres no administrar claves, puedes usar créditos de DeTars para acceder a los modelos oficiales. La memoria se guarda en el disco de tu computadora. Cuando usas un modelo en la nube, su proveedor recibe los datos necesarios para realizar la tarea.",
+    listSep: ", ",
+    listLast: " y "
+  },
   "en": {
     macArm: "macOS on Apple silicon",
     macIntel: "macOS on Intel",
@@ -179,6 +227,62 @@ export function readingMinutes(markdown: string): number {
 }
 
 export const switchColumnCopy: Partial<Record<Locale, SwitchColumnCopy>> = {
+  it: {
+    name: "Rubrica Switch",
+    tagline: "Che cosa cambia quando la tua IA diventa una squadra?",
+    ask: "Cosa ti porta qui?",
+    lanes: {
+      already: { title: "Uso già altri strumenti di IA.", note: "Voglio capire cosa offre DeTars in più." },
+      goal: { title: "Ho un progetto che mi sta a cuore.", note: "Voglio vedere come questa squadra può aiutarmi a realizzarlo." },
+      why: { title: "Perché avete progettato l’IA così?", note: "Mi interessano le idee alla base di queste scelte." }
+    },
+    questions: "{n} domande concrete",
+    readNext: "Continua a leggere",
+    home: "Torna alla rubrica Switch",
+    minutes: "Circa {n} min di lettura"
+  },
+  ar: {
+    name: "سلسلة Switch",
+    tagline: "ما الذي يتغيّر حين يتحوّل الذكاء الاصطناعي الذي تستخدمه إلى فريق؟",
+    ask: "ما الذي جاء بك إلى هنا؟",
+    lanes: {
+      already: { title: "أستخدم بالفعل أدوات ذكاء اصطناعي أخرى.", note: "أريد أن أعرف ما الذي يضيفه DeTars إلى ما لديّ." },
+      goal: { title: "لديّ هدف يهمّني تحقيقه.", note: "أريد أن أرى كيف يمكن لهذا الفريق مساعدتي." },
+      why: { title: "لماذا صمّمتم الذكاء الاصطناعي بهذه الطريقة؟", note: "تهمّني الأفكار التي تقف وراء هذه الخيارات." }
+    },
+    questions: "{n} سؤالًا عمليًا",
+    readNext: "اقرأ أيضًا",
+    home: "العودة إلى سلسلة Switch",
+    minutes: "وقت القراءة التقريبي بالدقائق: {n}"
+  },
+  hi: {
+    name: "Switch लेखमाला",
+    tagline: "जब आपका AI एक टीम बन जाता है, तो क्या बदलता है?",
+    ask: "आप यहाँ क्या जानने आए हैं?",
+    lanes: {
+      already: { title: "मैं पहले से दूसरे AI टूल इस्तेमाल करता हूँ।", note: "मुझे जानना है कि DeTars में और क्या मिलता है।" },
+      goal: { title: "मेरे मन में एक काम है जिसे मैं ज़रूर पूरा करना चाहता हूँ।", note: "मुझे देखना है कि यह टीम मेरी मदद कैसे कर सकती है।" },
+      why: { title: "आपने AI को इस तरह क्यों बनाया?", note: "मुझे इसके पीछे की सोच समझनी है।" }
+    },
+    questions: "काम से जुड़े {n} सवाल",
+    readNext: "आगे पढ़ें",
+    home: "Switch लेखमाला पर लौटें",
+    minutes: "पढ़ने में करीब {n} मिनट"
+  },
+  "es-419": {
+    name: "Columna Switch",
+    tagline: "¿Qué cambia cuando tu IA se convierte en un equipo?",
+    ask: "¿Qué te trae por aquí?",
+    lanes: {
+      already: { title: "Ya uso otras herramientas de IA.", note: "Quiero saber qué más me ofrece DeTars." },
+      goal: { title: "Tengo un proyecto que de verdad quiero sacar adelante.", note: "Quiero ver cómo puede ayudarme este equipo." },
+      why: { title: "Quiero entender por qué diseñaron la IA así.", note: "Me interesan las ideas detrás de esas decisiones." }
+    },
+    questions: "{n} preguntas concretas",
+    readNext: "Sigue leyendo",
+    home: "Volver al inicio de la columna Switch",
+    minutes: "Aprox. {n} min de lectura"
+  },
   "zh": {
     name: "Switch 专栏",
     tagline: "当你的 AI 成为一支团队，什么会发生改变？",

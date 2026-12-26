@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
-import type { Locale } from "@/lib/site";
+import { localeHtmlLang, type Locale } from "@/lib/site";
 
 export type Report = CollectionEntry<"research">;
 
@@ -30,7 +30,8 @@ export async function getReportLocales(slug: string): Promise<Locale[]> {
 }
 
 export function formatDate(date: Date, locale: Locale): string {
-  return new Intl.DateTimeFormat(locale, {
+  return new Intl.DateTimeFormat(localeHtmlLang[locale], {
+    timeZone: "UTC",
     year: "numeric",
     month: "short",
     day: "numeric"

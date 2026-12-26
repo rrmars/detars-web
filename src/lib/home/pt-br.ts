@@ -58,7 +58,7 @@ export const homePtBr: HomeCopy = {
       work: "lendo o próprio S-1 · cruzando roadshow e projeções",
       result: "✓ Um relatório de pesquisa revelador:<br><b>a demanda é real; o retorno ainda não fechou a conta</b>",
       story: "De uma frase ouvida por acaso, ele segue a pista até o prospecto, o roadshow e os números brutos, organiza as evidências e as divergências e entrega um relatório que você pode questionar fonte por fonte. <b>Este foi feito assim de verdade</b> — leia:",
-      link: { href: "/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Leia: o IPO da Anthropic e a bolha da IA (em inglês) →" }
+      link: { href: "/pt-br/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Leia: o IPO da Anthropic e a bolha da IA →" }
     },
     {
       av: "☾",

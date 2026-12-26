@@ -1,4 +1,4 @@
-export const locales = ["en", "zh", "zh-Hant", "ja", "fr", "es", "ko", "pt-BR", "de"] as const;
+export const locales = ["en", "zh", "zh-Hant", "ja", "fr", "es", "ko", "pt-BR", "de", "it", "ar", "hi", "es-419"] as const;
 
 export type Locale = (typeof locales)[number];
 
@@ -25,6 +25,10 @@ export const localeSegment: Record<AnyLocale, string> = {
   ja: "ja",
   fr: "fr",
   es: "es",
+  "es-419": "es-419",
+  it: "it",
+  ar: "ar",
+  hi: "hi",
   id: "id",
   "pt-BR": "pt-br",
   vi: "vi",
@@ -40,7 +44,11 @@ export const localeLabels: Record<AnyLocale, string> = {
   "zh-Hant": "繁體中文",
   ja: "日本語",
   fr: "Français",
-  es: "Español",
+  es: "Español (España)",
+  "es-419": "Español (Latinoamérica)",
+  it: "Italiano",
+  ar: "العربية",
+  hi: "हिन्दी",
   id: "Bahasa Indonesia",
   "pt-BR": "Português (Brasil)",
   vi: "Tiếng Việt",
@@ -56,6 +64,10 @@ export const localeHtmlLang: Record<AnyLocale, string> = {
   ja: "ja",
   fr: "fr",
   es: "es",
+  "es-419": "es-419",
+  it: "it",
+  ar: "ar",
+  hi: "hi-IN",
   id: "id",
   "pt-BR": "pt-BR",
   vi: "vi",
@@ -64,6 +76,12 @@ export const localeHtmlLang: Record<AnyLocale, string> = {
   de: "de"
 };
 
+// Google requires two-letter regions. Keep es-419 for HTML lang and the URL.
+export const latinAmericanSpanish = [
+  "es-MX", "es-AR", "es-BO", "es-CL", "es-CO", "es-CR", "es-CU", "es-DO", "es-EC", "es-GT",
+  "es-HN", "es-NI", "es-PA", "es-PE", "es-PR", "es-PY", "es-SV", "es-UY", "es-VE"
+] as const;
+
 export const hreflangMap: Record<AnyLocale, string> = {
   en: "en",
   zh: "zh-Hans",
@@ -71,6 +89,10 @@ export const hreflangMap: Record<AnyLocale, string> = {
   ja: "ja",
   fr: "fr",
   es: "es",
+  "es-419": latinAmericanSpanish[0],
+  it: "it",
+  ar: "ar",
+  hi: "hi-IN",
   id: "id",
   "pt-BR": "pt-BR",
   vi: "vi",
@@ -86,6 +108,10 @@ export const ogLocaleMap: Record<AnyLocale, string> = {
   ja: "ja_JP",
   fr: "fr_FR",
   es: "es_ES",
+  "es-419": "es_419",
+  it: "it_IT",
+  ar: "ar_SA",
+  hi: "hi_IN",
   id: "id_ID",
   "pt-BR": "pt_BR",
   vi: "vi_VN",

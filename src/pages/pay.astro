@@ -1,7 +1,9 @@
 ---
 // Paddle default payment link for DeTars credits (see src/lib/paddle.ts).
-// Standalone page: not localized, not indexed, excluded from the sitemap.
+// Standalone page: not indexed, excluded from the sitemap.
 import "@/styles/global.css";
+import { localeHtmlLang, localeSegment } from "@/lib/site";
+import { languageTags, payCopy, paddleLocales } from "@/lib/standalone-copy";
 import { PADDLE_CLIENT_TOKEN, PADDLE_JS_URL, paddleEnvironment } from "@/lib/paddle";
 ---
 
@@ -17,7 +19,7 @@ import { PADDLE_CLIENT_TOKEN, PADDLE_JS_URL, paddleEnvironment } from "@/lib/pad
   </head>
   <body class="pay">
     <main class="pay-card" aria-live="polite">
-      <a class="pay-brand" href="/">
+      <a class="pay-brand" dir="ltr" href="/">
         <img src="/brand/detars-mark.png" width="32" height="32" alt="" /> De<span class="dot">Tars</span>
       </a>
       <h1 id="pay-title">DeTars credits</h1>
@@ -30,36 +32,24 @@ import { PADDLE_CLIENT_TOKEN, PADDLE_JS_URL, paddleEnvironment } from "@/lib/pad
 
     <script
       is:inline
-      define:vars={{ token: PADDLE_CLIENT_TOKEN, environment: paddleEnvironment, paddleJsUrl: PADDLE_JS_URL }}
+      define:vars={{ token: PADDLE_CLIENT_TOKEN, environment: paddleEnvironment, paddleJsUrl: PADDLE_JS_URL, languageTags, payCopy, paddleLocales, localeHtmlLang, localeSegment }}
     >
       (() => {
-        const zh = /^zh\b/i.test(navigator.language || "");
-        document.documentElement.lang = zh ? "zh-CN" : "en";
-        const t = zh
-          ? {
-              title: "购买 DeTars 积分",
-              loading: "正在打开付款窗口…",
-              missing: "这个页面用于完成 DeTars 积分付款，请从 DeTars App 内发起购买。",
-              open: "打开付款窗口",
-              closed: "付款窗口已关闭，尚未付款。",
-              done: "付款成功。积分通常在几秒内到账，请回到 DeTars App 查看余额。",
-              error: "付款窗口加载失败，请稍后重试；如多次失败，请在 App 内重新发起购买。",
-              scriptError: "无法加载付款组件，请检查网络后刷新页面。",
-              note: "付款由 Paddle 处理。DeTars 积分仅能在 DeTars App 内使用，不可转让，不可兑现。",
-              sandbox: "（测试环境：不会产生真实扣款）"
-            }
-          : {
-              title: "Buy DeTars credits",
-              loading: "Opening checkout…",
-              missing: "This page completes a DeTars credits purchase. Please start your purchase from the DeTars app.",
-              open: "Open checkout",
-              closed: "Checkout was closed before payment.",
-              done: "Payment received. Credits usually arrive within seconds — check your balance in the DeTars app.",
-              error: "Checkout could not be loaded. Please try again, or start a new purchase from the app.",
-              scriptError: "The payment component could not be loaded. Check your connection and reload.",
-              note: "Payments are processed by Paddle. DeTars credits can only be used in the DeTars app; they are non-transferable and not redeemable for cash.",
-              sandbox: "(Test environment — no real charge)"
-            };
+        const segment = location.pathname.split("/")[1].toLowerCase();
+        const tags = new Map(Object.entries(languageTags));
+        const browserLocale = (tag) => {
+          const [language, region] = tag.toLowerCase().replace(/_/g, "-").split("-");
+          return tags.get(`${language}-${region}`) || tags.get(language);
+        };
+        const locale = tags.get(segment) || Array.from(navigator.languages || []).map(browserLocale).find(Boolean)
+          || browserLocale(navigator.language || "") || "en";
+        document.body.dataset.locale = locale;
+        document.documentElement.lang = localeHtmlLang[locale];
+        document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+        const home = locale === "en" ? "/" : `/${localeSegment[locale]}/`;
+        const t = payCopy[locale];
+        document.title = t.title;
+        document.querySelector(".pay-brand").href = home;
 
         const $ = (id) => document.getElementById(id);
         const status = $("pay-status");
@@ -98,7 +88,7 @@ import { PADDLE_CLIENT_TOKEN, PADDLE_JS_URL, paddleEnvironment } from "@/lib/pad
             if (environment === "sandbox") window.Paddle.Environment.set("sandbox");
             window.Paddle.Initialize({
               token,
-              checkout: { settings: { displayMode: "overlay", theme: "dark", locale: zh ? "zh-Hans" : "en" } },
+              checkout: { settings: { displayMode: "overlay", theme: "dark", locale: paddleLocales[locale] || locale } },
               eventCallback: (event) => {
                 switch (event && event.name) {
                   case "checkout.completed":
@@ -145,6 +135,8 @@ import { PADDLE_CLIENT_TOKEN, PADDLE_JS_URL, paddleEnvironment } from "@/lib/pad
       }
       .pay-card {
         width: min(520px, 100%);
+        min-width: 0;
+        overflow-wrap: anywhere;
         border: 1px solid var(--line2);
         border-radius: 20px;
         padding: 32px 28px;

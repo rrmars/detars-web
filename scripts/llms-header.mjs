@@ -60,7 +60,28 @@ export function editorialPages(root) {
     a.order - b.order);
 }
 
+// Publish only the editions that have a real research page, never an index fallback.
+export function researchLinks(root) {
+  const links = [];
+  for (const locale of localeOrder) {
+    const dir = path.join(root, 'src/content/research', locale);
+    if (!fs.existsSync(dir)) continue;
+    for (const file of fs.readdirSync(dir).filter(name => /\.mdx?$/.test(name)).sort()) {
+      const raw = fs.readFileSync(path.join(dir, file), 'utf8');
+      const meta = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+      if (!meta) throw new Error(`Missing research metadata: ${locale}/${file}`);
+      const report = YAML.parse(meta[1]);
+      if (report.draft) continue;
+      if (report.locale !== locale) throw new Error(`Wrong report locale: ${locale}/${file}`);
+      const url = editorialUrl({ locale, section: 'research', slug: path.parse(file).name });
+      links.push(`- [${oneLine(report.title)}](${url}): ${oneLine(report.description)}`);
+    }
+  }
+  return links;
+}
+
 export function llmsHeader(root) {
+  const reports = researchLinks(root);
   const listed = new Set(mainSections.map(([url]) => `${origin}${url}`));
   const guides = editorialPages(root).filter(page => !listed.has(editorialUrl(page))).map(page => `- [${oneLine(page.title)}](${editorialUrl(page)}): ${oneLine(page.description)}`);
   return [
@@ -73,6 +94,7 @@ export function llmsHeader(root) {
     '## Main sections',
     '',
     ...mainSections.map(([url, title]) => `- [${title}](${origin}${url})`),
+    ...(reports.length ? ['', '## Research reports', '', ...reports] : []),
     ...(guides.length ? ['', '## Guides and stories', '', ...guides] : []),
     ''
   ].join('\n');

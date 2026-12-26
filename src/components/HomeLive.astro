@@ -49,7 +49,7 @@ const tarotLabels = t.scenarios.find((s) => s.tarot)?.tarot;
     <div class="phone" id="phone" data-phase="0">
       <div class="ph-head">
         <div class="pk"><span class="av" id="ph-av">{first.av}</span><span id="ph-pack">{first.pack}</span></div>
-        <span class="via" id="ph-via">via {first.via}</span>
+        <span class="via" id="ph-via">{first.via}</span>
       </div>
       <div class="ph-body">
         <div class="bubble" id="ph-input">{first.input}</div>
@@ -143,7 +143,7 @@ const tarotLabels = t.scenarios.find((s) => s.tarot)?.tarot;
       const s = scenarios[i];
       $("ph-av").textContent = s.av;
       $("ph-pack").textContent = s.pack;
-      $("ph-via").textContent = "via " + s.via;
+      $("ph-via").textContent = s.via;
       $("ph-meta").textContent = "detars · " + s.meta;
       $("ph-input").textContent = s.input;
       $("ph-work").textContent = s.work;

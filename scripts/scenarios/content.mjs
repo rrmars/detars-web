@@ -4,11 +4,13 @@ import { publicCopy } from './public-copy.mjs';
 
 // Locales a guide may be published in. Mirrors src/lib/site.ts (scenarioLocales + localeSegment);
 // import-scenarios.test.mjs fails if the two drift. English is required for every guide.
-export const segments = { en: '', zh: 'zh', 'zh-Hant': 'zh-hant', ja: 'ja', fr: 'fr', es: 'es', id: 'id', 'pt-BR': 'pt-br', vi: 'vi', th: 'th', ko: 'ko', de: 'de' };
+export const segments = { en: '', zh: 'zh', 'zh-Hant': 'zh-hant', ja: 'ja', fr: 'fr', es: 'es', id: 'id', 'pt-BR': 'pt-br', vi: 'vi', th: 'th', ko: 'ko', de: 'de', it: 'it', ar: 'ar', hi: 'hi', 'es-419': 'es-419' };
 export const siteLocales = Object.keys(segments);
 export const scenarioPath = (locale, slug) => `${segments[locale] ? `/${segments[locale]}` : ''}/scenarios/${slug}/`;
 // Same strings as the package (content_utils.PRODUCER_LABELS); the importer rejects data that disagrees.
 export const labels = {
+  it: 'Prodotto con una normale attività Cowork su DeTars.xyz', ar: 'أُعدّ ضمن مهمة عامة في Cowork على DeTars.xyz',
+  hi: 'DeTars.xyz पर एक सामान्य Cowork कार्य से तैयार', 'es-419': 'Creado con una tarea general de Cowork en DeTars.xyz',
   en: 'Produced by a general Cowork task on DeTars.xyz', zh: '本文由 DeTars.xyz 的通用 Cowork 任务产出',
   ja: 'この記事は DeTars.xyz の汎用 Cowork タスクで作成されました', es: 'Producido por una tarea general de Cowork en DeTars.xyz',
   fr: 'Produit par une tâche Cowork générale sur DeTars.xyz', 'zh-Hant': '本文由 DeTars.xyz 的通用 Cowork 任務產出',
@@ -19,6 +21,9 @@ export const labels = {
 };
 // Text the importer itself writes into a page. en and zh are the strings that shipped with the section.
 export const text = {
+  it: { sources: 'Fonti e date di consultazione', sourcesIntro: 'Fonti della ricerca originale, non verificate di nuovo in fase di importazione.', access: 'Consultata il', downloads: 'Download', downloadsIntro: 'Copie dei fogli di esempio controllate per la privacy, non quotazioni aggiornate né dati finanziari personali. Salva una copia prima di modificarla e conserva le avvertenze.', unavailable: ' (file originale non pubblicato; consulta questa guida)', notPublished: ' (non pubblicato)', bareLocal: 'allegato originale non pubblicato' },
+  ar: { sources: 'المصادر وتواريخ الاطلاع', sourcesIntro: 'مصادر البحث الأصلي، لم تُراجع مجددًا عند الاستيراد.', access: 'تاريخ الاطلاع', downloads: 'التنزيلات', downloadsIntro: 'نسخ من جداول الأمثلة روجعت لحماية الخصوصية، وليست أسعارًا محدثة أو سجلات مالية شخصية. احفظ نسخة قبل التعديل واحتفظ بالتنبيهات.', unavailable: ' (الملف الأصلي غير منشور؛ راجع هذا الدليل)', notPublished: ' (غير منشور)', bareLocal: 'مرفق أصلي غير منشور' },
+  hi: { sources: 'स्रोत और उन्हें देखने की तारीखें', sourcesIntro: 'मूल शोध के स्रोत। आयात के समय इनकी दोबारा जाँच नहीं हुई।', access: 'देखने की तारीख', downloads: 'डाउनलोड', downloadsIntro: 'ये गोपनीयता की जाँच के बाद प्रकाशित उदाहरण वर्कबुक की प्रतियाँ हैं, ताज़ा भाव या निजी वित्तीय रिकॉर्ड नहीं। बदलाव से पहले एक प्रति सहेजें और बताई गई सीमाएँ बनाए रखें।', unavailable: ' (मूल फ़ाइल प्रकाशित नहीं है; इस गाइड का उपयोग करें)', notPublished: ' (अप्रकाशित)', bareLocal: 'अप्रकाशित मूल सहायक फ़ाइल' },
   de: { sources: 'Quellen und Zugriffsdatum', sourcesIntro: 'Externe Quellen aus der ursprünglichen Recherche; der Website-Import ist keine erneute Prüfung.', access: 'Zugriffsdatum', downloads: 'Downloads', downloadsIntro: 'Datenschutzgeprüfte Veröffentlichungskopien der ursprünglichen Beispieltabellen. Vor dem Bearbeiten eine Kopie speichern und die genannten Einschränkungen beachten.', unavailable: ' (Originaldatei nicht veröffentlicht; nutzen Sie die Angaben in diesem Leitfaden)', notPublished: ' (nicht veröffentlicht)', bareLocal: 'ursprüngliche Begleitdatei (nicht veröffentlicht)' },
   en: { sources: 'Sources and access dates', sourcesIntro: 'External sources retained from the original research; site import is not a new source refresh.', access: 'Access date', downloads: 'Downloads', downloadsIntro: 'Privacy-checked publication copies of the original example workbooks, not refreshed quotes or personal financial records. Save a copy before editing and retain the limitations described above.', unavailable: ' (original supporting file is not published; use the information in this guide)', notPublished: ' (not published)', bareLocal: 'original supporting file (not published)' },
   zh: { sources: '来源与查阅日期', sourcesIntro: '以下为原始调研保留的外部来源；上线导入不代表重新查阅。', access: '查阅日期', downloads: '下载工作簿', downloadsIntro: '这是原始示例工作簿的隐私检查发布副本，不是更新后的报价或个人财务记录。编辑前请保存副本，保留正文所述限制。', unavailable: '（原始辅助文件未公开；请依据本文内容操作）', notPublished: '（未公开）', bareLocal: '原始辅助文件（未公开）' },
@@ -33,6 +38,7 @@ export const text = {
   ko: { sources: '출처와 열람일', sourcesIntro: '원래 조사에서 보관한 외부 출처입니다. 사이트로 가져온 것은 출처를 새로 확인했다는 뜻이 아닙니다.', access: '열람일', downloads: '다운로드', downloadsIntro: '원래 예시 통합 문서를 개인정보 검토를 거쳐 공개용으로 만든 사본이며, 갱신된 견적이나 개인 재무 기록이 아닙니다. 편집하기 전에 사본을 저장하고 위에서 설명한 한계를 그대로 유지하세요.', unavailable: ' (원본 보조 파일은 공개되지 않습니다. 이 가이드의 정보를 이용하세요)', notPublished: ' (비공개)', bareLocal: '원본 보조 파일(비공개)' }
 };
 /** GitHub-style heading id, as Astro's markdown renderer generates it (en/zh keep their literal anchors). */
+text['es-419'] = text.es;
 export const headingId = heading => heading.trim().toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc} -]/gu, '').replace(/ /g, '-');
 export const sourcesAnchor = locale => locale === 'en' ? 'sources-and-access-dates' : locale === 'zh' ? '来源与查阅日期' : headingId(text[locale].sources);
 export function parseArticle(text) {

@@ -2,7 +2,7 @@
 import Report from "@/components/Report.astro";
 import Base from "@/layouts/Base.astro";
 import { getReportLocales, getReports, reportSlug } from "@/lib/research";
-import { localeSegment, nonDefaultLocales, type Locale } from "@/lib/site";
+import { localeHtmlLang, localeSegment, nonDefaultLocales, type Locale } from "@/lib/site";
 
 export async function getStaticPaths() {
   const paths: { params: { locale: string; slug: string }; props: { loc: Locale; entry: Awaited<ReturnType<typeof getReports>>[number] } }[] = [];
@@ -23,6 +23,7 @@ const jsonLd: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    inLanguage: localeHtmlLang[loc],
     headline: d.title,
     description: d.description,
     datePublished: d.publishedAt.toISOString(),

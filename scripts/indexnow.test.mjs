@@ -15,6 +15,7 @@ test("IndexNow includes only actual published research/scenario translations", (
       ["scenarios", "zh", "not-ready", true],
       ["scenarios", "pt-BR", "bilingual", false],
       ["scenarios", "ko", "only-draft", true],
+      ["research", "es-419", "original", false],
       ["research", "en", "original", false]
     ]) {
       const dir = join(root, "src/content", section, locale);
@@ -22,6 +23,7 @@ test("IndexNow includes only actual published research/scenario translations", (
       writeFileSync(join(dir, `${slug}.md`), `---\ntitle: Example\ndraft: ${draft}\n---\nText`);
     }
     const urls = collectUrls(root);
+    assert.ok(urls.includes("https://detars.xyz/es-419/research/original"));
     assert.ok(urls.includes("https://detars.xyz/scenarios/english-only"));
     assert.ok(urls.includes("https://detars.xyz/zh/scenarios/bilingual"));
     assert.ok(urls.includes("https://detars.xyz/research/original"));

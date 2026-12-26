@@ -98,13 +98,14 @@ const dl = (route: string) => withLocale(locale, route);
 <style>
   .hero { text-align: center; padding: clamp(48px, 9vh, 104px) 0 110px; display: flex; flex-direction: column; align-items: center; }
   .hero h1 { margin: 28px 0 0; font-weight: 900; font-size: clamp(50px, 7vw, 102px); line-height: 0.98; letter-spacing: -0.03em; text-wrap: balance; }
+  :global(html:is(:lang(hi), :lang(ar))) .hero h1 { font-size: clamp(36px, 6vw, 88px); letter-spacing: normal; line-height: 1.35; }
   /* The second line wraps as its own box, so balance evens it out too instead of leaving one word alone on the last line. */
   .hero h1 :global(.grad) { display: inline-block; }
   .hero .sub { margin: 28px auto 0; max-width: 680px; text-wrap: balance; font-size: 18px; line-height: 1.72; color: #cdc6bf; font-weight: 300; }
   .hero .sub :global(b) { color: var(--text); font-weight: 500; }
   .proof { display: flex; margin-top: 62px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: rgba(255, 255, 255, 0.025); }
-  .proof .it { padding: 20px 32px; display: flex; flex-direction: column; gap: 5px; border-right: 1px solid var(--line); }
-  .proof .it:last-child { border-right: none; }
+  .proof .it { padding: 20px 32px; display: flex; flex-direction: column; gap: 5px; border-inline-end: 1px solid var(--line); }
+  .proof .it:last-child { border-inline-end: none; }
   .proof .n { font-family: var(--sg); font-size: 25px; font-weight: 700; color: var(--accent2); letter-spacing: -0.01em; }
   .proof .l { font-size: 12.5px; color: var(--muted); }
   .verify { margin-top: 18px; font-size: 12.5px; color: var(--faint); }
@@ -159,7 +160,7 @@ const dl = (route: string) => withLocale(locale, route);
   @media (max-width: 860px) {
     .hero { padding: 56px 0 64px; }
     .proof { flex-direction: column; }
-    .proof .it { border-right: none; border-bottom: 1px solid var(--line); }
+    .proof .it { border-inline-end: none; border-bottom: 1px solid var(--line); }
     .scene { grid-template-columns: 1fr; gap: 30px; }
     .scene:nth-child(even) .scene-visual { order: 0; }
   }
@@ -185,7 +186,7 @@ const dl = (route: string) => withLocale(locale, route);
     // count-up
     const counter = document.getElementById("home-counter");
     if (counter) {
-      const fmt = new Intl.NumberFormat("en-US");
+      const fmt = new Intl.NumberFormat(document.documentElement.lang || "en");
       let done = false;
       const run = () => {
         if (done) return; done = true;

@@ -59,7 +59,7 @@ export const homeEs: HomeCopy = {
       work: "lee el propio S-1 · contrasta el roadshow y las previsiones",
       result: "✓ Un informe de investigación revelador:<br><b>la demanda es real; la rentabilidad aún no cierra el círculo</b>",
       story: "De una frase oída de pasada, sigue la pista hasta el folleto de salida a bolsa, el roadshow y los datos en bruto, expone las pruebas y los desacuerdos, y te entrega un informe que puedes cuestionar fuente por fuente. <b>Este se hizo de verdad así</b>; léelo:",
-      link: { href: "/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Leer: la salida a bolsa de Anthropic y la burbuja de la IA (en inglés) →" }
+      link: { href: "/es/research/anthropic-ipo-ai-bubble-2026-11-11", label: "Leer: la salida a bolsa de Anthropic y la burbuja de la IA →" }
     },
     {
       av: "☾",

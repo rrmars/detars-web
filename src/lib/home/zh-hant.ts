@@ -59,7 +59,7 @@ export const homeZhHant: HomeCopy = {
       work: "追到公開說明書原文 · 交叉核對路演與預測",
       result: "✓ 一份有洞見的研究報告：<br><b>需求有根基，回報尚未閉環</b>",
       story: "一句聽來的話，它順著線索追到公開說明書、路演和原始數據，把證據和分歧攤開講清楚，交回一份能逐條追問出處的報告。<b>這一篇就是這樣真實做出來的</b>，可以直接讀：",
-      link: { href: "/research/anthropic-ipo-ai-bubble-2026-11-11", label: "讀《Anthropic IPO 與 AI 泡沫》（英文）→" }
+      link: { href: "/zh-hant/research/anthropic-ipo-ai-bubble-2026-11-11", label: "讀《Anthropic IPO 與 AI 泡沫》→" }
     },
     {
       av: "☾",

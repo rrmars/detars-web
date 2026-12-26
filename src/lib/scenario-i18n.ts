@@ -5,12 +5,14 @@ import { scenarioDe } from "@/lib/scenario.de";
 import type { AnyLocale, ScenarioOnlyLocale } from "@/lib/site";
 
 export const scenarioRelatedLabel: Record<AnyLocale, string> = {
+  it: "Casi simili", ar: "حالات ذات صلة", hi: "मिलते-जुलते उदाहरण", "es-419": "Casos relacionados",
   en: "Related scenarios", zh: "相关案例", "zh-Hant": "相關案例", ja: "関連する事例",
   fr: "Cas similaires", es: "Casos relacionados", ko: "관련 사례", "pt-BR": "Casos relacionados",
   de: "Ähnliche Fälle", id: "Skenario terkait", vi: "Tình huống liên quan", th: "กรณีที่เกี่ยวข้อง"
 };
 
 export const scenarioDownloadLabel: Record<AnyLocale, string> = {
+  it: "Scarica DeTars", ar: "تنزيل DeTars", hi: "DeTars डाउनलोड करें", "es-419": "Descargar DeTars",
   en: "Download DeTars", zh: "下载 DeTars", "zh-Hant": "下載 DeTars", ja: "DeTars をダウンロード",
   fr: "Télécharger DeTars", es: "Descargar DeTars", ko: "DeTars 다운로드", "pt-BR": "Baixar DeTars",
   de: "DeTars herunterladen", id: "Unduh DeTars", vi: "Tải DeTars", th: "ดาวน์โหลด DeTars"
@@ -145,17 +147,113 @@ const ko: ScenarioCopy = {
   tableLabel: "데이터 표 {n}, 가로 스크롤 가능", researchDate: "원래 조사일", recheckDate: "글 재확인일"
 };
 
-export const scenarioCopyByLocale: Record<AnyLocale, ScenarioCopy> = { en, zh, "zh-Hant": zhHant, ja, fr, es, id, "pt-BR": ptBR, vi, th, ko, de: scenarioDe };
+const it: ScenarioCopy = {
+  "title": "Casi pratici · DeTars",
+  "description": "Viaggi, casa, lavoro, famiglia e piccole imprese: domande reali con fonti, date e passi concreti.",
+  "kicker": "Casi pratici",
+  "heading": "Una domanda reale.\nUn modo per procedere.",
+  "intro": "Organizzare un viaggio, fare i conti per la prima casa o ricostruire i flussi di cassa di un negozio. Ogni guida nasce da un vero incarico affidato a Cowork di DeTars e conserva la risposta completa, le ipotesi e i limiti del caso.",
+  "invitation": "Dai un’occhiata: potresti trovare un punto di partenza.",
+  "quiet": "Non un elenco di funzioni, ma lavori reali con date e fonti.",
+  "action": "Fai la tua domanda a DeTars ↗",
+  "all": "Tutti",
+  "count": "casi",
+  "read": "Leggi la guida →",
+  "languages": "Lingue disponibili",
+  "researched": "Ricerca del",
+  "producer": "Attività Cowork generica",
+  "note": "Ogni risposta vale per le ipotesi del caso originale. Prezzi, regole e disponibilità cambiano: verifica quelli che ti riguardano.",
+  "related": "Sezioni correlate",
+  "filter": "Filtra per tema",
+  "meta": "Risposte · ipotesi · prossimi passi",
+  "fallbackNote": "Le guide non ancora tradotte in italiano si aprono in inglese.",
+  "back": "Tutti i casi",
+  "originalResearch": "Ricerca originale",
+  "dateUnknown": "Data sconosciuta",
+  "scrollHint": "Le tabelle larghe scorrono in orizzontale all’interno dell’articolo.",
+  "copyRequest": "Copia la richiesta qui sopra",
+  "copied": "Copiata. Inserisci i tuoi dati.",
+  "copyFail": "Seleziona la richiesta e copiala manualmente.",
+  "tableLabel": "Tabella {n}, scorrimento orizzontale",
+  "researchDate": "Data della ricerca originale",
+  "recheckDate": "Data di revisione dell’articolo"
+};
+const ar: ScenarioCopy = {
+  "title": "حالات عملية · DeTars",
+  "description": "مهام حقيقية عن السفر والسكن والعمل والأسرة والمشروعات الصغيرة، مع المصادر والتواريخ والخطوات التالية.",
+  "kicker": "حالات عملية",
+  "heading": "سؤال حقيقي.\nوخطوة عملية تالية.",
+  "intro": "التخطيط لرحلة أو وضع ميزانية لأول منزل أو فهم التدفقات النقدية لمتجر صغير. كل دليل نتيجة مهمة عامة فعلية نفّذها Cowork في DeTars لحالة محددة، مع الإجابة الكاملة والافتراضات الأصلية والقيود المهمة.",
+  "invitation": "تصفّح الأمثلة، فقد تجد نقطة انطلاق.",
+  "quiet": "ليست قائمة مزايا، بل أعمال حقيقية بتواريخ البحث ومصادره.",
+  "action": "اطرح سؤالك على DeTars ↖",
+  "all": "الكل",
+  "count": "حالة",
+  "read": "اقرأ الدليل ←",
+  "languages": "اللغات المتاحة",
+  "researched": "تاريخ البحث",
+  "producer": "مهمة عامة في Cowork",
+  "note": "تخصّ كل إجابة المهمة الأصلية وافتراضاتها. قد تتغير الأسعار والقواعد والتوافر، فتحقق منها بما يناسب حالتك.",
+  "related": "أقسام ذات صلة",
+  "filter": "تصفية حسب المجال",
+  "meta": "إجابات · افتراضات · خطوات تالية",
+  "fallbackNote": "تُفتح الأدلة التي لم تُترجم إلى العربية باللغة الإنجليزية.",
+  "back": "كل الحالات",
+  "originalResearch": "البحث الأصلي",
+  "dateUnknown": "التاريخ غير معروف",
+  "scrollHint": "يمكن تمرير الجداول العريضة أفقيًا داخل المقال.",
+  "copyRequest": "انسخ الطلب أعلاه",
+  "copied": "تم النسخ. أضف تفاصيل حالتك.",
+  "copyFail": "حدّد الطلب أعلاه وانسخه يدويًا.",
+  "tableLabel": "جدول البيانات {n}، قابل للتمرير أفقيًا",
+  "researchDate": "تاريخ البحث الأصلي",
+  "recheckDate": "تاريخ مراجعة المقال"
+};
+const hi: ScenarioCopy = {
+  "title": "असल उदाहरण · DeTars",
+  "description": "यात्रा, घर के बजट, काम, परिवार और छोटे कारोबार से जुड़े असल सवालों के जवाब, तारीखों, स्रोतों और अगले कदमों के साथ।",
+  "kicker": "असल उदाहरण",
+  "heading": "असली सवाल।\nआगे बढ़ने का व्यावहारिक रास्ता।",
+  "intro": "यात्रा की योजना, पहले घर का बजट या छोटी दुकान का नकदी प्रवाह। हर गाइड किसी खास स्थिति के लिए DeTars के Cowork में किए गए एक वास्तविक काम से बनी है। इसमें पूरा जवाब, मूल मान्यताएँ और ज़रूरी सीमाएँ शामिल हैं।",
+  "invitation": "देखिए, शायद आपको शुरुआत का कोई रास्ता मिल जाए।",
+  "quiet": "सुविधाओं की सूची नहीं, शोध की तारीखों और स्रोतों के साथ वास्तविक काम।",
+  "action": "अपना सवाल DeTars से पूछें ↗",
+  "all": "सभी",
+  "count": "उदाहरण",
+  "read": "गाइड पढ़ें →",
+  "languages": "उपलब्ध भाषाएँ",
+  "researched": "शोध की तारीख",
+  "producer": "सामान्य Cowork कार्य",
+  "note": "हर जवाब मूल काम और उसकी मान्यताओं पर आधारित है। कीमतें, नियम और उपलब्धता बदल सकते हैं। अपनी स्थिति के लिए दोबारा जाँचें।",
+  "related": "संबंधित अनुभाग",
+  "filter": "विषय के अनुसार छाँटें",
+  "meta": "जवाब · मान्यताएँ · अगले कदम",
+  "fallbackNote": "जिन गाइड का हिंदी अनुवाद उपलब्ध नहीं है, वे अंग्रेज़ी में खुलेंगी।",
+  "back": "सभी उदाहरण",
+  "originalResearch": "मूल शोध",
+  "dateUnknown": "तारीख अज्ञात",
+  "scrollHint": "चौड़ी तालिकाओं को लेख में दाएँ-बाएँ स्क्रॉल करें।",
+  "copyRequest": "ऊपर दिया अनुरोध कॉपी करें",
+  "copied": "कॉपी हो गया। अपनी जानकारी भरें।",
+  "copyFail": "ऊपर का अनुरोध चुनकर खुद कॉपी करें।",
+  "tableLabel": "डेटा तालिका {n}, दाएँ-बाएँ स्क्रॉल करें",
+  "researchDate": "मूल शोध की तारीख",
+  "recheckDate": "लेख की दोबारा जाँच की तारीख"
+};
+export const scenarioCopyByLocale: Record<AnyLocale, ScenarioCopy> = { en, zh, "zh-Hant": zhHant, ja, fr, es, id, "pt-BR": ptBR, vi, th, ko, de: scenarioDe, it, ar, hi, "es-419": { ...es, invitation: "Explora los casos. Tal vez encuentres por dónde empezar." } };
 export const scenarioCopy = (locale: AnyLocale): ScenarioCopy => scenarioCopyByLocale[locale];
 
 /** Short language chip labels on index cards. English and Chinese keep their original labels. */
 export const scenarioChipLabel: Record<AnyLocale, string> = {
-  en: "EN", zh: "中文", "zh-Hant": "繁體", ja: "日本語", fr: "FR", es: "ES", id: "ID", "pt-BR": "PT-BR", vi: "VI", th: "ไทย", ko: "한국어", de: "DE"
+  en: "EN", zh: "中文", "zh-Hant": "繁體", ja: "日本語", fr: "FR", es: "ES", id: "ID", "pt-BR": "PT-BR", vi: "VI", th: "ไทย", ko: "한국어", de: "DE", it: "IT", ar: "العربية", hi: "हिन्दी", "es-419": "ES-419"
 };
 
 // Domain names for locales other than en/zh (those two come from src/data/scenario-domains.json,
 // which the importer owns). Keyed by domain id.
 export const scenarioDomainNames: Partial<Record<AnyLocale, Record<string, string>>> = {
+  it: {"housing": "Affitto e acquisto di casa", "travel": "Itinerari di viaggio", "buying": "Scelte di acquisto", "visas": "Visti e soggiorni lunghi", "careers": "Lavoro e carriera", "living": "Costo della vita", "family": "Famiglia e benessere", "study": "Studiare all’estero", "ai-tools": "Strumenti di IA alla prova", "business": "Piccole imprese e fogli di calcolo"},
+  ar: {"housing": "استئجار منزل أو شراؤه", "travel": "خطط السفر", "buying": "قرارات الشراء", "visas": "التأشيرات والإقامة الطويلة", "careers": "العمل والمسار المهني", "living": "تكاليف المعيشة", "family": "الأسرة والرفاه", "study": "الدراسة في الخارج", "ai-tools": "تجارب أدوات الذكاء الاصطناعي", "business": "المشروعات الصغيرة وجداول البيانات"},
+  hi: {"housing": "किराए पर घर लेना या खरीदना", "travel": "यात्रा की योजनाएँ", "buying": "खरीदारी के फैसले", "visas": "वीज़ा और लंबा प्रवास", "careers": "काम और करियर", "living": "जीवनयापन का खर्च", "family": "परिवार और सेहत", "study": "विदेश में पढ़ाई", "ai-tools": "एआई टूल की जाँच", "business": "छोटे कारोबार और स्प्रेडशीट"},
   de: { housing: "Mieten und Wohnen", travel: "Reisepläne", buying: "Kaufentscheidungen", visas: "Visa und längere Aufenthalte", careers: "Arbeit und Karriere", living: "Lebenshaltungskosten", family: "Familie und Wohlbefinden", study: "Studium im Ausland", "ai-tools": "Getestete KI-Tools", business: "Kleine Unternehmen und Tabellen" },
   "zh-Hant": { housing: "租屋買房", travel: "旅行行程", buying: "買東西怎麼選", visas: "簽證長住", careers: "工作職涯", living: "生活成本", family: "家庭與健康", study: "留學", "ai-tools": "AI 工具實測", business: "小生意與試算表" },
   ja: { housing: "賃貸・住宅購入", travel: "旅行プラン", buying: "買い物の判断", visas: "ビザと長期滞在", careers: "仕事とキャリア", living: "生活費", family: "家族と健康", study: "留学", "ai-tools": "AI ツール実測", business: "小規模ビジネスとスプレッドシート" },
@@ -169,8 +267,9 @@ export const scenarioDomainNames: Partial<Record<AnyLocale, Record<string, strin
 };
 
 // Browser locale tags for Intl dates. Thai is forced to the Gregorian calendar (guides use CE years).
+scenarioDomainNames["es-419"] = { ...scenarioDomainNames.es, visas: "Visas y estadías largas" };
 export const intlTag: Record<AnyLocale, string> = {
-  en: "en-GB", zh: "zh-CN", "zh-Hant": "zh-TW", ja: "ja-JP", fr: "fr-FR", es: "es-ES", id: "id-ID", "pt-BR": "pt-BR", vi: "vi-VN", th: "th-TH-u-ca-gregory", ko: "ko-KR", de: "de-DE"
+  en: "en-GB", zh: "zh-CN", "zh-Hant": "zh-TW", ja: "ja-JP", fr: "fr-FR", es: "es-ES", id: "id-ID", "pt-BR": "pt-BR", vi: "vi-VN", th: "th-TH-u-ca-gregory", ko: "ko-KR", de: "de-DE", it: "it-IT", ar: "ar", hi: "hi-IN", "es-419": "es-419"
 };
 
 // Header/footer text for scenario-only locales. Their site has no other pages, so the only local

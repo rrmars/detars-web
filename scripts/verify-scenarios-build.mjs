@@ -43,9 +43,9 @@ const pilot = new Set(["offline-ocr-six-document-test", "local-speech-to-text-fi
 const llms = read("public/llms.txt");
 const queued = new Set(collectUrls());
 const counts = {};
-const hreflang = (locale) => (locale === "zh" ? "zh-Hans" : locale);
+const hreflang = (locale) => (locale === "zh" ? "zh-Hans" : locale === "hi" ? "hi-IN" : locale);
 const dist = (path) => join(root, "dist", path.replace(/\/$/, ""), "index.html");
-const fullChrome = ["en", "zh", "zh-Hant", "ja", "fr", "es", "ko", "pt-BR", "de"];
+const fullChrome = ["en", "zh", "zh-Hant", "ja", "fr", "es", "ko", "pt-BR", "de", "it", "ar", "hi", "es-419"];
 const scenarioOnly = siteLocales.filter((locale) => !fullChrome.includes(locale));
 const internalLinks = (html) => [...html.matchAll(/<a\b[^>]*\shref="([^"]+)"/g)].map((m) => m[1]).filter((h) => h.startsWith("/") && !h.startsWith("//"));
 const switcher = (html) => [...(html.match(/<div class="lang-pop"[\s\S]*?<\/div>/)?.[0] ?? "").matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
@@ -188,7 +188,7 @@ walk(join(root, "dist"));
 const scenarioOnlyPrefix = new RegExp(`^/(?:${scenarioOnly.map((l) => segments[l]).join("|")})(?:/|$)`);
 let checkedOrdinary = 0;
 for (const file of pages) {
-  const route = "/" + file.slice(join(root, "dist").length + 1, -"index.html".length).replace(/\/$/, "");
+  const route = "/" + file.slice(join(root, "dist").length + 1, -"index.html".length).replaceAll("\\", "/").replace(/\/$/, "");
   if (/(?:^|\/)scenarios(?:\/|$)/.test(route) || scenarioOnlyPrefix.test(route)) continue;
   const html = readFileSync(file, "utf8");
   checkedOrdinary++;
