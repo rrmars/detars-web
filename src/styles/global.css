@@ -26,8 +26,9 @@ body {
   overflow-x: hidden;
   min-height: 100vh;
 }
-/* Latin-script locales take the Latin face first: Noto Sans SC sets punctuation such as ’ at full width, which opens a gap in "qu’il" or "d’usage". */
-body:is([data-locale="en"], [data-locale="fr"], [data-locale="es"], [data-locale="de"], [data-locale="pt-BR"], [data-locale="id"], [data-locale="vi"]) { font-family: "Space Grotesk", "Noto Sans SC", system-ui, sans-serif; }
+/* Every non-CJK locale takes the Latin face first: Noto Sans SC sets punctuation such as ’ at full width, which opens a gap in "qu’il" or "d’uso".
+   Arabic and Devanagari glyphs are in neither face, so they still come from the system; only their Latin words and punctuation change. */
+body:is([data-locale="en"], [data-locale="fr"], [data-locale="es"], [data-locale="es-419"], [data-locale="de"], [data-locale="it"], [data-locale="pt-BR"], [data-locale="id"], [data-locale="vi"], [data-locale="ar"], [data-locale="hi"]) { font-family: "Space Grotesk", "Noto Sans SC", system-ui, sans-serif; }
 /* Scenario-only scripts: name the system faces explicitly so Thai and Hangul do not fall through to a CJK-first stack. */
 body[data-locale="th"] { font-family: "Space Grotesk", "Noto Sans Thai", "Thonburi", "Leelawadee UI", "Tahoma", system-ui, sans-serif; }
 body[data-locale="ko"] { font-family: "Space Grotesk", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
